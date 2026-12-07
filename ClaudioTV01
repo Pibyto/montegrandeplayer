@@ -663,6 +663,9 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208730/tracks-v1a1/mono.ts.m3u8
 
 
 
+#EXTINF:-1 tvg-logo="https://www.canalrex.top/logo-canal-rex.jpeg"group-title="CINE PREMIUM",CANAL REX
+https://stmv5.voxtvhd.com.br/canalrex/canalrex/playlist.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/nszz9RHZ/realistic-neon-lights-background-23-2148903052-3.png"group-title="CINE PREMIUM",ENT MOVIES
 https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
