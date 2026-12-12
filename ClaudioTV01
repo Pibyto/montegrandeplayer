@@ -378,10 +378,10 @@ https://nd106.republicaservers.com:4433/hls/canal2misioness/2_1/index.m3u8
 https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/3WW-Vj1UMXI/hqdefault.jpg"group-title="ARGENTINA ",7 NEUQUÉN 
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/3WW-Vj1UMXI/hqdefault.jpg"group-title="ARGENTINA",7 NEUQUÉN 
 https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/chunklist_w1959345832_b2628000.m3u8
 
-#EXTINF:-1 tvg-logo="https://canal12web.com/wp-content/uploads/canal12/og/og-12252-facebook-649639-wm1768603849.jpg"group-title="ARGENTINA ",12 NEUQUÉN 
+#EXTINF:-1 tvg-logo="https://canal12web.com/wp-content/uploads/canal12/og/og-12252-facebook-649639-wm1768603849.jpg"group-title="ARGENTINA",12 NEUQUÉN 
 https://nd106.republicaservers.com:4433/hls/c7827/index.m3u8
 
 
