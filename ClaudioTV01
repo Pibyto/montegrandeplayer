@@ -22,13 +22,13 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208538/tracks-v1a1/mono.ts.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-208770/tracks-v1a1/mono.ts.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Xfz4SvSZ/1791664417693-2.png"group-title="BUENOS AIRES", MOVIEFLIX SERIES
+#EXTINF:-1 tvg-logo="https://i.ibb.co/3Y45vSZH/Background-16-3-2.png"group-title="BUENOS AIRES", MOVIEFLIX SERIES
 https://183.giatvcdn.com/giatvplayout7/giatv-212443/tracks-v1a1/mono.ts.m3u8
 
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ymkrJV9J/1791663667713-1.png"group-title="BUENOS AIRES", MOVIEFLIX
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WmJkZ4J/Background-16-1.png"group-title="BUENOS AIRES", MOVIEFLIX
 https://183.giatvcdn.com/ssh101/ssh101/montegrandetv/chunks.m3u8
 
 
@@ -43,43 +43,43 @@ https://183.giatvcdn.com/ssh101/ssh101/mgradiotv/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://www.5900.tv/storage/thumbnails/DJ2AUPu0fFDIjRaqeleA0XD4TbaTCLPh5PpYEd4e.jpg"group-title="BUENOS AIRES",NEOTV HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gMtjbN9C/Logo-Neo-Tv-PNG-alta-calidad.png"group-title="BUENOS AIRES",NEOTV HD
 https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://www.google.com/search?q=GENTV+oficial+&client=ms-android-motorola-rev2&hs=tHVW&sca_esv=af25a2ea8ad6ce82&udm=2&biw=980&bih=1700&sxsrf=AKL5yDhBSjtVuDbQmcxzu9Lh0YM9ypelbQ%3A1797097965237&ei=7Ykda634DYOy5OUP8ZuNmA0&ved=2ahUKEwjtouDOt86YAxUDGbkGHfFNA9MQ4dUDegQIBxAN&uact=5&oq=GENTV+oficial+&gs_lp=Egtnd3Mtd2l6LWltZyIOR0VOVFYgb2ZpY2lhbCAyBRAAGIAESN91UKAZWMxxcAN4AJABAZgB-QGgAfkPqgEGMTcuMy4xuAEDyAEA-AEBmAIKoAL_CagCAMICCxAAGIAEGLEDGIMBwgIIEAAYgAQYsQPCAgoQABiABBiKBRhDwgIOEAAYgAQYigUYsQMYgwHCAgQQABgDwgIHEAAYgAQYCpgDEIgGAZIHBTIuNy4xoAfTNbIHBTEuNy4xuAfSCcIHCTItMS4zLjUuMcgH_AGACAE&sclient=gws-wiz-img#sv=CAMSVRoyKhBlLVJ6OU5saGhpZHRSbEhNMg5SejlObGhoaWR0UmxITToOclI5Q2pYb3ZNbjJtd00gBCoXCgFzEhBlLVJ6OU5saGhpZHRSbEhNGAEwATgAUAEYByD0w-K0BToASggQAhgBIAIoAQ"group-title="BUENOS AIRES",GENTV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Dgvfmv3g/images-21.png"group-title="BUENOS AIRES",GENTV
 https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://primary.jwwb.nl/public/h/j/f/temp-fyamuijlknxszsquqljq/img_0199-high.png?enable-io=true&enable=upscale&fit=bounds&width=1200"group-title="BUENOS AIRES",BLU HD
+#EXTINF:-1 tvg-logo="https://primary.jwwb.nl/public/h/j/f/temp-fyamuijlknxszsquqljq/img_0199-high.png"group-title="BUENOS AIRES",BLU HD
 https://videostream.shockmedia.com.ar/hls/blumedios/blumedios.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Marvel_Logo.svg/1280px-Marvel_Logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail"group-title="BUENOS AIRES",MARVEL 2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5hfbNnyk/Marvel-Logo-svg-1.png"group-title="BUENOS AIRES",MARVEL 2
 https://183.giatvcdn.com/ssh101/ssh101/imcu/playlist.m3u8
 
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/SXRqCTGw/file-00000000da7082439c19864e0c53a9eb-4.png"group-title="BUENOS AIRES",BAYRESTV HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/B24v0Btn/logo-bayres-tv.png"group-title="BUENOS AIRES",BAYRESTV HD
 https://streaming01.mikrolive.tv/bayrestv/live/chunklist_w963757112.m3u8
 
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Lamil35ban"group-title="BUENOS AIRES",LA MIL35TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Mvb05kx/IMG-20260618-WA0034.png"group-title="BUENOS AIRES",LA MIL35TV
 https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mr0McHnp/file-000000004608820e916ca49bd1b4bfb9.png"group-title="BUENOS AIRES",LA PODEROSA TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Zz9hW54n/Screenshot-20260918-115244.png"group-title="BUENOS AIRES",LA PODEROSA TV
 https://videostream.shockmedia.com.ar/hls/canal21hd/canal21hd.m3u8
 
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/DPshh9Ss/fondo-papel-tapiz-artistico-borroso-colorido-58702-8553-5.png"group-title="BUENOS AIRES",EL MAGO TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/3994zd1M/images-74.png"group-title="BUENOS AIRES",EL MAGO TV
 https://183.giatvcdn.com/ssh101/ssh101/elmagotv2/chunks.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/1fTxvp15/file-00000000b124820e9015d373d7bf9af1.png"group-title="BUENOS AIRES", IPERSONICA TV 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nMysmnMH/1780577616416.png"group-title="BUENOS AIRES", IPERSONICA TV 
 https://183.giatvcdn.com/ssh101/ssh101/ipersonica/playlist.m3u8
 
 
@@ -92,27 +92,27 @@ https://master.tucableip.com/OBSRT/tracks-v1a1/mono.ts.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/F4XBMpJw/sci-fi-futuristic-red-neon-laser-beam-tecnologia-brillo-electrico-ilustracion-renderizacion-3d-74387.png"group-title="BUENOS AIRES",COSMOS TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FbY8NWQ1/images-63.png"group-title="BUENOS AIRES",COSMOS TV
 https://canaletaplus.com:3922/live/cosmoslive.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/LDH9d0CB/Polish-20260713-152652011-6.png"group-title="BUENOS AIRES", MAXCINE KIDS
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bghm9VxG/file-0000000051c4720eb15913158192c9a4.png"group-title="BUENOS AIRES", MAXCINE KIDS
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/tracks-v1a1/mono.ts.m3u8
 
 
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/hRYzRPX2/file-000000009a54820eb408f49a41462f17.png"group-title="BUENOS AIRES",TELECREATIVA
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BVznpNXn/file-0000000043d4720eb408b8f38cc61d5c.png"group-title="BUENOS AIRES",TELECREATIVA
 https://panel.host-live.com:19360/8012/8012.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/DfZpSWcw/fondo-papel-tapiz-artistico-borroso-colorido-58702-8553-4.png"group-title="BUENOS AIRES",TELEMIX HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/vx30pQNK/1780597156420.png"group-title="BUENOS AIRES",TELEMIX HD
 https://183.giatvcdn.com/giatv/giatv-telemixenvivo/telemixenvivo/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/PJxCzxZ/file-000000002674820e98b1e9f3556f7edc.png"group-title="BUENOS AIRES",3 PINAMAR 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tPw9X7vj/Screenshot-20260222-193603-1.png"group-title="BUENOS AIRES",3 PINAMAR 
 https://intelincloud01.com.ar/hls/cn3/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://tinyurl.com/Magicateve"group-title="BUENOS AIRES", CIUDADMAGICATV
