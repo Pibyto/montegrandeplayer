@@ -1,52 +1,4 @@
 
-############(WATCHMEN)############
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/g2J4qIvnbtVGW2CbVDkqqO556Dr.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 1 
-https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x01_Online_SoloLatino_Net.mp4/chunk.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 2 
-https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x02_Online_SoloLatino_Net.mp4/chunk.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 3 
-https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x03_Online_SoloLatino_Net.mp4/chunk.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 4
-https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x04_Online_SoloLatino_Net.mp4/chunk.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 5
-https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x05_Online_SoloLatino_Net.mp4/chunk.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 6
-https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x06_Online_SoloLatino_Net.mp4/chunk.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 7
-https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x07_Online_SoloLatino_Net.mp4/chunk.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 8
-https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x08_Online_SoloLatino_Net.mp4/chunk.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 9
-https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x09_Online_SoloLatino_Net.mp4/chunk.m3u8
-
-
-
-
 
 
 ######(BIENVENIDOS A DERRY)#######
@@ -252,6 +204,57 @@ https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212642/Tu_a
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/aSe4aB8tiPQMoQt9B4SKFgIymwL.jpg"group-title="TU AMIGO Y VECINO SPIDER-MAN",TU AMIGO Y VECINO SPIDER-MAN EPISODIO 10
 https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212642/Tu_amigo_y_vecino_Spider_Man_T1x10_Online_SoloLatino_Net.mp4/chunk.m3u8
+
+
+
+
+
+
+
+############(WATCHMEN)############
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/g2J4qIvnbtVGW2CbVDkqqO556Dr.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 1 
+https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x01_Online_SoloLatino_Net.mp4/chunk.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 2 
+https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x02_Online_SoloLatino_Net.mp4/chunk.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 3 
+https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x03_Online_SoloLatino_Net.mp4/chunk.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 4
+https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x04_Online_SoloLatino_Net.mp4/chunk.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 5
+https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x05_Online_SoloLatino_Net.mp4/chunk.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 6
+https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x06_Online_SoloLatino_Net.mp4/chunk.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 7
+https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x07_Online_SoloLatino_Net.mp4/chunk.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 8
+https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x08_Online_SoloLatino_Net.mp4/chunk.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/kB2cCOcJZMDlhY7E9UtJbbVCMgE.jpg"group-title="WATCHMEN",WATCHMEN EPISODIO 9
+https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/playlist/212683/Watchmen_T1x09_Online_SoloLatino_Net.mp4/chunk.m3u8
 
 
 
