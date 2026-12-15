@@ -1158,34 +1158,11 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/tracks-v1a1/mo
 
 
 
-#EXTINF:-1v tvg-logo="https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/3513fd11341609.560f6229cd49c.jpg"group-title="CINE PREMIER",HBO
-http://186.33.61.182:8000/play/a00x/index.m3u8
 
 
 
 
-#EXTINF:-1 tvg-logo="https://i.pinimg.com/736x/bc/a8/b8/bca8b8433dcc03c7ae0717938f022304.jpg"group-title="CINE PREMIER",HBO2
-http://38.52.208.106:8000/play/a00l/index.m3u8
 
-
-#EXTINF:-1 tvg-logo="https://www.superestudio.tv/case-studies/hbo+/hbo+-06.jpg"group-title="CINE PREMIER",HBO+
-http://200.59.191.177:8000/play/a00m/index.m3u8?hls
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/r2fBxGFY/images-37.png"group-title="CINE PREMIER",HBO MMUNDI
-http://38.224.231.47:8000/play/a01h/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/7gszBL6J0wg/maxresdefault.jpg"group-title="CINE PREMIER",HBO SIGNATURE
-http://190.11.225.124:5000/live/hbo_signature_hd/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/7gszBL6J0wg/maxresdefault.jpg"group-title="CINE PREMIER",HBO SIGNATURE II
-http://38.65.175.87:8000/play/a0ji/index.m3u8?hls
-
-
-
-#EXTINF:-1 tvg-logo="https://nihontv2026.github.io/nihontv/hbo%20extreme.webp"group-title="CINE PREMIER", HBO XTREME
-http://186.33.61.182:8000/play/a011/index.m3u8
 
 
 
@@ -1228,6 +1205,52 @@ https://a-cdn.klowdtv.com:443/live1/cine_720p/chunks.m3u8
 
 
 
+##############( HBO )#############
+
+
+
+
+#EXTINF:-1v tvg-logo="https://download.logo.wine/logo/HBO/HBO-Logo.wine.png"group-title="CINE HBO",HBO
+http://190.60.60.114:8000/play/a04d/index.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/hbo-2-logo-png-transparent.png"group-title="CINE HBO",HBO2
+
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f9/Logohboplus2019.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"group-title="CINE HBO",HBO+
+http://200.59.191.177:8000/play/a00m/index.m3u8?hls
+
+
+#EXTINF:-1 tvg-logo="https://ecotel.com.ar/wp-content/uploads/2024/12/hbomundi.png"group-title="CINE HBO",HBO MMUNDI
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBLzrWqKn6slkEIs7TvobAfYItho0sZBg7BlQgdDaLXA&s=10"group-title="CINE HBO",HBO SIGNATURE
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBLzrWqKn6slkEIs7TvobAfYItho0sZBg7BlQgdDaLXA&s=10"group-title="CINE HBO",HBO SIGNATURE II
+http://38.65.175.87:8000/play/a0ji/index.m3u8?hls
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="CINE HBO", HBO XTREME
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 #############( ENT )##############
@@ -1255,6 +1278,10 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/tracks-v1a1/mon
 https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/channels/ent-classic.webp"group-title="CINE ENT",ENT CLASSICS
+https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8
+
+
 
 
 
@@ -1279,7 +1306,7 @@ http://190.60.39.220:8000/play/a01w/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/7/1/im-logo-png_seeklogo-70526.png"group-title="CINE FMH",FMH ANIMOTION
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Gvn63nhR/Animotion-Media-Group-516.png"group-title="CINE FMH",FMH ANIMOTION
 http://181.78.21.171:8000/play/a099/index.m3u8
 
 
