@@ -1266,11 +1266,11 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/tracks-v1a1/mon
 
 
 
-#EXTINF:-1 tvg-logo="https://vumbnail.com/677522013.jpg"group-title="CINE PREMIER",FMH MOVIE 
+#EXTINF:-1 tvg-logo="https://vumbnail.com/677522013.jpg"group-title="CINE FMH",FMH MOVIE 
 http://45.186.254.75:8000/play/a07j/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://vumbnail.com/698405945.jpg"group-title="CINE PREMIER",FMH FAMILY
+#EXTINF:-1 tvg-logo="https://vumbnail.com/698405945.jpg"group-title="CINE FMH",FMH FAMILY
 http://190.60.39.220:8000/play/a01v/index.m3u8
 
 
@@ -1279,7 +1279,7 @@ http://190.60.39.220:8000/play/a01w/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://fmh.la/img/logo_animotion2.png"group-title="CINE FMH",FMH ANIMOTION
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/7/1/im-logo-png_seeklogo-70526.png"group-title="CINE FMH",FMH ANIMOTION
 http://181.78.21.171:8000/play/a099/index.m3u8
 
 
@@ -1295,7 +1295,7 @@ http://181.79.92.47:18000/play/a01n/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://fmh.la/img/logo_farwest.png"group-title="CINE FMH",FMH FAR WEST
+#EXTINF:-1 tvg-logo="https://i.ibb.co/MyG4LSx8/images-7-1.png"group-title="CINE FMH",FMH FAR WEST
 http://201.186.41.99:8001/play/a06l/index.m3u8
 
 
@@ -1306,7 +1306,7 @@ http://201.186.41.99:8001/play/a06m/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://fmh.la/img/logo_kizzi.png"group-title="CINE FMH",FMH KIZZI
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mV0WFTfv/logo-kizzi.png"group-title="CINE FMH",FMH KIZZI
 http://181.78.21.171:8000/play/a09d/index.m3u8
 
 
