@@ -1,631 +1,4 @@
 
-##########(BUENOS AIRES)##########
-
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5hfbNnyk/Marvel-Logo-svg-1.png"group-title="BUENOS AIRES",MARVEL 2
-https://183.giatvcdn.com/ssh101/ssh101/imcu/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gMtjbN9C/Logo-Neo-Tv-PNG-alta-calidad.png"group-title="BUENOS AIRES",NEOTV HD
-https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Dgvfmv3g/images-21.png"group-title="BUENOS AIRES",GENTV
-https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/FbY8NWQ1/images-63.png"group-title="BUENOS AIRES",COSMOS TV
-https://canaletaplus.com:3922/live/cosmoslive.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/nMysmnMH/1780577616416.png"group-title="BUENOS AIRES", IPERSONICA TV 
-https://183.giatvcdn.com/ssh101/ssh101/ipersonica/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Mvb05kx/IMG-20260618-WA0034.png"group-title="BUENOS AIRES",LA MIL35TV
-https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Zz9hW54n/Screenshot-20260918-115244.png"group-title="BUENOS AIRES",LA PODEROSA TV
-https://videostream.shockmedia.com.ar/hls/canal21hd/canal21hd.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/BVMz9KPB/1797087886504-1.png"group-title="BUENOS AIRES",MGTV NETWORK 
-https://183.giatvcdn.com/giatvplayout7/giatv-209181/tracks-v1a1/mono.ts.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/KpypbjPt/file-0000000003b0820e97d2ce73a824cc0b.png"group-title="BUENOS AIRES", MGTV WORSHIP
-https://183.giatvcdn.com/giatvplayout7/giatv-212009/tracks-v1a1/mono.ts.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/vxtGHZCB/1791664417693-5.png"group-title="BUENOS AIRES",MONTEGRANDETV INFANTIL 
-https://183.giatvcdn.com/giatvplayout7/giatv-208538/tracks-v1a1/mono.ts.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/7tj6HC2R/images-79-1-2.png"group-title="BUENOS AIRES",MGTV FE VIVA
-https://183.giatvcdn.com/giatvplayout7/giatv-208770/tracks-v1a1/mono.ts.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/3Y45vSZH/Background-16-3-2.png"group-title="BUENOS AIRES", MOVIEFLIX SERIES
-https://183.giatvcdn.com/giatvplayout7/giatv-212443/tracks-v1a1/mono.ts.m3u8
-
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5WmJkZ4J/Background-16-1.png"group-title="BUENOS AIRES", MOVIEFLIX
-https://183.giatvcdn.com/ssh101/ssh101/montegrandetv/chunks.m3u8
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/9HrKHhwZ/1791664417693-4.png"group-title="BUENOS AIRES",MGTV SIEMPRE+
-https://183.giatvcdn.com/ssh101/ssh101/mgradiotv/playlist.m3u8
-
-
-
-
-#EXTINF:-1 tvg-logo="https://primary.jwwb.nl/public/h/j/f/temp-fyamuijlknxszsquqljq/img_0199-high.png"group-title="BUENOS AIRES",BLU HD
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/B24v0Btn/logo-bayres-tv.png"group-title="BUENOS AIRES",BAYRESTV HD
-https://streaming01.mikrolive.tv/bayrestv/live/chunklist_w963757112.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/3994zd1M/images-74.png"group-title="BUENOS AIRES",EL MAGO TV
-https://183.giatvcdn.com/ssh101/ssh101/elmagotv2/chunks.m3u8
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQYDQpGC9ZjnjPfzQ76ZlFpMYlQycpyct2ll_3U4PVPCM-ix2D6XJm1unc&s=10"group-title="BUENOS AIRES",JAM MDP
-https://master.tucableip.com/OBSRT/tracks-v1a1/mono.ts.m3u8
-
-
-
-
-
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/bghm9VxG/file-0000000051c4720eb15913158192c9a4.png"group-title="BUENOS AIRES", MAXCINE KIDS
-https://183.giatvcdn.com/giatvplayout7/giatv-209909/tracks-v1a1/mono.ts.m3u8
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/BVznpNXn/file-0000000043d4720eb408b8f38cc61d5c.png"group-title="BUENOS AIRES",TELECREATIVA
-https://panel.host-live.com:19360/8012/8012.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/vx30pQNK/1780597156420.png"group-title="BUENOS AIRES",TELEMIX HD
-https://183.giatvcdn.com/giatv/giatv-telemixenvivo/telemixenvivo/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/tPw9X7vj/Screenshot-20260222-193603-1.png"group-title="BUENOS AIRES",3 PINAMAR 
-https://intelincloud01.com.ar/hls/cn3/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Magicateve"group-title="BUENOS AIRES", CIUDADMAGICATV
-https://183.giatvcdn.com/akamaissh101/ssh101/verycoolfgr/chunks.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/6yrATHydh3w/sddefault.jpg"group-title="BUENOS AIRES",EL TRECE
-https://stream-cdn-iad3.vaughnsoft.net/play/live_juan_13tv.flv
-
-
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/6yrATHydh3w/sddefault.jpg"group-title="BUENOS AIRES",EL TRECE II
-http://dejatedemamadas.neospaxy.top:8080/5621769503504/95d25a121aa7/10077
-
-
-#EXTINF:-1 tvg-logo="https://images.produ.com/wp-content/uploads/2026/01/14154237/bigwp-TelefeStudios-948x594.jpg"group-title="BUENOS AIRES",TELEFE
-http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://images.produ.com/wp-content/uploads/2026/01/14154237/bigwp-TelefeStudios-948x594.jpg"group-title="BUENOS AIRES",TELEFE ll
-https://cdn.sensa.com.ar/live/eds/Telefe/live_dash_cld/Telefe.mpd
-
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/C_RnFD6xiX8/sddefault.jpg"group-title="BUENOS AIRES",CANAL 26
-https://stream-gtlc.telecentro.net.ar/hls/canal26hls/0/playlist.m3u8?uid=d1ab8e18c3a4e4fdc5b8b00e287498d9
-
-#EXTINF:-1 tvg-logo="https://media.licdn.com/dms/image/v2/C4E1BAQHeTbMkwPcJuw/company-background_10000/company-background_10000/0/1584626904726/canal_net_tv_cover?e=2147483647&v=beta&t=UwroqS9ybrgQAFzNUXrxZoqnIhoo0ckyuCNiAbrNkyU"group-title="BUENOS AIRES", NET TV
-https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://codigoprovincia.gba.gob.ar/sites/default/files/styles/slidelg/public/profesionales/fotos/LOGO%20GRANDE.png.webp"grou-titl"="BUENOS AIRES",ARGENTINISIMA
-https://stream1.sersat.com/hls/argentinisima.m3u8
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://unife.mx/wp-content/uploads/2025/11/Mdiakit-partes-ventas.jpg"group-title="BUENOS AIRES",UNIFE TV
-https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/mono.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://chisme.com.ar/wp-content/uploads/2026/09/alpha-TV.jpg"group-title="BUENOS AIRES",ALPHA TV
-https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/bravo/bravo.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://cms.evangelicodigital.com/upload/imagenes/62f4cf1fcb7e5_canal-luz-G.jpg"group-title="BUENOS AIRES",CANAL LUZ
-https://g2.vxral-slo.transport.edge-access.net:443/a11/ngrp:canal_luz01-100009_all/canal_luz01-100009_1080p/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/jKSRhQz/fondo-papel-tapiz-artistico-borroso-colorido-58702-8553.png"group-title="BUENOS AIRES",ALTAR TV HD
-https://vidartv2.todostreaming.es/live/radiovida-altar724.m3u8
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMQTOf8HyisbF9Ac7LM_2BmU4jQvG7yUHBv-P_ycEZursOH3djNKGv8Y&s=10"group-title="BUENOS AIRES",SOLIDARIA TV 
-https://canadaremar2.todostreaming.es/live/solidariatv-webhd.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/4Z18H1Jk/fondo-abstracto-oscuro-1048-1920.png"group-title="BUENOS AIRES",PANC TV
-https://panctv.ddns.net/hls/ar/live.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQZuh_eg0dht96a5qaerndZiJfHlqkDOi_TLPFNxsaivmthS5aZRcsfaGM&s=10"group-title="BUENOS AIRES",TELEMAX
-https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.5900.tv/storage/thumbnails/RJqZv1cxmng1hrA9lfPhSlnXKTMTZ40TdQmBdW64.jpg"group-title="BUENOS AIRES", TIERRAMIA
-https://stream-gtlc.telecentro.net.ar/hls/tierramiahls/0/playlist.m3u8?uid=3602db85b7b057add1eaede96802d569
-
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/330px-Russia-today-logo.svg.png"group-title="BUENOS AIRES",RT HD
-https://rt-esp.rttv.com:443/live/rtesp/playlist_4500Kb.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HispanTv_logo.svg/3840px-HispanTv_logo.svg.png"group-title="BUENOS AIRES",HISPANTV
-https://live.presstv.ir/hls/hispantv.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://assets-global.website-files.com/605a3cacba514a77ca2e6ab5/6065f6834c6c7c875c2c1c16_dwe.png"group-title="BUENOS AIRES",DW ESPAÑOL
-https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream04/streamPlaylist.m3u8
-
-
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/nMfXKRY7/file-00000000e454820ea6ec23736d49c485.png"group-title="BUENOS AIRES", RESTELLI TV
-https://183.giatvcdn.com/giatvplayout7/giatv-208744/tracks-v1a1/mono.ts.m3u8
-
-
-
-
-
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://television.com.ar/wp-content/uploads/2024/05/AmericaLogo2020.jpg"group-title="BUENOS AIRES", AMÉRICA TV
-http://dejatedemamadas.neospaxy.top:8080/5621769503504/95d25a121aa7/10072
-
-
-#EXTINF:-1 tvg-logo=""group-title="BUENOS AIRES",
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2025/04/A24-Logo-New.png"group-title="BUENOS AIRES",A24
-
-
-
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/doblaje/images/a/a8/Ciudadmagazine-logonuevo.png/revision/latest?cb=20200203001356&path-prefix=es"group-title="BUENOS AIRES",MAGAZINE
-https://livetrx01.vodgc.net/live-01-07-ciudad.vodgc.net/tracks-v3a1/mono.m3u8
-
-
-
-
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png"group-title="BUENOS AIRES",TELEFE II
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/Canal_9_2015.png"group-title="BUENOS AIRES",EL NUEVE
-
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fb/Cr%C3%B3nica_TV_logotipo_%282016%29.png"group-title="BUENOS AIRES", CRÓNICA TV
-
-
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/TN_todo_noticias_logo.svg/1280px-TN_todo_noticias_logo.svg.png"group-title="BUENOS AIRES",TN
-
-
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo=""group-title="BUENOS AIRES",
-
-
-
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Logo-c5n.svg/3840px-Logo-c5n.svg.png"group-title="BUENOS AIRES",C5N
-
-
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/81/LN%2B.png"group-title="BUENOS AIRES",LN+
-
-
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/TVP_-_Televisi%C3%B3n_P%C3%BAblica_%282021%29.svg/1280px-TVP_-_Televisi%C3%B3n_P%C3%BAblica_%282021%29.svg.png"group-title="BUENOS AIRES",TV PUBLICA
-
-
-
-#EXTINF:-1 tvg-logo="https://cdn2.storage.foromedios.com/original/3X/a/7/a7a69b52617e4f5d0d927062b28dfb95532029c2.png"group-title="BUENOS AIRES",AR|12
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-#############( ARGENTINA )##################################################
-#####################################
-
-
-
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/wAjzxzTenYM/maxresdefault.jpg"group-title="ARGENTINA",ELONCE
-
-
-
-
-#EXTINF:-1 tvg-logo="https://www.teleonline.tv/wp-content/uploads/2024/07/canal-34-hd-san-juan-800x450.jpg"group-title="ARGENTINA", CANAL 34 HD
-http://streamyes.alsolnet.com/canal34hd/live/chunklist_w638979893.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/twNq72rC/1776360821019-1.png"group-title="ARGENTINA",11 DIGITAL 
-https://183.giatvcdn.com/giatv/giatv-ojodigital/ojodigital/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://cms.evangelicodigital.com/upload/imagenes/62f4cf1fcb7e5_canal-luz-G.jpg"group-title="ARGENTINA",CanalLUZ
-https://g5.vxral-slo.transport.edge-access.net/a11/ngrp:canal_luz01-100009_all/canal_luz01-100009_1080p/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/250Ll42K2Ig/maxresdefault.jpg"group-title="ARGENTINA",MULTIVISION HD
-https://videostream.shockmedia.com.ar:19360/multivisionfederal/multivisionfederal.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://media.losandes.com.ar/p/e0f7c5b0ef8de6e7924b0f6631fe951c/adjuntos/368/imagenes/100/032/0100032794/1000x0/smart/otra-baja-importante-la-tv-mendocina-una-figura-canal-9-deja-la-pantalla-dedicarse-un-nuevo-proyecto-foto-web.jpg"group-title="ARGENTINA",TELEVIDA
-https://unlimited1-saopaulo.dps.live/televidaar/televidaar.smil/televidaar/livestream1/chunks.m3u8
-
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpGJDQp52d5l3whdtrx9Rt4W8r1cDliWP_okbRMNY6vw&s=10"group-title="ARGENTINA",CUATRO 
-https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/chunks.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://mir-s3-cdn-cf.behance.net/projects/404/7f112d143737957.Y3JvcCw4MDgsNjMyLDAsMA.jpg"group-title="ARGENTINA",
-
-
-#EXTINF:-1 tvg-logo="https://mir-s3-cdn-cf.behance.net/projects/404/7f112d143737957.Y3JvcCw4MDgsNjMyLDAsMA.jpg"group-title="ARGENTINA",C2
-https://nd106.republicaservers.com:4433/hls/canal2misioness/2_1/index.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN82miUBGR0XVzbFL19ZgafF9Dav0yyrETs8dWLW0p7qeb-74ZYc5tLE1O&s=10"group-title="ARGENTINA",CANAL 7
-https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/3WW-Vj1UMXI/hqdefault.jpg"group-title="ARGENTINA",7 NEUQUÉN 
-https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/chunklist_w1959345832_b2628000.m3u8
-
-#EXTINF:-1 tvg-logo="https://canal12web.com/wp-content/uploads/canal12/og/og-12252-facebook-649639-wm1768603849.jpg"group-title="ARGENTINA",12 NEUQUÉN 
-https://nd106.republicaservers.com:4433/hls/c7827/index.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b0/13rioja.png/revision/latest?cb=20210526011004&path-prefix=es"group-title="ARGENTINA",CANAL 13 HD LA RIOJA
-http://arcast.net:1935/mp/mp/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/k_AcIFPMoG8/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBs2_YuGSZvDKrEhVa7QpqDSnkf_A"group-title="ARGENTINA",247 NOTICIAS
-https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-09-14-f7e7b197-afd0-491e-a55e-3000e4189803.png"group-title="ARGENTINA",CANAL21
-https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/chunks.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLvbkm4v9zUeHcr1GzN1ke09t5x-_70MsMG5bbstfhsihDhLhJblnNdWVY&s=10"group-title="ARGENTINA",7 JUJUY 
-https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/3Y9xW24K/Canal-13-Jujuy-en-vivo-Online.png"group-title="ARGENTINA",TRECE HD
-https://genexservicios.com:19360/canal13jujuy/canal13jujuy.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzpPBhPVM7OGlPYsbFs6BHzA8W1fql1buHeIFeIPNovo3AAUC_Lam2S3g&s=10"group-title="ARGENTINA",TLS 
-https://cdn1.tvlin.net/open/telesol/chunks.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://cdn.imgpile.com/f/pg9qTIq_lg.webp"group-title="ARGENTINA",CANAL 9 SAN LUIS
-https://edge.enhdtv.com/canal9sanluis/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/LdrsZvxF/1792809364673.jpg"group-title="ARGENTINA", DIARIO PLUS
-https://stmv6.voxtvhd.com.br/radioplus881aut/radioplus881aut/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://xama.tv/images/logo-xama-01.png"group-title="ARGENTINA",XAMA TV
-https://srs.unsj.edu.ar/live/xama/xama.flv
-
-
-#EXTINF:-1 tvg-logo="https://www.teleonline.tv/wp-content/uploads/2024/07/13-max-tv-corrientes-800x450.jpg"group-title="ARGENTINA",13MAX
-https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/chunklist_w873221912.m3u8
-
-
-#EXTINF:-1 tvg-logo=""group-title="ARGENTINA", TELEPOSADAS
-https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://www.teleonline.tv/wp-content/uploads/2024/07/canal-4-san-juan-800x450.jpg"group-title="ARGENTINA",EL 4 SAN JUAN 
-https://streamlov.alsolnet.com/canal4sanjuan/live/chunklist_w318490892.m3u8
-
-
-
-
-#EXTINF:-1 tvg-logo="https://www.teleonline.tv/wp-content/uploads/2024/07/corrientes-tv-800x450.jpg"group-title="ARGENTINA",CORRIENTES TV HD
-https://vivo.solumedia.com:19360/telemedia/telemedia.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://apn.lapampa.gob.ar/images/noticias/62ab393d701fd.jpg"group-title="ARGENTINA", TELEVISIÓN PÚBLICA 
-https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/PvZyqsqH/3ky-OPh-NW-1200x0-1-1.png"group-title="ARGENTINA",CANAL 11
-
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/vNU5j_QaI7U/maxresdefault.jpg"group-title="ARGENTINA",CANAL 8
-https://183.giatvcdn.com/akamaissh101/ssh101/canal8sanjuan/playlist.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://cadenametro.com.ar/storage/multimedios/April2025/wLfqZReeQRImBGe1wfBJ.jpeg"group-title="ARGENTINA",METRO TV 18.1
-https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/gAQKCzSWql0/maxresdefault.jpg"group-title="ARGENTINA",SICARDITV HD  18.2
-https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/b57Q9kcL/images-62.png"group-title="ARGENTINA", UNIVERSO
-https://183.giatvcdn.com/giatv/giatv-universotv/universotv/chunks.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmQZMlJv7SKiHpiujOnH5tjN1s6YolS6G3HX2TeM1dOCiwG0DuoMLNNyam&s=10"group-title="ARGENTINA",PUCARA
-https://stmvideo1.livecastv.com/fmpucara/fmpucara/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://bellohorizonte.com.ar/wp-content/uploads/2025/12/487750195_1282079193924940_762925605084316448_n-Edited.png"group-title="ARGENTINA",BELLO HORIZONTE 
-https://183.giatvcdn.com/giatv/giatv-horizonte/horizonte/chunks.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAMQ4ZP9xWqvkChMTSIF5SV-DkqpvWaflPaMFGAOPwy4Qw5841hmBPABo&s=10"group-title="ARGENTINA",TDC
-https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/K1ngd0mtv"group-title="ARGENTINA", KINGDOM TV HD  19.1 TDA MZA
-https://play.nexolife.com:443/mendozaTV/7b7a53e239400a13bd6be6c91c4f6c4e.sdp/chunks.m3u8
-
-
-
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV0Iew_uLEajKMHOVVUNDQlCLqgHVG5uXugbZlmtdyaEy-xP5nPJOD-Sk&s=10"group-title="ARGENTINA",TIV
-https://videohd.live:19360/8008/8008.m3u8
-
-
-
-
-#EXTINF:-1 tvg-logo="https://tvmas.com.ar/wp-content/uploads/2019/02/logo-tvmas-1.png"group-title="ARGENTINA",TV+
-https://tv.streamcasthd.com:3450/live/tvmaslive.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/member/2026-09-24-5534ff9d-3b0a-44bd-b4d4-56a74e170831.png"group-title="ARGENTINA",JTV
-https://streaming.jtamendoza.com/hls/0/stream.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://canalcuatroposadas.com.ar/wp-content/uploads/2026/04/Logo-chico-2.png"group-title="ARGENTINA", CANAL 4 HD  POSADAS
-http://iptv.ixfo.com.ar:8081/live/C4POS/playlist.m3u8
-
-
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/462168942698446848/aD89IHFa_400x400.png"group-title="ARGENTINA",CANAL 7 SALTA
-https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Sieteju"group-title="ARGENTINA",7JUJUY
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Pueblocinco"group-title="ARGENTINA",5 EL PUEBLO 
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://arcast.com.ar/canal9web/9litoralposter.jpg"group-title="ARGENTINA", CANAL 9 HD LITORAL
-https://stream.arcast.live/canal9litoralhd/ngrp:canal9litoralhd_all/chunklist_w2081867568_b1432576.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://static.misionesonline.news/wp-content/uploads/2014/09/Canal-9.jpg"group-title="ARGENTINA", CANAL 9 HD MISIONES
-https://panel.host-live.com:19360/8076/8076.m3u8
-
-
-
-
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-09-12-8674f5fd-afa0-452a-bef4-55dbe7618dcd.png"group-title="ARGENTINA",COSMOS TV HD
-https://canaletaplus.com:3922/live/cosmoslive.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/_36SNgV5D-0/maxresdefault.jpg"group-title="ARGENTINA",EL 9 
-http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/chunklist_w1546314826_b2044100_sleng.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-09-14-234a76d7-f32b-4bc2-a662-2c02d9a53ffe.png"group-title="ARGENTINA",CANAL 8 ROSARIO
-https://stmv4.voxtvhd.com.br/canal8ros/canal8ros/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMdaXO9LomKLCZlwzbF7gWOE3hQPFAmtQ9RwPoMehzw2-UoU3QutWqGPk&s=10"group-title="ARGENTINA",CANAL 4 HD
-https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/chunklist_w1929733198_b4128000.m3u8
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/pjV1gdBS/Photoroom-20250616-002323.png"group-title="ARGENTINA",CANAL 12 HD
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/f0YPh6h/images-removebg-preview-2.png"group-title="ARGENTINA",TELE CINCO
-https://videohd.live:19360/8016/8016.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9adtL9uWb-i3MMJehcAs-G-r-cpzmWRoy8aP29Xf7Bm8GEfp_-Uyh3I5X&s=10"group-title="ARGENTINA", BIBLIA ABIERTA 
-https://s.emisoras.tv:8081/penielbibliaabierta/index.m3u8
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFjhsuTxOFiQoE_XlIjNSMPOrKu0Y5Z_ghNIFeeKVw&s=10"group-title="ARGENTINA",CINE DIOS
-https://canal.mediaserver.com.co/live/cinedios.m3u8
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://lapachocanal11.com.ar/wp-content/uploads/2024/07/LOGO2-768x275.png"group-title="ARGENTINA",LAPACHO TV
-https://stmvideo6.livecastv.com/oncestream/oncestream/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/member/2026-09-24-fee728f8-ee76-4a4f-ad23-a24dd3ff51e6.png"group-title="ARGENTINA",3 LAS HERAS
-https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8?PlaylistM3UCL
-
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/57/San_Luis_%2B_%28Logo_2024%29.png/revision/latest?cb=20240519200301"group-title="ARGENTINA",SAN LUIS ÷
-https://stream.radiosmundiales.com:19360/sanluismas/sanluismas.m3u8
-
-
-
-
-#EXTINF:-1 tvg-logo="https://canal2gualeguay.com.ar/wp-content/uploads/2020/08/logoc2gualeguay-x1.png"group-title="ARGENTINA",CANAL 2 GUALEGUAY
-https://stream.arcast.net:4443/gualeguay/gualeguay/chunklist_w1039971660.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/2etwuj6h"group-title="ARGENTINA", CANAL 2 HD MISIONES
-
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://telejunin.com/static/images/logo/teleJunin.png"group-title="ARGENTINA",TELEJUNIN
-https://videostream.shockmedia.com.ar:19360/telejunin/telejunin.m3u8
-
-
-
-
-
-
-
-
-
-
-
 
 
 ##########( PREMIUM )###############################################
@@ -901,126 +274,6 @@ https://183.giatvcdn.com/ssh101/ssh101/max16/playlist.m3u8
 
 
 
-##############( KIDS )############
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/jP7jPqdp/IMG-20261215-WA0055.jpg"group-title="KIDS",CARTOON NETWORK 
-https://envivo.cncity.live/hls/envivo.m3u8?fbclid=IwdGRjcAWOW2VjbGNrBY5bXWV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfX_BgPGs1-0dgo6hZG2IVCPnlMeiao1lCZk7y-KkGd2-p7tyc4YYOcniCfow_aem_mGXCcbFF9J7GL_zvIQ4CzA
-
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Chavitoo"group-title="KIDS",CHAVO
-https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/LDH9d0CB/Polish-20260713-152652011-6.png"group-title="KIDS", MAXCINE KIDS
-https://183.giatvcdn.com/giatvplayout7/giatv-209909/tracks-v1a1/mono.ts.m3u8
-
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/8D10JTkH/file-000000003dd0720eacfc6285ecb80b77-1.png"group-title="KIDS",MONTEGRANDETV KIDS
-https://183.giatvcdn.com/giatvplayout7/giatv-208538/tracks-v1a1/mono.ts.m3u8
-
-
-
-
-#EXTINF:-1 tvg-logo="https://logos-marcas.com/wp-content/uploads/2022/01/Disney-Junior-Logo.png"group-title="KIDS",DISNEY JR
-https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
-
-
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-07-21-20133a91-463f-4e22-9863-7537946ace03.png"group-title="KIDS",CLAN
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-04-19-0bd71ec0-9868-49ec-a553-56c8aa113a54.jpg"group-title="KIDS", CHINOLATV 
-https://tv.wracanal10.com:3300/live/chinolatvlive.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/3buy42kt"group-title="KIDS",MONI TV
-https://183.giatvcdn.com:443/akamaissh101/ssh101/monitvhd/chunks.m3u8
-
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/G34c3GqN/1200x630wa.png"group-title="KIDS",TUCINE
-https://183.giatvcdn.com/akamaissh101/ssh101/xiomoz/chunks.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-04-19-c98a4dda-105a-438f-9ea2-ec59000de62d.png"group-title="KIDS",ENT CHANNEL
-https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks-v1a1/mono.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-04-19-6f57f921-9009-4f58-a0a5-d3ab6f07b80d.png"group-title="KIDS",ENT FAMILY 
-https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/6JmLnryp/images-57.png"group-title="KIDS",GOGOPLAY
-https://giatv.bozztv.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/chunks.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/def4d6a960fc00da49db5898c4a41e48.webp"group-title="KIDS", DIBUJOS ANIMADOS 
-https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo=""group-title="KIDS",
-
-
-
-
-
-
-
-
-#############( ANIME )############
-##################################
-
-
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME",MAX ANIME 
-https://cdnlive.klicgo.net/maxanime/live/chunklist_w665322840_DVR.m3u8
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME",ENERGEEK
-https://backend.energeek.cl/webtv/egretroweb/tracks-v1a1/mono.m3u8?token=W3bEnerG33k2026
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME",BIT ME
-http://190.61.114.186:8000/play/a01h/index.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME", NARUTO 
-https://183.giatvcdn.com/giatvplayout7/giatv-211970/playlist.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME", SPIDERMAN 
-https://183.giatvcdn.com/giatvplayout7/giatv-210702/playlist.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME",XMEN
-https://183.giatvcdn.com/giatvplayout7/giatv-210703/playlist.m3u8
-
-
-
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME", 
-
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME",ANIME
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME",
-
-
-
 
 
 
@@ -1220,7 +473,7 @@ http://190.60.60.114:8000/play/a04d/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3d/HBO_Plus.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"group-title="CINE HBO",HBO+
+#EXTINF:-1 tvg-logo="https://2img.net/i.imgur.com/BOzZZ.png"group-title="CINE HBO",HBO+
 http://200.59.191.177:8000/play/a00m/index.m3u8?hls
 
 
@@ -1385,6 +638,631 @@ http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/480058.ts
 
 
 #EXTINF:-1 tvg-logo=""group-title="CINE TERROR",
+
+
+
+
+
+
+
+##############( KIDS )############
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jP7jPqdp/IMG-20261215-WA0055.jpg"group-title="KIDS",CARTOON NETWORK 
+https://envivo.cncity.live/hls/envivo.m3u8?fbclid=IwdGRjcAWOW2VjbGNrBY5bXWV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfX_BgPGs1-0dgo6hZG2IVCPnlMeiao1lCZk7y-KkGd2-p7tyc4YYOcniCfow_aem_mGXCcbFF9J7GL_zvIQ4CzA
+
+
+#EXTINF:-1 tvg-logo="https://tinyurl.com/Chavitoo"group-title="KIDS",CHAVO
+https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LDH9d0CB/Polish-20260713-152652011-6.png"group-title="KIDS", MAXCINE KIDS
+https://183.giatvcdn.com/giatvplayout7/giatv-209909/tracks-v1a1/mono.ts.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/8D10JTkH/file-000000003dd0720eacfc6285ecb80b77-1.png"group-title="KIDS",MONTEGRANDETV KIDS
+https://183.giatvcdn.com/giatvplayout7/giatv-208538/tracks-v1a1/mono.ts.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://logos-marcas.com/wp-content/uploads/2022/01/Disney-Junior-Logo.png"group-title="KIDS",DISNEY JR
+https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+
+
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-07-21-20133a91-463f-4e22-9863-7537946ace03.png"group-title="KIDS",CLAN
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-04-19-0bd71ec0-9868-49ec-a553-56c8aa113a54.jpg"group-title="KIDS", CHINOLATV 
+https://tv.wracanal10.com:3300/live/chinolatvlive.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://tinyurl.com/3buy42kt"group-title="KIDS",MONI TV
+https://183.giatvcdn.com:443/akamaissh101/ssh101/monitvhd/chunks.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/G34c3GqN/1200x630wa.png"group-title="KIDS",TUCINE
+https://183.giatvcdn.com/akamaissh101/ssh101/xiomoz/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-04-19-c98a4dda-105a-438f-9ea2-ec59000de62d.png"group-title="KIDS",ENT CHANNEL
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks-v1a1/mono.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-04-19-6f57f921-9009-4f58-a0a5-d3ab6f07b80d.png"group-title="KIDS",ENT FAMILY 
+https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/6JmLnryp/images-57.png"group-title="KIDS",GOGOPLAY
+https://giatv.bozztv.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/chunks.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/def4d6a960fc00da49db5898c4a41e48.webp"group-title="KIDS", DIBUJOS ANIMADOS 
+https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo=""group-title="KIDS",
+
+
+
+
+
+
+
+
+#############( ANIME )############
+##################################
+
+
+
+#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME",MAX ANIME 
+https://cdnlive.klicgo.net/maxanime/live/chunklist_w665322840_DVR.m3u8
+
+#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME",ENERGEEK
+https://backend.energeek.cl/webtv/egretroweb/tracks-v1a1/mono.m3u8?token=W3bEnerG33k2026
+
+#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME",BIT ME
+http://190.61.114.186:8000/play/a01h/index.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME", NARUTO 
+https://183.giatvcdn.com/giatvplayout7/giatv-211970/playlist.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME", SPIDERMAN 
+https://183.giatvcdn.com/giatvplayout7/giatv-210702/playlist.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME",XMEN
+https://183.giatvcdn.com/giatvplayout7/giatv-210703/playlist.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME", 
+
+
+#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME",ANIME
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME",
+
+
+
+
+
+
+
+
+##########( ARGENTINA )#############################################
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5hfbNnyk/Marvel-Logo-svg-1.png"group-title="ARGENTINA",MARVEL 2
+https://183.giatvcdn.com/ssh101/ssh101/imcu/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gMtjbN9C/Logo-Neo-Tv-PNG-alta-calidad.png"group-title="ARGENTINA",NEOTV HD
+https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Dgvfmv3g/images-21.png"group-title="ARGENTINA",GENTV
+https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FbY8NWQ1/images-63.png"group-title="ARGENTINA",COSMOS TV
+https://canaletaplus.com:3922/live/cosmoslive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nMysmnMH/1780577616416.png"group-title="ARGENTINA", IPERSONICA TV 
+https://183.giatvcdn.com/ssh101/ssh101/ipersonica/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Mvb05kx/IMG-20260618-WA0034.png"group-title="ARGENTINA",LA MIL35TV
+https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Zz9hW54n/Screenshot-20260918-115244.png"group-title="ARGENTINA",LA PODEROSA TV
+https://videostream.shockmedia.com.ar/hls/canal21hd/canal21hd.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BVMz9KPB/1797087886504-1.png"group-title="BUENOS AIRES",MGTV NETWORK 
+https://183.giatvcdn.com/giatvplayout7/giatv-209181/tracks-v1a1/mono.ts.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/KpypbjPt/file-0000000003b0820e97d2ce73a824cc0b.png"group-title="ARGENTINA", MGTV WORSHIP
+https://183.giatvcdn.com/giatvplayout7/giatv-212009/tracks-v1a1/mono.ts.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/vxtGHZCB/1791664417693-5.png"group-title="ARGENTINA",MONTEGRANDETV INFANTIL 
+https://183.giatvcdn.com/giatvplayout7/giatv-208538/tracks-v1a1/mono.ts.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7tj6HC2R/images-79-1-2.png"group-title="ARGENTINA",MGTV FE VIVA
+https://183.giatvcdn.com/giatvplayout7/giatv-208770/tracks-v1a1/mono.ts.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/3Y45vSZH/Background-16-3-2.png"group-title="ARGENTINA", MOVIEFLIX SERIES
+https://183.giatvcdn.com/giatvplayout7/giatv-212443/tracks-v1a1/mono.ts.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WmJkZ4J/Background-16-1.png"group-title="ARGENTINA", MOVIEFLIX
+https://183.giatvcdn.com/ssh101/ssh101/montegrandetv/chunks.m3u8
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9HrKHhwZ/1791664417693-4.png"group-title="ARGENTINA",MGTV SIEMPRE+
+https://183.giatvcdn.com/ssh101/ssh101/mgradiotv/playlist.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://primary.jwwb.nl/public/h/j/f/temp-fyamuijlknxszsquqljq/img_0199-high.png"group-title="ARGENTINA",BLU HD
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/B24v0Btn/logo-bayres-tv.png"group-title="ARGENTINA",BAYRESTV HD
+https://streaming01.mikrolive.tv/bayrestv/live/chunklist_w963757112.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/3994zd1M/images-74.png"group-title="ARGENTINA",EL MAGO TV
+https://183.giatvcdn.com/ssh101/ssh101/elmagotv2/chunks.m3u8
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQYDQpGC9ZjnjPfzQ76ZlFpMYlQycpyct2ll_3U4PVPCM-ix2D6XJm1unc&s=10"group-title="ARGENTINA",JAM MDP
+https://master.tucableip.com/OBSRT/tracks-v1a1/mono.ts.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bghm9VxG/file-0000000051c4720eb15913158192c9a4.png"group-title="ARGENTINA", MAXCINE KIDS
+https://183.giatvcdn.com/giatvplayout7/giatv-209909/tracks-v1a1/mono.ts.m3u8
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BVznpNXn/file-0000000043d4720eb408b8f38cc61d5c.png"group-title="ARGENTINA",TELECREATIVA
+https://panel.host-live.com:19360/8012/8012.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/vx30pQNK/1780597156420.png"group-title="ARGENTINA",TELEMIX HD
+https://183.giatvcdn.com/giatv/giatv-telemixenvivo/telemixenvivo/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tPw9X7vj/Screenshot-20260222-193603-1.png"group-title="ARGENTINA",3 PINAMAR 
+https://intelincloud01.com.ar/hls/cn3/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://tinyurl.com/Magicateve"group-title="ARGENTINA", CIUDADMAGICATV
+https://183.giatvcdn.com/akamaissh101/ssh101/verycoolfgr/chunks.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/6yrATHydh3w/sddefault.jpg"group-title="ARGENTINA",EL TRECE
+https://stream-cdn-iad3.vaughnsoft.net/play/live_juan_13tv.flv
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/6yrATHydh3w/sddefault.jpg"group-title="ARGENTINA ",EL TRECE II
+http://dejatedemamadas.neospaxy.top:8080/5621769503504/95d25a121aa7/10077
+
+
+#EXTINF:-1 tvg-logo="https://images.produ.com/wp-content/uploads/2026/01/14154237/bigwp-TelefeStudios-948x594.jpg"group-title="ARGENTINA",TELEFE
+http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://images.produ.com/wp-content/uploads/2026/01/14154237/bigwp-TelefeStudios-948x594.jpg"group-title="ARGENTINA",TELEFE ll
+https://cdn.sensa.com.ar/live/eds/Telefe/live_dash_cld/Telefe.mpd
+
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/C_RnFD6xiX8/sddefault.jpg"group-title="ARGENTINA",CANAL 26
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/0/playlist.m3u8?uid=d1ab8e18c3a4e4fdc5b8b00e287498d9
+
+#EXTINF:-1 tvg-logo="https://media.licdn.com/dms/image/v2/C4E1BAQHeTbMkwPcJuw/company-background_10000/company-background_10000/0/1584626904726/canal_net_tv_cover?e=2147483647&v=beta&t=UwroqS9ybrgQAFzNUXrxZoqnIhoo0ckyuCNiAbrNkyU"group-title="ARGENTINA", NET TV
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://codigoprovincia.gba.gob.ar/sites/default/files/styles/slidelg/public/profesionales/fotos/LOGO%20GRANDE.png.webp"grou-titl"="ARGENTINA",ARGENTINISIMA
+https://stream1.sersat.com/hls/argentinisima.m3u8
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://unife.mx/wp-content/uploads/2025/11/Mdiakit-partes-ventas.jpg"group-title="ARGENTINA",UNIFE TV
+https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/mono.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://chisme.com.ar/wp-content/uploads/2026/09/alpha-TV.jpg"group-title="ARGENTINA",ALPHA TV
+
+
+#EXTINF:-1 tvg-logo="https://cms.evangelicodigital.com/upload/imagenes/62f4cf1fcb7e5_canal-luz-G.jpg"group-title="ARGENTINA",CANAL LUZ
+https://g2.vxral-slo.transport.edge-access.net:443/a11/ngrp:canal_luz01-100009_all/canal_luz01-100009_1080p/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jKSRhQz/fondo-papel-tapiz-artistico-borroso-colorido-58702-8553.png"group-title="ARGENTINA",ALTAR TV HD
+https://vidartv2.todostreaming.es/live/radiovida-altar724.m3u8
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMQTOf8HyisbF9Ac7LM_2BmU4jQvG7yUHBv-P_ycEZursOH3djNKGv8Y&s=10"group-title=ARGENTINA",SOLIDARIA TV 
+https://canadaremar2.todostreaming.es/live/solidariatv-webhd.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4Z18H1Jk/fondo-abstracto-oscuro-1048-1920.png"group-title="ARGENTINA",PANC TV
+https://panctv.ddns.net/hls/ar/live.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQZuh_eg0dht96a5qaerndZiJfHlqkDOi_TLPFNxsaivmthS5aZRcsfaGM&s=10"group-title="ARGENTINA",TELEMAX
+https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.5900.tv/storage/thumbnails/RJqZv1cxmng1hrA9lfPhSlnXKTMTZ40TdQmBdW64.jpg"group-title="ARGENTINA", TIERRAMIA
+https://stream-gtlc.telecentro.net.ar/hls/tierramiahls/0/playlist.m3u8?uid=3602db85b7b057add1eaede96802d569
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/330px-Russia-today-logo.svg.png"group-title="ARGENTINA",RT HD
+https://rt-esp.rttv.com:443/live/rtesp/playlist_4500Kb.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HispanTv_logo.svg/3840px-HispanTv_logo.svg.png"group-title="ARGENTINA",HISPANTV
+https://live.presstv.ir/hls/hispantv.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://assets-global.website-files.com/605a3cacba514a77ca2e6ab5/6065f6834c6c7c875c2c1c16_dwe.png"group-title="ARGENTINA",DW ESPAÑOL
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream04/streamPlaylist.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nMfXKRY7/file-00000000e454820ea6ec23736d49c485.png"group-title="ARGENTINA", RESTELLI TV
+https://183.giatvcdn.com/giatvplayout7/giatv-208744/tracks-v1a1/mono.ts.m3u8
+
+
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://television.com.ar/wp-content/uploads/2024/05/AmericaLogo2020.jpg"group-title="ARGENTINA", AMÉRICA TV
+http://dejatedemamadas.neospaxy.top:8080/5621769503504/95d25a121aa7/10072
+
+
+#EXTINF:-1 tvg-logo=""group-title="ARGENTINA ",
+
+
+
+
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2025/04/A24-Logo-New.png"group-title="ARGENTINA",A24
+
+
+
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/doblaje/images/a/a8/Ciudadmagazine-logonuevo.png/revision/latest?cb=20200203001356&path-prefix=es"group-title="ARGENTINA",MAGAZINE
+https://livetrx01.vodgc.net/live-01-07-ciudad.vodgc.net/tracks-v3a1/mono.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png"group-title="ARGENTINA",TELEFE II
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/Canal_9_2015.png"group-title="ARGENTINA",EL NUEVE
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fb/Cr%C3%B3nica_TV_logotipo_%282016%29.png"group-title="ARGENTINA", CRÓNICA TV
+
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/TN_todo_noticias_logo.svg/1280px-TN_todo_noticias_logo.svg.png"group-title="ARGENTINA",TN
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="ARGENTINA",
+
+
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Logo-c5n.svg/3840px-Logo-c5n.svg.png"group-title="ARGENTINA",C5N
+
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/81/LN%2B.png"group-title="ARGENTINA",LN+
+
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/TVP_-_Televisi%C3%B3n_P%C3%BAblica_%282021%29.svg/1280px-TVP_-_Televisi%C3%B3n_P%C3%BAblica_%282021%29.svg.png"group-title="ARGENTINA",TV PUBLICA
+
+
+
+#EXTINF:-1 tvg-logo="https://cdn2.storage.foromedios.com/original/3X/a/7/a7a69b52617e4f5d0d927062b28dfb95532029c2.png"group-title="ARGENTINA",AR|12
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/wAjzxzTenYM/maxresdefault.jpg"group-title="ARGENTINA",ELONCE
+
+
+
+
+#EXTINF:-1 tvg-logo="https://www.teleonline.tv/wp-content/uploads/2024/07/canal-34-hd-san-juan-800x450.jpg"group-title="ARGENTINA", CANAL 34 HD
+http://streamyes.alsolnet.com/canal34hd/live/chunklist_w638979893.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twNq72rC/1776360821019-1.png"group-title="ARGENTINA",11 DIGITAL 
+https://183.giatvcdn.com/giatv/giatv-ojodigital/ojodigital/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://cms.evangelicodigital.com/upload/imagenes/62f4cf1fcb7e5_canal-luz-G.jpg"group-title="ARGENTINA",CanalLUZ
+https://g5.vxral-slo.transport.edge-access.net/a11/ngrp:canal_luz01-100009_all/canal_luz01-100009_1080p/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/250Ll42K2Ig/maxresdefault.jpg"group-title="ARGENTINA",MULTIVISION HD
+https://videostream.shockmedia.com.ar:19360/multivisionfederal/multivisionfederal.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://media.losandes.com.ar/p/e0f7c5b0ef8de6e7924b0f6631fe951c/adjuntos/368/imagenes/100/032/0100032794/1000x0/smart/otra-baja-importante-la-tv-mendocina-una-figura-canal-9-deja-la-pantalla-dedicarse-un-nuevo-proyecto-foto-web.jpg"group-title="ARGENTINA",TELEVIDA
+https://unlimited1-saopaulo.dps.live/televidaar/televidaar.smil/televidaar/livestream1/chunks.m3u8
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpGJDQp52d5l3whdtrx9Rt4W8r1cDliWP_okbRMNY6vw&s=10"group-title="ARGENTINA",CUATRO 
+https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/chunks.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://mir-s3-cdn-cf.behance.net/projects/404/7f112d143737957.Y3JvcCw4MDgsNjMyLDAsMA.jpg"group-title="ARGENTINA",
+
+
+#EXTINF:-1 tvg-logo="https://mir-s3-cdn-cf.behance.net/projects/404/7f112d143737957.Y3JvcCw4MDgsNjMyLDAsMA.jpg"group-title="ARGENTINA",C2
+https://nd106.republicaservers.com:4433/hls/canal2misioness/2_1/index.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN82miUBGR0XVzbFL19ZgafF9Dav0yyrETs8dWLW0p7qeb-74ZYc5tLE1O&s=10"group-title="ARGENTINA",CANAL 7
+https://stream.arcast.com.ar/envivo/castv/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/3WW-Vj1UMXI/hqdefault.jpg"group-title="ARGENTINA",7 NEUQUÉN 
+https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/chunklist_w1959345832_b2628000.m3u8
+
+#EXTINF:-1 tvg-logo="https://canal12web.com/wp-content/uploads/canal12/og/og-12252-facebook-649639-wm1768603849.jpg"group-title="ARGENTINA",12 NEUQUÉN 
+https://nd106.republicaservers.com:4433/hls/c7827/index.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b0/13rioja.png/revision/latest?cb=20210526011004&path-prefix=es"group-title="ARGENTINA",CANAL 13 HD LA RIOJA
+http://arcast.net:1935/mp/mp/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/k_AcIFPMoG8/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBs2_YuGSZvDKrEhVa7QpqDSnkf_A"group-title="ARGENTINA",247 NOTICIAS
+https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-09-14-f7e7b197-afd0-491e-a55e-3000e4189803.png"group-title="ARGENTINA",CANAL21
+https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLvbkm4v9zUeHcr1GzN1ke09t5x-_70MsMG5bbstfhsihDhLhJblnNdWVY&s=10"group-title="ARGENTINA",7 JUJUY 
+https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/3Y9xW24K/Canal-13-Jujuy-en-vivo-Online.png"group-title="ARGENTINA",TRECE HD
+https://genexservicios.com:19360/canal13jujuy/canal13jujuy.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzpPBhPVM7OGlPYsbFs6BHzA8W1fql1buHeIFeIPNovo3AAUC_Lam2S3g&s=10"group-title="ARGENTINA",TLS 
+https://cdn1.tvlin.net/open/telesol/chunks.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://cdn.imgpile.com/f/pg9qTIq_lg.webp"group-title="ARGENTINA",CANAL 9 SAN LUIS
+https://edge.enhdtv.com/canal9sanluis/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LdrsZvxF/1792809364673.jpg"group-title="ARGENTINA", DIARIO PLUS
+https://stmv6.voxtvhd.com.br/radioplus881aut/radioplus881aut/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://xama.tv/images/logo-xama-01.png"group-title="ARGENTINA",XAMA TV
+https://srs.unsj.edu.ar/live/xama/xama.flv
+
+
+#EXTINF:-1 tvg-logo="https://www.teleonline.tv/wp-content/uploads/2024/07/13-max-tv-corrientes-800x450.jpg"group-title="ARGENTINA",13MAX
+https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/chunklist_w873221912.m3u8
+
+
+#EXTINF:-1 tvg-logo=""group-title="ARGENTINA", TELEPOSADAS
+https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://www.teleonline.tv/wp-content/uploads/2024/07/canal-4-san-juan-800x450.jpg"group-title="ARGENTINA",EL 4 SAN JUAN 
+https://streamlov.alsolnet.com/canal4sanjuan/live/chunklist_w318490892.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://www.teleonline.tv/wp-content/uploads/2024/07/corrientes-tv-800x450.jpg"group-title="ARGENTINA",CORRIENTES TV HD
+https://vivo.solumedia.com:19360/telemedia/telemedia.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://apn.lapampa.gob.ar/images/noticias/62ab393d701fd.jpg"group-title="ARGENTINA", TELEVISIÓN PÚBLICA 
+https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/PvZyqsqH/3ky-OPh-NW-1200x0-1-1.png"group-title="ARGENTINA",CANAL 11
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/vNU5j_QaI7U/maxresdefault.jpg"group-title="ARGENTINA",CANAL 8
+https://183.giatvcdn.com/akamaissh101/ssh101/canal8sanjuan/playlist.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://cadenametro.com.ar/storage/multimedios/April2025/wLfqZReeQRImBGe1wfBJ.jpeg"group-title="ARGENTINA",METRO TV 18.1
+https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/gAQKCzSWql0/maxresdefault.jpg"group-title="ARGENTINA",SICARDITV HD  18.2
+https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/b57Q9kcL/images-62.png"group-title="ARGENTINA", UNIVERSO
+https://183.giatvcdn.com/giatv/giatv-universotv/universotv/chunks.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmQZMlJv7SKiHpiujOnH5tjN1s6YolS6G3HX2TeM1dOCiwG0DuoMLNNyam&s=10"group-title="ARGENTINA",PUCARA
+https://stmvideo1.livecastv.com/fmpucara/fmpucara/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://bellohorizonte.com.ar/wp-content/uploads/2025/12/487750195_1282079193924940_762925605084316448_n-Edited.png"group-title="ARGENTINA",BELLO HORIZONTE 
+https://183.giatvcdn.com/giatv/giatv-horizonte/horizonte/chunks.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAMQ4ZP9xWqvkChMTSIF5SV-DkqpvWaflPaMFGAOPwy4Qw5841hmBPABo&s=10"group-title="ARGENTINA",TDC
+https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://tinyurl.com/K1ngd0mtv"group-title="ARGENTINA", KINGDOM TV HD  19.1 TDA MZA
+https://play.nexolife.com:443/mendozaTV/7b7a53e239400a13bd6be6c91c4f6c4e.sdp/chunks.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV0Iew_uLEajKMHOVVUNDQlCLqgHVG5uXugbZlmtdyaEy-xP5nPJOD-Sk&s=10"group-title="ARGENTINA",TIV
+https://videohd.live:19360/8008/8008.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://tvmas.com.ar/wp-content/uploads/2019/02/logo-tvmas-1.png"group-title="ARGENTINA",TV+
+https://tv.streamcasthd.com:3450/live/tvmaslive.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/member/2026-09-24-5534ff9d-3b0a-44bd-b4d4-56a74e170831.png"group-title="ARGENTINA",JTV
+https://streaming.jtamendoza.com/hls/0/stream.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://canalcuatroposadas.com.ar/wp-content/uploads/2026/04/Logo-chico-2.png"group-title="ARGENTINA", CANAL 4 HD  POSADAS
+http://iptv.ixfo.com.ar:8081/live/C4POS/playlist.m3u8
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/462168942698446848/aD89IHFa_400x400.png"group-title="ARGENTINA",CANAL 7 SALTA
+https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://tinyurl.com/Sieteju"group-title="ARGENTINA",7JUJUY
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://tinyurl.com/Pueblocinco"group-title="ARGENTINA",5 EL PUEBLO 
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://arcast.com.ar/canal9web/9litoralposter.jpg"group-title="ARGENTINA", CANAL 9 HD LITORAL
+https://stream.arcast.live/canal9litoralhd/ngrp:canal9litoralhd_all/chunklist_w2081867568_b1432576.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://static.misionesonline.news/wp-content/uploads/2014/09/Canal-9.jpg"group-title="ARGENTINA", CANAL 9 HD MISIONES
+https://panel.host-live.com:19360/8076/8076.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-09-12-8674f5fd-afa0-452a-bef4-55dbe7618dcd.png"group-title="ARGENTINA",COSMOS TV HD
+https://canaletaplus.com:3922/live/cosmoslive.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/_36SNgV5D-0/maxresdefault.jpg"group-title="ARGENTINA",EL 9 
+http://coninfo.net:1935/9linklivert/smil:9linkmultibr.smil/chunklist_w1546314826_b2044100_sleng.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-09-14-234a76d7-f32b-4bc2-a662-2c02d9a53ffe.png"group-title="ARGENTINA",CANAL 8 ROSARIO
+https://stmv4.voxtvhd.com.br/canal8ros/canal8ros/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMdaXO9LomKLCZlwzbF7gWOE3hQPFAmtQ9RwPoMehzw2-UoU3QutWqGPk&s=10"group-title="ARGENTINA",CANAL 4 HD
+https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/chunklist_w1929733198_b4128000.m3u8
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pjV1gdBS/Photoroom-20250616-002323.png"group-title="ARGENTINA",CANAL 12 HD
+
+
+
+
 
 
 
