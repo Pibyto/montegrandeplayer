@@ -917,6 +917,9 @@ https://183.giatvcdn.com/ssh101/ssh101/max16/playlist.m3u8
 
 
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jP7jPqdp/IMG-20261215-WA0055.jpg"group-title="KIDS",CARTOON NETWORK 
+https://envivo.cncity.live/hls/envivo.m3u8?fbclid=IwdGRjcAWOW2VjbGNrBY5bXWV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfX_BgPGs1-0dgo6hZG2IVCPnlMeiao1lCZk7y-KkGd2-p7tyc4YYOcniCfow_aem_mGXCcbFF9J7GL_zvIQ4CzA
+
 
 #EXTINF:-1 tvg-logo="https://tinyurl.com/Chavitoo"group-title="KIDS",CHAVO
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
@@ -1039,6 +1042,10 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210703/playlist.m3u8
 #########(CINE PREMIER)###########
 
 
+
+
+#EXTINF:-1 tvg-logo="https://downloadr2.apkmirror.com/wp-content/uploads/2023/05/10/6470b819a0256-384x384.png"group-title="CINE PREMIER", HORROR BITES
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/480280.ts
 
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/bNYoAEREWks/maxresdefault.jpg"group-title="CINE PREMIER",CINESONY
