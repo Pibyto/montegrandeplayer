@@ -669,26 +669,16 @@ https://stmv5.voxtvhd.com.br/canalrex/canalrex/playlist.m3u8
 https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 
-
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/nM09wP6Z/realistic-neon-lights-background-23-2148903052-2.png"group-title="CINE PREMIUM",ENT EXTREME
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
-
-
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/kgtj0hws/realistic-neon-lights-background-23-2148903052-4.png"group-title="CINE PREMIUM",ENT COMEDY
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 
-
-
-
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/tpcBPNCW/realistic-neon-lights-background-23-2148903052.png"group-title="CINE PREMIUM",ENT LIFE
 https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
-
-
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ZRyRDLjk/realistic-neon-lights-background-23-2148903052-1.png"group-title="CINE PREMIUM",ENT DRAMA
@@ -1231,6 +1221,93 @@ https://a-cdn.klowdtv.com:443/live1/cine_720p/chunks.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRKQJNpp/28-s.png"group-title="CINE PREMIER",SONY THILLER
 
+
+
+
+
+
+
+
+
+
+#############( ENT )##############
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nszz9RHZ/realistic-neon-lights-background-23-2148903052-3.png"group-title="CINE ENT",ENT MOVIES
+https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nM09wP6Z/realistic-neon-lights-background-23-2148903052-2.png"group-title="CINE ENT",ENT EXTREME
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/kgtj0hws/realistic-neon-lights-background-23-2148903052-4.png"group-title="CINE ENT",ENT COMEDY
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tpcBPNCW/realistic-neon-lights-background-23-2148903052.png"group-title="CINE ENT",ENT LIFE
+https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZRyRDLjk/realistic-neon-lights-background-23-2148903052-1.png"group-title="CINE ENT",ENT DRAMA
+https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+
+
+
+
+
+#############( FMH )##############
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://vumbnail.com/677522013.jpg"group-title="CINE PREMIER",FMH MOVIE 
+http://45.186.254.75:8000/play/a07j/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://vumbnail.com/698405945.jpg"group-title="CINE PREMIER",FMH FAMILY
+http://190.60.39.220:8000/play/a01v/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCbk6iQ-BMKthjAyZM6ZmqhOvaCs2fR5orz9Fo2bc6&s=10"group-title="CINE FMH",FMH KIDS
+http://190.60.39.220:8000/play/a01w/index.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://fmh.la/img/logo_animotion2.png"group-title="CINE FMH",FMH ANIMOTION
+http://181.78.21.171:8000/play/a099/index.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XfzD48vG/logo-atlas.png"group-title="CINE FMH",FMH ATLAS
+http://190.60.39.220:8000/play/a01u/index.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_5SWgu8sXFUNWQ3La5CDUbHGTTwpS6aRPfHuRFmAnhB5O-6xZNNGIMNdx&s=10"group-title="CINE FMH",FMH RE WIND
+http://181.79.92.47:18000/play/a01n/index.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://fmh.la/img/logo_farwest.png"group-title="CINE FMH",FMH FAR WEST
+http://201.186.41.99:8001/play/a06l/index.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/cKf6TWKr/logo-flashback.png"group-title="CINE FMH",FMH FLASHBACK
+http://201.186.41.99:8001/play/a06m/index.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://fmh.la/img/logo_kizzi.png"group-title="CINE FMH",FMH KIZZI
+http://181.78.21.171:8000/play/a09d/index.m3u8
 
 
 
