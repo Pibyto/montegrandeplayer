@@ -1239,13 +1239,14 @@ https://a-cdn.klowdtv.com:443/live1/cine_720p/chunks.m3u8
 
 
 
-###########( TERROR )#############
+############( TERROR )##############################################
 
 
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/bDHB5WX/Screenshot-20261215-153656.png"group-title="CINE TERROR", HORROR PRIME VIDEO
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bDHB5WX/Screenshot-20261215-153656.png"group-title="CINE TERROR",HORROR PRIME VIDEO
 http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/475116.ts
 
 
@@ -1256,7 +1257,7 @@ http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/474225.ts
 
 
 
-#EXTINF:-1 tvg-logo="https://downloadr2.apkmirror.com/wp-content/uploads/2023/05/10/6470b819a0256-384x384.png"group-title="CINE TERROR", HORROR BITES
+#EXTINF:-1 tvg-logo="https://downloadr2.apkmirror.com/wp-content/uploads/2023/05/10/6470b819a0256-384x384.png"group-title="CINE TERROR",HORROR BITES
 http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/480280.ts
 
 
@@ -1273,7 +1274,7 @@ http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/479097.ts
 
 
 
-#EXTINF:-1 tvg-logo="http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/480058.ts"group-title="CINE TERROR",CLUB DEL MIEDO
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gLk08GQX/Screenshot-20261215-153233-1.png"group-title="CINE TERROR",CLUB DEL MIEDO
 http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/480058.ts
 
 
