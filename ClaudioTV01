@@ -318,7 +318,7 @@ https://d2nq34q0i1r3la.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da
 http://179.63.6.216:8000/play/a00p
 
 
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/1280px-TNT_Logo_2016.svg.png"group-title="CINE PREMIER",TNT
+#EXTINF:-1 tvg-logo="https://i.ibb.co/NdsTK8fK/TNT-Logo-2016-svg.png"group-title="CINE PREMIER",TNT
 http://205.235.6.29:8000/play/a0yr/index.m3u8?hls
 
 
@@ -327,26 +327,6 @@ http://205.235.6.29:8000/play/a0yr/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://img.rtve.es/v/15972954/square/?h=400"group-title="CINE PREMIER",STAR TVE
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
 
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/nszz9RHZ/realistic-neon-lights-background-23-2148903052-3.png"group-title="CINE PREMIER",ENT MOVIES
-https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/nM09wP6Z/realistic-neon-lights-background-23-2148903052-2.png"group-title="CINE PREMIER",ENT EXTREME
-https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kgtj0hws/realistic-neon-lights-background-23-2148903052-4.png"group-title="CINE PREMIER",ENT COMEDY
-https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/tpcBPNCW/realistic-neon-lights-background-23-2148903052.png"group-title="CINE PREMIER",ENT LIFE
-https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ZRyRDLjk/realistic-neon-lights-background-23-2148903052-1.png"group-title="CINE PREMIER",ENT DRAMA
-https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOspY0DemQf4NaEMxXnKQQKCpDwOfVCdtnZg&usqp=CAU"group-title="CINE PREMIER"SONY CHANNEL 
@@ -384,11 +364,11 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/tracks-v1a1/mo
 
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm4faGUs8V3prdCfZ-cAIsoztbSD42beSnDrjNVy1XIMUpTNp-WzSDGNM&s=10"group-title="CINE PREMIER",GOLDEN
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bjsSLK4t/Golden-logo.png"group-title="CINE PREMIER",GOLDEN
 http://181.224.255.210:8001/play/a0qg/index.m3u8?hls
 
 
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Warner_Bros._Discovery_%28symbol%29.svg/1280px-Warner_Bros._Discovery_%28symbol%29.svg.png"group-title="CINE PREMIER",WARNER 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/fYT8HjK4/Warner-Bros-Discovery-symbol-svg.png"group-title="CINE PREMIER",WARNER 
 http://205.235.6.29:8000/play/a0ys/index.m3u8?hls
 
 
@@ -401,13 +381,11 @@ http://205.235.6.29:8000/play/a0ys/index.m3u8?hls
 
 
 
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/FX_Logo_2023.svg/3840px-FX_Logo_2023.svg.png"group-title="CINE PREMIER",FX
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4nsmsmDp/FX-Logo-2023-svg.webp"group-title="CINE PREMIER",FX
 http://181.224.255.210:8001/play/a0ge/index.m3u8?hls
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/bNYoAEREWks/maxresdefault.jpg"group-title="CINE PREMIER",CINE SONY
-https://a-cdn.klowdtv.com:443/live1/cine_720p/chunks.m3u8
 
 
 
