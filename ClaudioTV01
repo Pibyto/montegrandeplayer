@@ -666,13 +666,13 @@ http://181.79.92.47:18000/play/a01n/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/MyG4LSx8/images-7-1.png"group-title="CINE FMH",FMH FAR WEST
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xSvcz9TS/images-7-1-3.png"group-title="CINE FMH",FMH FAR WEST
 http://201.186.41.99:8001/play/a06l/index.m3u8
 
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/cKf6TWKr/logo-flashback.png"group-title="CINE FMH",FMH FLASHBACK
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twshk06b/logo-flashback-1-1.png"group-title="CINE FMH",FMH FLASHBACK
 http://201.186.41.99:8001/play/a06m/index.m3u8
 
 
