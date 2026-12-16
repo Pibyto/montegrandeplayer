@@ -206,8 +206,7 @@ https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8
 https://59ef525c24caa.streamlock.net/telebrunca/telebrunca/chunklist_w413125513.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ch1kPKYT/images-15-2.png"group-title="CINE PREMIUM", BENDICIÓN CHANNEL 
-https://s.emisoras.tv:8081/bendicionchannel/tracks-v1a1/mono.ts.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DDTQr8c4/LOGO-BOMBI-TV-HORIZONTAL-V2-1-scaled.png"group-title="CINE PREMIUM",BOMBI TV
@@ -216,34 +215,6 @@ https://tv.arkeo.cl:1936/bombitv/bombitv/chunklist_w1423969722.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Ldfbk6rC/Photoroom-20250629-132738.png"group-title="CINE PREMIUM",TVS
 https://vcp10.myplaytv.com/tvs/tvs/chunklist_w989702023.m3u8
-
-
-
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-04-19-5fe2ce6c-9242-4b39-b719-547e682cd68c.png"group-title="CINE PREMIUM",+CINE
-
-
-
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-04-19-220156c8-2e18-4706-a57b-3b8d691d71d4.png"group-title="CINE PREMIUM",+CINE CLASSIC
-
-
-
-
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-04-19-1558b1a7-6e3f-40b1-ada0-f106ff98c48b.png"group-title="CINE PREMIUM",+CINE FAMILY
-
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Cinewar1"group-title="CINE PREMIUM",+CINE WAR
-
-
 
 
 
@@ -273,12 +244,19 @@ https://183.giatvcdn.com/ssh101/ssh101/max16/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://downloadr2.apkmirror.com/wp-content/uploads/2023/05/10/6470b819a0256-384x384.png"group-title="CINE PREMIER", HORROR BITES
-http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/480280.ts
+
 
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/bNYoAEREWks/maxresdefault.jpg"group-title="CINE PREMIER",CINESONY
 https://a-cdn.klowdtv.com/live1/cine_720p/chunks.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSepSnSQ9Vb7NqUYbYN9BdzBs8maX0aWukfsmUVXE0IMA&s=10"group-title="CINE PREMIER",STAR CHANNEL 
+http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WmJkZ4J/Background-16-1.png"group-title="CINE PREMIER", MOVIEFLIX
+https://183.giatvcdn.com/ssh101/ssh101/montegrandetv/chunks.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/r2RSKhTR/IMG-20261111-211823587-2.jpg"group-title="CINE PREMIER",AMC ESPAÑOL
@@ -416,8 +394,7 @@ http://181.224.255.210:8001/play/a0qg/index.m3u8?hls
 
 
  
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSepSnSQ9Vb7NqUYbYN9BdzBs8maX0aWukfsmUVXE0IMA&s=10"group-title="CINE PREMIER",STAR CHANNEL 
-http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
+
 
 
 #EXTINF:-1 tvg-logo=""group-title="CINE PREMIER", AMC
@@ -930,6 +907,56 @@ http://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES
 ##########( ARGENTINA )#############################################
 
 
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/6yrATHydh3w/sddefault.jpg"group-title="ARGENTINA",EL TRECE II
+http://dejatedemamadas.neospaxy.top:8080/5621769503504/95d25a121aa7/10077
+
+
+#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/C_RnFD6xiX8/sddefault.jpg"group-title="ARGENTINA",CANAL 26
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/0/playlist.m3u8?uid=d1ab8e18c3a4e4fdc5b8b00e287498d9
+
+#EXTINF:-1 tvg-logo="https://media.licdn.com/dms/image/v2/C4E1BAQHeTbMkwPcJuw/company-background_10000/company-background_10000/0/1584626904726/canal_net_tv_cover?e=2147483647&v=beta&t=UwroqS9ybrgQAFzNUXrxZoqnIhoo0ckyuCNiAbrNkyU"group-title="ARGENTINA", NET TV
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://codigoprovincia.gba.gob.ar/sites/default/files/styles/slidelg/public/profesionales/fotos/LOGO%20GRANDE.png.webp"grou-titl"="ARGENTINA",ARGENTINISIMA
+https://stream1.sersat.com/hls/argentinisima.m3u8
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://unife.mx/wp-content/uploads/2025/11/Mdiakit-partes-ventas.jpg"group-title="ARGENTINA",UNIFE TV
+https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/mono.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQZuh_eg0dht96a5qaerndZiJfHlqkDOi_TLPFNxsaivmthS5aZRcsfaGM&s=10"group-title="ARGENTINA",TELEMAX
+https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://www.5900.tv/storage/thumbnails/RJqZv1cxmng1hrA9lfPhSlnXKTMTZ40TdQmBdW64.jpg"group-title="ARGENTINA", TIERRAMIA
+https://stream-gtlc.telecentro.net.ar/hls/tierramiahls/0/playlist.m3u8?uid=3602db85b7b057add1eaede96802d569
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/330px-Russia-today-logo.svg.png"group-title="ARGENTINA",RT HD
+https://rt-esp.rttv.com:443/live/rtesp/playlist_4500Kb.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HispanTv_logo.svg/3840px-HispanTv_logo.svg.png"group-title="ARGENTINA",HISPANTV
+https://live.presstv.ir/hls/hispantv.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://assets-global.website-files.com/605a3cacba514a77ca2e6ab5/6065f6834c6c7c875c2c1c16_dwe.png"group-title="ARGENTINA",DW ESPAÑOL
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream04/streamPlaylist.m3u8
+
+
+
+
+
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/5hfbNnyk/Marvel-Logo-svg-1.png"group-title="ARGENTINA",MARVEL 2
 https://183.giatvcdn.com/ssh101/ssh101/imcu/playlist.m3u8
 
@@ -1039,8 +1066,7 @@ https://183.giatvcdn.com/akamaissh101/ssh101/verycoolfgr/chunks.m3u8
 https://stream-cdn-iad3.vaughnsoft.net/play/live_juan_13tv.flv
 
 
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/6yrATHydh3w/sddefault.jpg"group-title="ARGENTINA",EL TRECE II
-http://dejatedemamadas.neospaxy.top:8080/5621769503504/95d25a121aa7/10077
+
 
 
 #EXTINF:-1 tvg-logo="https://images.produ.com/wp-content/uploads/2026/01/14154237/bigwp-TelefeStudios-948x594.jpg"group-title="ARGENTINA",TELEFE
@@ -1049,26 +1075,6 @@ http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.produ.com/wp-content/uploads/2026/01/14154237/bigwp-TelefeStudios-948x594.jpg"group-title="ARGENTINA",TELEFE ll
 https://cdn.sensa.com.ar/live/eds/Telefe/live_dash_cld/Telefe.mpd
-
-#EXTINF:-1  tvg-logo="https://i.ytimg.com/vi/C_RnFD6xiX8/sddefault.jpg"group-title="ARGENTINA",CANAL 26
-https://stream-gtlc.telecentro.net.ar/hls/canal26hls/0/playlist.m3u8?uid=d1ab8e18c3a4e4fdc5b8b00e287498d9
-
-#EXTINF:-1 tvg-logo="https://media.licdn.com/dms/image/v2/C4E1BAQHeTbMkwPcJuw/company-background_10000/company-background_10000/0/1584626904726/canal_net_tv_cover?e=2147483647&v=beta&t=UwroqS9ybrgQAFzNUXrxZoqnIhoo0ckyuCNiAbrNkyU"group-title="ARGENTINA", NET TV
-https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://codigoprovincia.gba.gob.ar/sites/default/files/styles/slidelg/public/profesionales/fotos/LOGO%20GRANDE.png.webp"grou-titl"="ARGENTINA",ARGENTINISIMA
-https://stream1.sersat.com/hls/argentinisima.m3u8
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://unife.mx/wp-content/uploads/2025/11/Mdiakit-partes-ventas.jpg"group-title="ARGENTINA",UNIFE TV
-https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/mono.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://chisme.com.ar/wp-content/uploads/2026/09/alpha-TV.jpg"group-title="ARGENTINA",ALPHA TV
 
 
 #EXTINF:-1 tvg-logo="https://cms.evangelicodigital.com/upload/imagenes/62f4cf1fcb7e5_canal-luz-G.jpg"group-title="ARGENTINA",CANAL LUZ
@@ -1091,24 +1097,7 @@ https://canadaremar2.todostreaming.es/live/solidariatv-webhd.m3u8
 https://panctv.ddns.net/hls/ar/live.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQZuh_eg0dht96a5qaerndZiJfHlqkDOi_TLPFNxsaivmthS5aZRcsfaGM&s=10"group-title="ARGENTINA",TELEMAX
-https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.5900.tv/storage/thumbnails/RJqZv1cxmng1hrA9lfPhSlnXKTMTZ40TdQmBdW64.jpg"group-title="ARGENTINA", TIERRAMIA
-https://stream-gtlc.telecentro.net.ar/hls/tierramiahls/0/playlist.m3u8?uid=3602db85b7b057add1eaede96802d569
-
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/330px-Russia-today-logo.svg.png"group-title="ARGENTINA",RT HD
-https://rt-esp.rttv.com:443/live/rtesp/playlist_4500Kb.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/HispanTv_logo.svg/3840px-HispanTv_logo.svg.png"group-title="ARGENTINA",HISPANTV
-https://live.presstv.ir/hls/hispantv.m3u8
-
-
-
-#EXTINF:-1 tvg-logo="https://assets-global.website-files.com/605a3cacba514a77ca2e6ab5/6065f6834c6c7c875c2c1c16_dwe.png"group-title="ARGENTINA",DW ESPAÑOL
-https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream04/streamPlaylist.m3u8
 
 
 
