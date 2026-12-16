@@ -895,8 +895,7 @@ https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=W3bEnerG33k2026
 #EXTINF:-1 tvg-logo=""group-title="ANIME",BIT ME
 
 
-EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-h6cqz7BPhVBu1C6Ge8ke57Ab6knmzewqYJlkbvTgGOAuK48Fn_PYIvvz&s=10"group-title="ANIME",ENERGEEK FUN
-http://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES
+
 
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Naruto_logo.svg/3840px-Naruto_logo.svg.png"group-title="ANIME", NARUTO 
@@ -904,7 +903,8 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211970/tracks-v1a1/mono.ts.m3u8
 
 
 
-
+EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-h6cqz7BPhVBu1C6Ge8ke57Ab6knmzewqYJlkbvTgGOAuK48Fn_PYIvvz&s=10"group-title="ANIME",ENERGEEK FUN
+http://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES
 
 
 
@@ -1039,7 +1039,7 @@ https://183.giatvcdn.com/akamaissh101/ssh101/verycoolfgr/chunks.m3u8
 https://stream-cdn-iad3.vaughnsoft.net/play/live_juan_13tv.flv
 
 
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/6yrATHydh3w/sddefault.jpg"group-title="ARGENTINA ",EL TRECE II
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/6yrATHydh3w/sddefault.jpg"group-title="ARGENTINA",EL TRECE II
 http://dejatedemamadas.neospaxy.top:8080/5621769503504/95d25a121aa7/10077
 
 
@@ -1083,7 +1083,7 @@ https://vidartv2.todostreaming.es/live/radiovida-altar724.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMQTOf8HyisbF9Ac7LM_2BmU4jQvG7yUHBv-P_ycEZursOH3djNKGv8Y&s=10"group-title=ARGENTINA",SOLIDARIA TV 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMQTOf8HyisbF9Ac7LM_2BmU4jQvG7yUHBv-P_ycEZursOH3djNKGv8Y&s=10"group-title="ARGENTINA",SOLIDARIA TV 
 https://canadaremar2.todostreaming.es/live/solidariatv-webhd.m3u8
 
 
