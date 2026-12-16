@@ -477,13 +477,13 @@ http://200.59.191.177:8000/play/a00m/index.m3u8
 http://168.194.103.219:2550/play/a04v/index.m3u8
 
 
-#EXTINF:-1 tvg-logo=""group-title="CINE HBO",HBO COMEDY
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logofanon2/images/d/d1/HBO_Comedy_2014_%28Stacked%29.svg/revision/latest/scale-to-width-down/250?cb=20241025152053"group-title="CINE HBO",HBO COMEDY
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/332324.ts
 
 
 
-
-#EXTINF:-1 tvg-logo=""group-title="CINE HBO",HBO AVENTURE
-
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSopu8fodbCZQHqt_ZdRhoWdmzFd-zVuKCj_xf4vAlZyQ&s=10"group-title="CINE HBO",HBO AVENTURE
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/216067.ts
 
 
 #EXTINF:-1 tvg-logo="https://ecotel.com.ar/wp-content/uploads/2024/12/hbomundi.png"group-title="CINE HBO",HBO MUNDI
@@ -798,7 +798,7 @@ https://envivo.cncity.live/hls/envivo.m3u8?fbclid=IwdGRjcAWOW2VjbGNrBY5bXWV4dG4D
 
 
 #EXTINF:-1 tvg-logo="https://tinyurl.com/Chavitoo"group-title="KIDS",CHAVO
-https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
+https://183.giatvcdn.com/giatvplayout7/giatv-211465/tracks-v1a1/mono.ts.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/LDH9d0CB/Polish-20260713-152652011-6.png"group-title="KIDS", MAXCINE KIDS
@@ -888,21 +888,21 @@ https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=W3bEnerG33k2026
 
 
 EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-h6cqz7BPhVBu1C6Ge8ke57Ab6knmzewqYJlkbvTgGOAuK48Fn_PYIvvz&s=10"group-title="ANIME",ENERGEEK FUN
-
+http://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES
 
 
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Naruto_logo.svg/3840px-Naruto_logo.svg.png"group-title="ANIME", NARUTO 
-https://183.giatvcdn.com/giatvplayout7/giatv-211970/playlist.m3u8
+https://183.giatvcdn.com/giatvplayout7/giatv-211970/tracks-v1a1/mono.ts.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Postermax"group-title="ANIME", SPIDERMAN 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4g40qbBh/IMG-20261215-WA0241.jpg"group-title="ANIME", DISNEY XD
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/275036.ts
 
 
 
-
-#EXTINF:-1 tvg-logo=""group-title="ANIME",XMEN
-
+#EXTINF:-1 tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/e3fde515-2cc6-4b07-98ac-24bcbc3622b2/d879orh-ddae8f95-6795-4786-8334-3022ceafcb57.png"group-title="ANIME",TOON DISNEY 
+https://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/138059.ts
 
 
 
