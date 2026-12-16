@@ -530,7 +530,7 @@ http://45.130.161.15:8000/play/a03f/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/1280px-Universal_TV_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail"group-title="CINE UNIVERSAL",UNIVERSAL
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/1280px-Universal_TV_logo.svg.png"group-title="CINE UNIVERSAL",UNIVERSAL
 http://186.33.1.71:8000/play/a0ih/index.m3u8
 
 
@@ -700,7 +700,7 @@ http://181.78.21.171:8000/play/a09d/index.m3u8
 http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/476103.ts.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/doblaje/images/4/4a/Halloween_2007_logo.png/revision/latest?cb=20191031181553&path-prefix=es"group-title="CINE TERROR", HALLOWEEN CHANNEL
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/doblaje/images/4/4a/Halloween_2007_logo.png/revision/latest?cb=20191031181553&path-prefix=es"group-title="CINE TERROR",HALLOWEEN CHANNEL
 http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/275034.ts
 
 
