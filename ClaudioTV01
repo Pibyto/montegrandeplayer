@@ -599,7 +599,9 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/tracks-v1a1/mon
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ZRyRDLjk/realistic-neon-lights-background-23-2148903052-1.png"group-title="CINE ENT",ENT DRAMA
-https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+
 
 
 #EXTINF:-1 tvg-logo="https://www.40mediagroup.com/channels/ent-classic.webp"group-title="CINE ENT",ENT CLASSICS
