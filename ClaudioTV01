@@ -696,6 +696,14 @@ http://181.78.21.171:8000/play/a09d/index.m3u8
 
 
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMUAJv7D3yISVhg_J6OAhG42_in3WJObo1VbPyB0saVQ&s=10"group-title="CINE TERROR",SONY HORROR 
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/476103.ts.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/doblaje/images/4/4a/Halloween_2007_logo.png/revision/latest?cb=20191031181553&path-prefix=es"group-title="CINE TERROR", HALLOWEEN CHANNEL
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/275034.ts
+
+
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bDHB5WX/Screenshot-20261215-153656.png"group-title="CINE TERROR",HORROR PRIME VIDEO
 http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/475116.ts
@@ -718,6 +726,13 @@ http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/275039.ts
 
 
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XZyRjcqT/Screenshot-20261215-203617.png"group-title="CINE TERROR", SPOOKY TV 
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/475544.ts
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jkLgBJ3S/maxresdefault-1-1.png"group-title="CINE TERROR", DISNEY HORROR 
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/215980.ts
+
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/RG0rX0CL/Screenshot-20261215-152851.png"group-title="CINE TERROR",WARNER DE TERROR
 http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/479097.ts
@@ -729,9 +744,32 @@ http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/479097.ts
 http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/480058.ts
 
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tptWwMnY/Screenshot-20261215-210647.png"group-title="CINE TERROR",VIX CINE TERROR 
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/349900.ts
 
 
-#EXTINF:-1 tvg-logo=""group-title="CINE TERROR",
+#EXTINF:-1 tvg-logo="https://velcom.com.ar/logos-canales/l25.png"group-title="CINE TERROR",FREETV TERROR 
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/474673.ts
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yBPCDhbt/Screenshot-20261215-210221.png"group-title="CINE TERROR",CINE DE HORROR 
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/474222.ts
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/chHvFyZP/Screenshot-20261215-205810.png"group-title="CINE TERROR", HORROR FUN
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/479577.ts
+
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/M5QQR3br/Screenshot-20261215-205504.png"group-title="CINE TERROR", DIAMOND FILMS 
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/216068.ts
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ9AaYXyB6yLTUXLo0o4PiK0sYcSWaWaum7CPO7Q1HP3QDFusdpgXAbTY&s=10"group-title="CINE TERROR", HORRORRAMA
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/474213.ts
+
 
 
 
