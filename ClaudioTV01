@@ -259,7 +259,7 @@ http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/montegrandetv/chunks.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/r2RSKhTR/IMG-20261111-211823587-2.jpg"group-title="CINE PREMIER",AMC ESPAÑOL
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nNwxNHMW/AMC-Plus.png"group-title="CINE PREMIER",AMC ESPAÑOL
 https://4972c88f2f4c48bf9a9a5f4fd3623cbd.mediatailor.us-east-1.amazonaws.com/v1/manifest/0fb304b2320b25f067414d481a779b77db81760d/Vizio_AMCenEspanol/8b98c72a-ff0c-4f7d-b8d0-23b8393d6ce2/4.m3u8
 
 
@@ -271,7 +271,7 @@ https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master_5.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqRaIxjMsQBKfVur1plYW9ZPugaR4FMzTC4m-WhwRpGg&s=10"group-title="CINE PREMIER",Rumtime
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BH2XMFqB/Screenshot-20261216-100302.png"group-title="CINE PREMIER",Rumtime
 https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh_720.m3u8
 
 
@@ -280,18 +280,18 @@ http://45.228.234.62:8000/play/a06x/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa41MynwOKbcoj3MBs1MB7bR5oIKK9p-uBJiYybTug2w&s=10"group-title="CINE PREMIER",AMC SERIES
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ksTCsKLf/images-8-2.png"group-title="CINE PREMIER",AMC SERIES
 http://181.224.255.210:8001/play/a0qn/index.m3u8?hls
 
 
-#EXTINF:-1 tvg-logo="https://www.neeo.es/wp-content/uploads/2026/02/BBC-SERIES.jpg"group-title="CINE PREMIER",BBC SERIES 
+#EXTINF:-1 tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/990f75eb-172d-42a8-bd8f-899ab38ba394/dle346g-728533d3-6a0e-4302-85ef-e1d800e847ee.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi85OTBmNzVlYi0xNzJkLTQyYTgtYmQ4Zi04OTlhYjM4YmEzOTQvZGxlMzQ2Zy03Mjg1MzNkMy02YTBlLTQzMDItODVlZi1lMWQ4MDBlODQ3ZWUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.qpfxa0ELhoiGZHe6z_rbzj8dzlVssaWP8DXyhZBkR1Q"group-title="CINE PREMIER",BBC SERIES 
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/1080p/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bMKLvz61/cinemax-logo-png-seeklogo-302185.png"group-title="CINE PREMIER",CINEMAX
 http://200.59.191.177:8000/play/a0pk/index.m3u8?hls
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoV9ti0AlFjHasB1rH5q1kBGa8RsPg6USgcogySZe9iA&s=10"group-title="CINE PREMIER",RCN MAS
+#EXTINF:-1 tvg-logo="https://govel.com.ar/logos-canales/l12.png"group-title="CINE PREMIER",RCN MAS
 https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8
 
 
@@ -310,7 +310,7 @@ https://d3m8rnla2v9m5d.cloudfront.net/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/01/amc-western-canal.jpg?x=480&quality=80"group-title="CINE PREMIER",CINE WESTERN
+#EXTINF:-1 tvg-logo="https://www.tivify.es/wp-content/uploads/2024/02/Cine-western-1.png.webp"group-title="CINE PREMIER",CINE WESTERN
 https://d2nq34q0i1r3la.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/b5c39601-9994-4bf7-8402-879dc682097f/3.m3u8
 
 
@@ -324,7 +324,7 @@ http://205.235.6.29:8000/play/a0yr/index.m3u8?hls
 
 
 
-#EXTINF:-1 tvg-logo="https://img.rtve.es/v/15972954/square/?h=400"group-title="CINE PREMIER",STAR TVE
+#EXTINF:-1 tvg-logo="https://i.ibb.co/cXs3kw8M/Star-TVE-logo.png"group-title="CINE PREMIER",STAR TVE
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
 
 
