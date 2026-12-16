@@ -844,11 +844,11 @@ https://183.giatvcdn.com:443/akamaissh101/ssh101/monitvhd/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/G34c3GqN/1200x630wa.png"group-title="KIDS",TUCINE
 https://183.giatvcdn.com/akamaissh101/ssh101/xiomoz/chunks.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-04-19-c98a4dda-105a-438f-9ea2-ec59000de62d.png"group-title="KIDS",ENT CHANNEL
+#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/channels/ent-channel.webp"group-title="KIDS",ENT CHANNEL
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks-v1a1/mono.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-04-19-6f57f921-9009-4f58-a0a5-d3ab6f07b80d.png"group-title="KIDS",ENT FAMILY 
+#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/channels/ent-family.webp"group-title="KIDS",ENT FAMILY 
 https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 
@@ -862,6 +862,14 @@ https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 
 #EXTINF:-1 tvg-logo=""group-title="KIDS",
 
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4g40qbBh/IMG-20261215-WA0241.jpg"group-title="KIDS",DISNEY XD
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/275036.ts
+
+
+
+#EXTINF:-1 tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/e3fde515-2cc6-4b07-98ac-24bcbc3622b2/d879orh-ddae8f95-6795-4786-8334-3022ceafcb57.png"group-title="KIDS",TOON DISNEY 
+https://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/138059.ts
 
 
 
@@ -896,13 +904,7 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211970/tracks-v1a1/mono.ts.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/4g40qbBh/IMG-20261215-WA0241.jpg"group-title="ANIME", DISNEY XD
-http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/275036.ts
 
-
-
-#EXTINF:-1 tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/e3fde515-2cc6-4b07-98ac-24bcbc3622b2/d879orh-ddae8f95-6795-4786-8334-3022ceafcb57.png"group-title="ANIME",TOON DISNEY 
-https://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/138059.ts
 
 
 
@@ -954,11 +956,11 @@ https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Zz9hW54n/Screenshot-20260918-115244.png"group-title="ARGENTINA",LA PODEROSA TV
 https://videostream.shockmedia.com.ar/hls/canal21hd/canal21hd.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/BVMz9KPB/1797087886504-1.png"group-title="BUENOS AIRES",MGTV NETWORK 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BVMz9KPB/1797087886504-1.png"group-title="ARGENTINA",MGTV NETWORK 
 https://183.giatvcdn.com/giatvplayout7/giatv-209181/tracks-v1a1/mono.ts.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/KpypbjPt/file-0000000003b0820e97d2ce73a824cc0b.png"group-title="ARGENTINA", MGTV WORSHIP
+#EXTINF:-1 tvg-logo="https://i.ibb.co/KpypbjPt/file-0000000003b0820e97d2ce73a824cc0b.png"group-title="ARGENTINA",MGTV WORSHIP
 https://183.giatvcdn.com/giatvplayout7/giatv-212009/tracks-v1a1/mono.ts.m3u8
 
 
