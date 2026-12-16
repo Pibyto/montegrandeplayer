@@ -323,7 +323,10 @@ http://186.148.196.100:8000/play/a02o/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://www.thedailytelevision.com/sites/default/files/notas/imagenes/tnt_reface_1_002_vsta.jpg"group-title="CINE PREMIER",TNT
-http://186.33.26.18:8000/play/a0rn/index.m3u8
+http://205.235.6.29:8000/play/a0yr/index.m3u8?hls
+
+
+
 
 #EXTINF:-1 tvg-logo="https://img.rtve.es/v/15972954/square/?h=400"group-title="CINE PREMIER",STAR TVE
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
@@ -389,7 +392,8 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/tracks-v1a1/mo
 http://181.224.255.210:8001/play/a0qg/index.m3u8?hls
 
 
-#EXTINF:-1 tvg-logo=""group-title="CINE PREMIER",CINE PREMIUM 
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Warner_Bros._Discovery_%28symbol%29.svg/1280px-Warner_Bros._Discovery_%28symbol%29.svg.png"group-title="CINE PREMIER",WARNER 
+http://205.235.6.29:8000/play/a0ys/index.m3u8?hls
 
 
 
@@ -503,6 +507,11 @@ http://190.108.83.69:8000/play/a03k/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6YQnLzowpT327YpiM3mZ34uOkLCYFEGyMMG_TRf-g-Q&s=10"group-title="CINE UNIVERSAL",UNIVERSAL PREMIERE
 http://45.130.161.15:8000/play/a03f/index.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Logo_Studio_Universal.svg/3840px-Logo_Studio_Universal.svg.png"group-title="CINE UNIVERSAL",STUDIO UNIVERSAL
+http://200.59.191.177:8000/play/a0jo/index.m3u8?hls
 
 
 
