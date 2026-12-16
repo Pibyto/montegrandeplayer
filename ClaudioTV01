@@ -899,21 +899,21 @@ http://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES
 
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/Logo_Canal_13_200_8.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"group-title="ARGENTINA",EL TRECE II
+#EXTINF:-1 tvg-logo="https://www.nicepng.com/png/full/828-8283014_eltrece-logo-eltrece-logo-el-trece.png"group-title="ARGENTINA",EL TRECE II
 http://dejatedemamadas.neospaxy.top:8080/5621769503504/95d25a121aa7/10077
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png"group-title="ARGENTINA",TELEFE
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/97/Telefe_cordoba.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"group-title="ARGENTINA",TELEFE
 http://190.108.83.69:8000/play/a08l/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://television.com.ar/wp-content/uploads/2024/05/AmericaLogo2020.jpg"group-title="ARGENTINA", AMÉRICA TV
 http://dejatedemamadas.neospaxy.top:8080/5621769503504/95d25a121aa7/10072
 
-#EXTINF:-1  tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/1280px-Canal_26_logo_%282022%29.svg.png"group-title="ARGENTINA",CANAL 26
+#EXTINF:-1  tvg-logo="https://www.totalmedios.com/img/noticias/2026/12/6b12a9ec86087.jpg"group-title="ARGENTINA",CANAL 26
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/0/playlist.m3u8?uid=d1ab8e18c3a4e4fdc5b8b00e287498d9
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a5/Net_TV_logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"group-title="ARGENTINA", NET TV
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/21/NETTV2018.png/revision/latest/scale-to-width-down/200?cb=20181231230522"group-title="ARGENTINA", NET TV
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 
 
@@ -924,22 +924,22 @@ https://stream1.sersat.com/hls/argentinisima.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://unife.mx/wp-content/uploads/2025/11/Mdiakit-partes-ventas.jpg"group-title="ARGENTINA",UNIFE TV
+#EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2020/10/UNIFE-TV-en-vivo-Online-.png"group-title="ARGENTINA",UNIFE TV
 https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/mono.m3u8
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQZuh_eg0dht96a5qaerndZiJfHlqkDOi_TLPFNxsaivmthS5aZRcsfaGM&s=10"group-title="ARGENTINA",TELEMAX
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Telemax.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"group-title="ARGENTINA",TELEMAX
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://www.5900.tv/storage/thumbnails/RJqZv1cxmng1hrA9lfPhSlnXKTMTZ40TdQmBdW64.jpg"group-title="ARGENTINA", TIERRAMIA
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQa2OBgtMIulX8eLPiFLRMaGlngHNnHlLM1L8uIj-6vYHQUZ13p8sUQx8&s=10"group-title="ARGENTINA", TIERRAMIA
 https://stream-gtlc.telecentro.net.ar/hls/tierramiahls/0/playlist.m3u8?uid=3602db85b7b057add1eaede96802d569
 
 
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/3840px-Russia-today-logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail"group-title="ARGENTINA",RT HD
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/21/RT_America_Logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"group-title="ARGENTINA",RT HD
 https://rt-esp.rttv.com:443/live/rtesp/playlist_4500Kb.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/HispanTv_logo.svg/3840px-HispanTv_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail"group-title="ARGENTINA",HISPANTV
+#EXTINF:-1 tvg-logo="https://cdn.mitvstatic.com/channels/ar_hispan-tv_m.png"group-title="ARGENTINA",HISPANTV
 https://live.presstv.ir/hls/hispantv.m3u8
 
 
