@@ -574,11 +574,11 @@ http://superxlatino.com:8880/live/sole270325/22PLBAXkcuMV/414522.ts
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/nszz9RHZ/realistic-neon-lights-background-23-2148903052-3.png"group-title="CINE ENT",ENT MOVIES
+#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/channels/ent-movies.webp"group-title="CINE ENT",ENT MOVIES
 https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/nM09wP6Z/realistic-neon-lights-background-23-2148903052-2.png"group-title="CINE ENT",ENT EXTREME
+#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/channels/ent-extreme.webp"group-title="CINE ENT",ENT EXTREME
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 
@@ -590,15 +590,15 @@ https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks
 https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kgtj0hws/realistic-neon-lights-background-23-2148903052-4.png"group-title="CINE ENT",ENT COMEDY
+#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/channels/ent-comedy.webp"group-title="CINE ENT",ENT COMEDY
 https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/tpcBPNCW/realistic-neon-lights-background-23-2148903052.png"group-title="CINE ENT",ENT LIFE
+#EXTINF:-1 tvg-logo="https://i.ibb.co/sp81vZ4Z/ent-life.png"group-title="CINE ENT",ENT LIFE
 https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ZRyRDLjk/realistic-neon-lights-background-23-2148903052-1.png"group-title="CINE ENT",ENT DRAMA
+#EXTINF:-1 tvg-logo="https://i.ibb.co/KSxH3kg/ent-drama.png"group-title="CINE ENT",ENT DRAMA
 https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 
