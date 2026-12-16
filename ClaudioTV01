@@ -247,7 +247,7 @@ https://183.giatvcdn.com/ssh101/ssh101/max16/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/bNYoAEREWks/maxresdefault.jpg"group-title="CINE PREMIER",CINESONY
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/fb/Sony_Cine_2021_Logo.png/revision/latest?cb=20210222022500&path-prefix=es"group-title="CINE PREMIER",CINESONY
 https://a-cdn.klowdtv.com/live1/cine_720p/chunks.m3u8
 
 
@@ -264,16 +264,11 @@ https://4972c88f2f4c48bf9a9a5f4fd3623cbd.mediatailor.us-east-1.amazonaws.com/v1/
 
 
 
-#EXTINF:-1 tvg-logo="https://brandemia.org/wp-content/uploads/2013/02/logo_telemundo_principal.jpg"group-title="CINE PREMIER",TELEMUNDO ACCION
+#EXTINF:-1 tvg-logo="https://www.xumo.com/_next/image?url=%2Fstatic%2Fimages%2Frefresh%2F2025%2Fadvertising-logos%2Fcontent-2-3.jpg&w=3840&q=75&langtarget=es"group-title="CINE PREMIER",TELEMUNDO ACCION
 https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master_5.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://vumbnail.com/677522013.jpg"group-title="CINE PREMIER",FMH MOVIE 
-http://45.186.254.75:8000/play/a07j/index.m3u8
 
-
-#EXTINF:-1 tvg-logo="https://vumbnail.com/698405945.jpg"group-title="CINE PREMIER",FMH FAMILY
-http://45.186.254.75:8000/play/a07l/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqRaIxjMsQBKfVur1plYW9ZPugaR4FMzTC4m-WhwRpGg&s=10"group-title="CINE PREMIER",Rumtime
@@ -293,7 +288,7 @@ http://181.224.255.210:8001/play/a0qn/index.m3u8?hls
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/1080p/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/11/Cinemax_%28Yellow%29.svg"group-title="CINE PREMIER",CINEMAX
+#EXTINF:-1 tvg-logo="https://i.ibb.co/KzpV2DJP/611-cinemax-1.png"group-title="CINE PREMIER",CINEMAX
 http://200.59.191.177:8000/play/a0pk/index.m3u8?hls
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoV9ti0AlFjHasB1rH5q1kBGa8RsPg6USgcogySZe9iA&s=10"group-title="CINE PREMIER",RCN MAS
