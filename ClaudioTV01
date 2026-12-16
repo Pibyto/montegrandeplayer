@@ -255,7 +255,7 @@ https://a-cdn.klowdtv.com/live1/cine_720p/chunks.m3u8
 http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5WmJkZ4J/Background-16-1.png"group-title="CINE PREMIER", MOVIEFLIX
+#EXTINF:-1 tvg-logo="https://i.ibb.co/spp487NN/cinemax-logo-png-seeklogo-302185-1.png"group-title="CINE PREMIER", MOVIEFLIX
 https://183.giatvcdn.com/ssh101/ssh101/montegrandetv/chunks.m3u8
 
 
@@ -288,38 +288,37 @@ http://181.224.255.210:8001/play/a0qn/index.m3u8?hls
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/1080p/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/KzpV2DJP/611-cinemax-1.png"group-title="CINE PREMIER",CINEMAX
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bMKLvz61/cinemax-logo-png-seeklogo-302185.png"group-title="CINE PREMIER",CINEMAX
 http://200.59.191.177:8000/play/a0pk/index.m3u8?hls
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoV9ti0AlFjHasB1rH5q1kBGa8RsPg6USgcogySZe9iA&s=10"group-title="CINE PREMIER",RCN MAS
 https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://timnetworks.tv/wp-content/uploads/2022/11/WhatsApp-Image-2022-11-09-at-8.04.23-PM.jpeg"group-title="CINE PREMIER",CINE FAMILIAR
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tTkfYXVh/cine-familiar-logo.png"group-title="CINE PREMIER",CINE FAMILIAR
 http://181.78.8.199:8000/play/a09p/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/Z8C6dto0Qjc/maxresdefault.jpg"group-title="CINE PREMIER",SONY ACTION
+#EXTINF:-1 tvg-logo="https://i.ibb.co/8g92Ky84/Screenshot-20261216-084628.png"group-title="CINE PREMIER",SONY ACTION
 https://de9yx47crxs6l.cloudfront.net/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://cdn.avpasion.com/wp-content/uploads/2024/04/los-canales-fast-gratuitos-sony-one-disponibles-televisores-lg-02.jpg"group-title="CINE PREMIER",SONY COMEDIA
+#EXTINF:-1 tvg-logo="https://i.ibb.co/svF6hb1F/Screenshot-20261216-084728.png"group-title="CINE PREMIER",SONY COMEDIA
 https://d3m8rnla2v9m5d.cloudfront.net/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQur1JiT0TL356cfvYRYQ0KIVtiIy6_xHz23JmQKdanqNaKbE02oQ4c-fI&s=10"group-title="CINE PREMIER", CINE ESTRELLA TV
-https://aegis-cloudfront-1.tubi.video/e1921b21-6cd6-4b21-bb46-832cbb74485c/playlistR1080P.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/01/amc-western-canal.jpg?x=480&quality=80"group-title="CINE PREMIER",CINE WESTERN
 https://d2nq34q0i1r3la.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/b5c39601-9994-4bf7-8402-879dc682097f/3.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/592020149428735.63284a1ac8cc2.jpg"group-title="CINE PREMIER", CINECANAL
+#EXTINF:-1 tvg-logo="https://i.ibb.co/spHLwC78/maxresdefault-4-3.png"group-title="CINE PREMIER", CINECANAL
 http://179.63.6.216:8000/play/a00p
 
 
-#EXTINF:-1 tvg-logo="https://www.thedailytelevision.com/sites/default/files/notas/imagenes/tnt_reface_1_002_vsta.jpg"group-title="CINE PREMIER",TNT
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/1280px-TNT_Logo_2016.svg.png"group-title="CINE PREMIER",TNT
 http://205.235.6.29:8000/play/a0yr/index.m3u8?hls
 
 
@@ -434,7 +433,7 @@ http://190.60.60.114:8000/play/a04d/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/hbo-2-logo-png-transparent.png"group-title="CINE HBO",HBO2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/prhvNhd0/kisspng-hbo-2-television-show-streaming-media-production-company-5b408426580c70-37946365153095479036.png"group-title="CINE HBO",HBO2
 http://167.250.223.26:9998/play/a00m/index.m3u8
 
 
