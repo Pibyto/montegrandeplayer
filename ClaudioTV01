@@ -607,8 +607,7 @@ http://superxlatino.com:8880/live/sole270325/22PLBAXkcuMV/414522.ts
 https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/channels/ent-extreme.webp"group-title="CINE ENT",ENT EXTREME
-https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="https://www.40mediagroup.com/channels/ent-channel.webp"group-title="CINE ENT",ENT CHANNEL
@@ -617,6 +616,10 @@ https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks
 
 #EXTINF:-1 tvg-logo="https://www.40mediagroup.com/channels/ent-family.webp"group-title="CINE ENT",ENT FAMILY 
 https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/channels/ent-extreme.webp"group-title="CINE ENT",ENT EXTREME
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://www.40mediagroup.com/channels/ent-comedy.webp"group-title="CINE ENT",ENT COMEDY
