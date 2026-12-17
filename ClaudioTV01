@@ -1065,8 +1065,8 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/m
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo=""group-title="KIDS",
-
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2020/12/DreamWorks-Symbol.png"group-title="KIDS",DREAMWORKS
+http://138.121.15.230:9002/DREAMWORKS/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4g40qbBh/IMG-20261215-WA0241.jpg"group-title="KIDS",DISNEY XD
 http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/275036.ts
@@ -1108,7 +1108,7 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211970/tracks-v1a1/mono.ts.m3u8
 
 
 
-EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-h6cqz7BPhVBu1C6Ge8ke57Ab6knmzewqYJlkbvTgGOAuK48Fn_PYIvvz&s=10"group-title="ANIME",ENERGEEK FUN
+EXTINF:-1 tvg-logo="https://energeek.cl/wp-content/uploads/2026/10/grafico-funciones-1024x500-v2.webp"group-title="ANIME",ENERGEEK FUN
 http://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES
 
 
@@ -2373,100 +2373,121 @@ https://play.agenciastreaming.com:19360/8160/8160.m3u8
 
 
 
+#EXTINF:-1 tvg-logo=""group-title="SOUND VIEW ",
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DTgfPHv/Screenshot-20261217-164557.png"group-title="SOUND VIEW",MIMÚSICA REGGAETON
+http://181.78.8.199:8000/play/a09r/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DDVbMv7R/Screenshot-20261217-164750.png"group-title="SOUND VIEW",RUMBA TV
+http://181.78.8.199:8000/play/a0ec/index.m3u8
+
+
+#EXTINF:-1 tvg-logo=""group-title="SOUND VIEW",
 
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQweUE7av_VoF2B-ELtNJa9QMMiwB7jS_wDFWgIiCTqb1R3cpn4UBjrf3g&s=10"group-title="SOUND VIEW ",TIKTOK RAD10
+#EXTINF:-1 tvg-logo=""group-title="SOUND VIEW",
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="SOUND VIEW",
+
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQweUE7av_VoF2B-ELtNJa9QMMiwB7jS_wDFWgIiCTqb1R3cpn4UBjrf3g&s=10"group-title="SOUND VIEW",TIKTOK RAD10
 https://d3f4oii5n0oeqi.cloudfront.net/11701/88814594/hls/master.m3u8?ads.xumo_channelId=88814594
 
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQweUE7av_VoF2B-ELtNJa9QMMiwB7jS_wDFWgIiCTqb1R3cpn4UBjrf3g&s=10"group-title="SOUND VIEW ", TIKTOK RAD10 BR
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQweUE7av_VoF2B-ELtNJa9QMMiwB7jS_wDFWgIiCTqb1R3cpn4UBjrf3g&s=10"group-title="SOUND VIEW",TIKTOK RAD10 BR
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529
 
 
 
-#EXTINF:-1 tvg-logo="https://qello.com/static/images/metadata/metadata.jpg"group-title="SOUND VIEW ",QELLO
+#EXTINF:-1 tvg-logo="https://qello.com/static/images/metadata/metadata.jpg"group-title="SOUND VIEW",QELLO
 https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://music.stingray.com/themes/custom/music/images/Stingray-Music-MetaImage-en.png"group-title="SOUND VIEW", CHRISTIAN HITS
+#EXTINF:-1 tvg-logo="https://music.stingray.com/themes/custom/music/images/Stingray-Music-MetaImage-en.png"group-title="SOUND VIEW",CHRISTIAN HITS
 https://lotus.stingray.com/manifest/ose-144ads-montreal/samsungtvplus/master.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99991119/600x337.webp?type=channelTile"group-title="SOUND VIEW ",Stingray Clasic Rock
+#EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99991119/600x337.webp?type=channelTile"group-title="SOUND VIEW",Stingray Clasic Rock
 https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF2OBTNp0Tzp3_avxTwAXKEBTDOzUTCyqQ6O34wlFvyw&s=10"group-title="SOUND VIEW ",Flashback 70'
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF2OBTNp0Tzp3_avxTwAXKEBTDOzUTCyqQ6O34wlFvyw&s=10"group-title="SOUND VIEW",Flashback 70'
 https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99991118/600x337.webp?type=channelTile"group-title="SOUND VIEW ",COUNTRY
+#EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99991118/600x337.webp?type=channelTile"group-title="SOUND VIEW",COUNTRY
 https://lotus.stingray.com/manifest/ose-010ads-montreal/samsungtvplus/master.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F050c6ca4-f732-4d97-aa14-0ed9fe3d2d36%2Fpop_adult.png"group-title="SOUND VIEW ",POP
+#EXTINF:-1 tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F050c6ca4-f732-4d97-aa14-0ed9fe3d2d36%2Fpop_adult.png"group-title="SOUND VIEW",POP
 https://lotus.stingray.com/manifest/ose-013ads-montreal/samsungtvplus/master.m3u8
 
 
 
 
-#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Stingray_RETRO.svg/1280px-Stingray_RETRO.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"group-title="SOUND VIEW ",RETRO
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Stingray_RETRO.svg/1280px-Stingray_RETRO.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"group-title="SOUND VIEW",RETRO
 https://lotus.stingray.com/manifest/ose-043ads-montreal/samsungtvplus/master.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://ayozat-prod.ams3.digitaloceanspaces.com/tvchannels/TXsAKgUTJaLyNTMr.png"group-title="SOUND VIEW ",Greatest hits
+#EXTINF:-1 tvg-logo="https://ayozat-prod.ams3.digitaloceanspaces.com/tvchannels/TXsAKgUTJaLyNTMr.png"group-title="SOUND VIEW",Greatest hits
 https://lotus.stingray.com/manifest/ose-455ads-montreal/samsungtvplus/master.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F2693c8ce-05be-463b-894e-62e3a1f3b834%2Fhip_hop_r_n_b_rdx.png"group-title="SOUND VIEW ",Hip hop R&B
+#EXTINF:-1 tvg-logo="https://images.plex.tv/photo?size=large-1920&scale=1&url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2F2693c8ce-05be-463b-894e-62e3a1f3b834%2Fhip_hop_r_n_b_rdx.png"group-title="SOUND VIEW",Hip hop R&B
 https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIr34tyz7L9Os0oA1_UtLi_E5MaYJQFcodbft6-iBhIw&s=10"group-title="SOUND VIEW ",Italo disco
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIr34tyz7L9Os0oA1_UtLi_E5MaYJQFcodbft6-iBhIw&s=10"group-title="SOUND VIEW",Italo disco
 https://lotus.stingray.com/manifest/ose-311ads-montreal/samsungtvplus/master.m3u8
 
 
 
 
-#EXTINF:-1 tvg-logo="https://ml.globenewswire.com/Resource/Download/8ad9591f-673c-49b8-82da-ceee5bc05c10?size=3"group-title="SOUND VIEW ", KARAOKE 🎤 
+#EXTINF:-1 tvg-logo="https://ml.globenewswire.com/Resource/Download/8ad9591f-673c-49b8-82da-ceee5bc05c10?size=3"group-title="SOUND VIEW", KARAOKE 🎤 
 https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://cdn.broadbandtvnews.com/wp-content/uploads/2025/03/11112136/waipu-Stingray.jpg"group-title="SOUND VIEW ", MOVIE MUSIC
+#EXTINF:-1 tvg-logo="https://cdn.broadbandtvnews.com/wp-content/uploads/2025/03/11112136/waipu-Stingray.jpg"group-title="SOUND VIEW", MOVIE MUSIC
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTy7MlN57nfcVoVqRrLxrchjzH08UeeaqGtYy1LhNfZg&s=10"group-title="SOUND VIEW ",MPB
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTy7MlN57nfcVoVqRrLxrchjzH08UeeaqGtYy1LhNfZg&s=10"group-title="SOUND VIEW",MPB
 https://lotus.stingray.com/manifest/ose-204ads-montreal/samsungtvplus/master.m3u8
 
 
 
 
-#EXTINF:-1 tvg-logo="https://www.stingray.com/wp-content/uploads/2026/01/naturescape_thumbnail_546x298.png"group-title="SOUND VIEW ",Naturescape
+#EXTINF:-1 tvg-logo="https://www.stingray.com/wp-content/uploads/2026/01/naturescape_thumbnail_546x298.png"group-title="SOUND VIEW",Naturescape
 https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiKs3b0oHlVcgoyMi4Og8TNyuC3wv2bQWmYyy1LJoaQA&s=10"group-title="SOUND VIEW ",Latin Pop
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiKs3b0oHlVcgoyMi4Og8TNyuC3wv2bQWmYyy1LJoaQA&s=10"group-title="SOUND VIEW",Latin Pop
 https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u8
 
 
-#EXTINF:-1 tvg-logo=""group-title="SOUND VIEW ",
+#EXTINF:-1 tvg-logo=""group-title="SOUND VIEW",
 
 
 
-#EXTINF:-1 tvg-logo=""group-title="SOUND VIEW ",
+#EXTINF:-1 tvg-logo=""group-title="SOUND VIEW",
 
 
 
-#EXTINF:-1 tvg-logo=""group-title="SOUND VIEW ",
+#EXTINF:-1 tvg-logo=""group-title="SOUND VIEW",
 
 
 
@@ -3464,6 +3485,12 @@ https://stream.meteorito.cloud:1947/canal6/smil:canal6.smil/chunklist_w201553397
 
 
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DTgfPHv/Screenshot-20261217-164557.png"group-title="COLOMBIA",MIMÚSICA REGGAETON
+http://181.78.8.199:8000/play/a09r/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DDVbMv7R/Screenshot-20261217-164750.png"group-title="COLOMBIA",RUMBA TV
+http://181.78.8.199:8000/play/a0ec/index.m3u8
 
 
 #EXTINF:-1 tvg-logo=""group-title="COLOMBIA",RCN
