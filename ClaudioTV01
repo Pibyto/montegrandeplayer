@@ -848,6 +848,11 @@ http://186.33.40.97:8789/play/21
 #EXTINF:-1 tvg-logo="https://i.ibb.co/xtSpBSh4/ESPN-wordmark-svg.webp"group-title="PACK FUTBOL",ESPN 3
 http://186.33.40.97:8789/play/19
 
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xtSpBSh4/ESPN-wordmark-svg.webp"group-title="PACK FUTBOL",ESPN 4
+http://186.33.40.97:8789/play/57
+
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/xtSpBSh4/ESPN-wordmark-svg.webp"group-title="PACK FUTBOL",ESPN 5
 http://186.33.40.97:8789/play/54
 
@@ -897,7 +902,7 @@ http://181.119.177.253:8000/play/a0ds/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2020/04/Barcelona-Logo.png"group-title="PACK FUTBOL",TOP BARÇA
-https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaspan
+
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/J0fLWqn/images-11-4.png"group-title="PACK FUTBOL", REAL MADRID TV
@@ -923,7 +928,7 @@ http://200.24.131.229:18080/play/a0bi/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0cZ8nMWRTKx1QQcSrb2uq3cXZ-jkmclRxuRSBkCCxRrWz8uBzE4x7IuGN&s=10"group-title="PACK FUTBOL",TYC SPORTS INT.
-https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sports
+
 
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1f/TyCSports2026.svg/revision/latest/scale-to-width-down/250?cb=20260601172151&path-prefix=es"group-title="PACK FUTBOL",TYC SPORTS 
@@ -953,7 +958,7 @@ https://origin.dpsgo.com/ssai/event/uFiYkh4CQPCPgbs7WPKhXw/master.m3u8
 https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpoT2O-SVnog4llthiRT2XhP_onfKks8ErY_b4QcQO5w&s=10"group-title="PACK FUTBOL",FOX
+#EXTINF:-1 tvg-logo="https://www.pngall.com/wp-content/uploads/13/Fox-Logo-PNG-Images.png"group-title="PACK FUTBOL",FOX
 http://45.5.117.57:8999/play/a0f2/index.m3u8
 
 
