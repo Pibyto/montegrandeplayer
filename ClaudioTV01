@@ -1161,7 +1161,22 @@ https://cdn.global.elektamedia.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u
 
 
 
-#EXTINF:-1 tvg-logo=""group-title="ANIME",ANIME
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxEiEVQ2M1nlWE9LVjqMX51J9esTHJAIG44Llb0SVT4pUVTUc4FZjy0VY&s=10"group-title="ANIME",ANIMASH
+http://181.78.121.15:8000/play/a00h/index.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ycF6RPm5/Screenshot-20261217-181522.png"group-title="ANIME",ANIME TV
+https://live-evg13.tv360.bitel.com.pe/bitel/animetv/chunks.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThbKOB7zHGxsdaXPMqHS6QqNyCz7nGKg_6wnTiXkAahY8oeAhd16hwkRM&s=10"group-title="ANIME",ANIME XTV
+http://animezonetv.net:81/live_hls/animetest/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/NdhPdyry/dragonball-super1.png"group-title="ANIME", DRAGÓN BALL SUPER 
+https://183.giatvcdn.com/ssh101/ssh101/dbsuperlat/playlist.m3u8
 
 
 
@@ -1177,7 +1192,7 @@ https://cdn.global.elektamedia.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u
 
 
 
-
+#EXTINF:-1 tvg-logo=""group-title="ANIME",
 
 
 
