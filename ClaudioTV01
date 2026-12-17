@@ -728,6 +728,11 @@ http://181.78.21.171:8000/play/a09d/index.m3u8
 http://181.78.78.66:8000/play/a0g1
 
 
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/q3mwJXBV/Rage2-terrormania.png"group-title="CINE PREMIUM",TERRORMANIA
+https://stream-cdn-iad3.vaughnsoft.net/play/live_terror_mania.flv
+
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMUAJv7D3yISVhg_J6OAhG42_in3WJObo1VbPyB0saVQ&s=10"group-title="CINE TERROR",SONY HORROR 
 http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/476103.ts.m3u8
 
