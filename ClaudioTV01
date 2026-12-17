@@ -899,11 +899,11 @@ http://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES
 
 
 
-#EXTINF:-1 tvg-logo="https://www.nicepng.com/png/full/828-8283014_eltrece-logo-eltrece-logo-el-trece.png"group-title="ARGENTINA",EL TRECE II
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jBQg03n/logo-eltrece-2016.png"group-title="ARGENTINA",EL TRECE II
 http://dejatedemamadas.neospaxy.top:8080/5621769503504/95d25a121aa7/10077
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/97/Telefe_cordoba.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"group-title="ARGENTINA",TELEFE
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7dWzzZ99/Telefe-nuevo-logo.png"group-title="ARGENTINA",TELEFE
 http://190.108.83.69:8000/play/a08l/index.m3u8
 
 
@@ -917,7 +917,7 @@ https://stream-gtlc.telecentro.net.ar/hls/canal26hls/0/playlist.m3u8?uid=d1ab8e1
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://codigoprovincia.gba.gob.ar/sites/default/files/styles/slidelg/public/profesionales/fotos/LOGO%20GRANDE.png.webp"grou-titl"="ARGENTINA",ARGENTINISIMA
+#EXTINF:-1 tvg-logo="https://codigoprovincia.gba.gob.ar/sites/default/files/styles/slidelg/public/profesionales/fotos/LOGO%20GRANDE.png.webp"group-title="ARGENTINA",ARGENTINISIMA
 https://stream1.sersat.com/hls/argentinisima.m3u8
 
 
@@ -927,7 +927,7 @@ https://stream1.sersat.com/hls/argentinisima.m3u8
 #EXTINF:-1 tvg-logo="https://directostv.teleame.com/wp-content/uploads/2020/10/UNIFE-TV-en-vivo-Online-.png"group-title="ARGENTINA",UNIFE TV
 https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/mono.m3u8
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f2/Telemax.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"group-title="ARGENTINA",TELEMAX
+#EXTINF:-1 tvg-logo="https://i.ibb.co/q3FM8rgL/Telemax-Argentina-2018.png"group-title="ARGENTINA",TELEMAX
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 
 
@@ -935,7 +935,7 @@ https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 https://stream-gtlc.telecentro.net.ar/hls/tierramiahls/0/playlist.m3u8?uid=3602db85b7b057add1eaede96802d569
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/21/RT_America_Logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"group-title="ARGENTINA",RT HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JjVs8cMn/Russia-today-logo-svg.webp"group-title="ARGENTINA",RT HD
 https://rt-esp.rttv.com:443/live/rtesp/playlist_4500Kb.m3u8
 
 
