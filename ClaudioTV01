@@ -19,13 +19,25 @@ http://go.iptvhn.net:25461/7151/71512023/1949
 http://go.iptvhn.net:25461/7151/71512023/1965
 
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/NdsTK8fK/TNT-Logo-2016-svg.png"group-title="FULLHD",TNT
+http://go.iptvhn.net:25461/7151/71512023/1346
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2bqmjqp/Golden-logo-1.png"group-title="FULLHD", GOLDEN PREMIER
+http://go.iptvhn.net:25461/7151/71512023/3361
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/S7DVQNN2/Studio-Universal2016.png"group-title="FULLHD", STUDIO UNIVERSAL
+http://go.iptvhn.net:25461/7151/71512023/3376
+
+
 
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/564x/d6/6b/b5/d66bb576495837a6336a136895c0ee31.jpg"group-title="FULLHD",SPACE
 http://go.iptvhn.net:25461/7151/71512023/3360
 
 
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4a/AMC%2B_logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"group-title="FULLHD",AMC
+#EXTINF:-1 tvg-logo="https://i.ibb.co/M5c4554N/AMC-logo.png"group-title="FULLHD",AMC
 http://go.iptvhn.net:25461/7151/71512023/3429
 
 
@@ -35,7 +47,12 @@ http://go.iptvhn.net:25461/7151/71512023/3363
 
 
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/prhvNhd0/kisspng-hbo-2-television-show-streaming-media-production-company-5b408426580c70-37946365153095479036.png"group-title="FULLHD",HBO2
+http://go.iptvhn.net:25461/7151/71512023/3364
 
+
+#EXTINF:-1 tvg-logo="https://2img.net/i.imgur.com/BOzZZ.png"group-title="FULLHD",HBO+
+http://go.iptvhn.net:25461/7151/71512023/3365
 
 
 
