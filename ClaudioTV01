@@ -1150,8 +1150,11 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211970/tracks-v1a1/mono.ts.m3u8
 
 
 
-EXTINF:-1 tvg-logo="https://energeek.cl/wp-content/uploads/2026/10/grafico-funciones-1024x500-v2.webp"group-title="ANIME",ENERGEEK FUN
-http://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES
+#EXTINF:-1 tvg-logo="https://energeek.cl/wp-content/uploads/2026/10/grafico-funciones-1024x500-v2.webp"group-title="ANIME",ENERGEEK FAN
+https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES
+
+
+
 
 
 
@@ -1182,7 +1185,24 @@ https://183.giatvcdn.com/ssh101/ssh101/dbsuperlat/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-logo=""group-title="ANIME",
+#EXTINF:-1 tvg-logo="https://thumbs.dreamstime.com/b/texto-animado-en-el-signo-de-la-marca-trapecio-rojo-anime-escrito-se%C3%B1al-roja-260435109.jpg"group-title="ANIME",ANIME
+https://183.giatvcdn.com/giatvplayout7/giatv-209624/tracks-v1a1/mono.ts.m3u8
+
+
+
+
+#EXTINF:-1 tvg-logo="https://wallpapers.com/images/hd/death-note-anime-logo-f1o1xxt32a7cw9uz.png"group-title="ANIME",DEATH NOTE
+https://183.giatvcdn.com/giatvplayout7/giatv-212089/tracks-v1a1/mono.ts.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMgrNiDj33p1HjP4tXopBjzp9MF9COsrfZ4EUaLf3TWB000AHTdQEMlm0&s=10"group-title="ANIME",ANIME VISION CLASSICS 
+https://d3p5nri2fgb5xb.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-4u9s0x4zm6472/5e057a4d-a535-4fee-8686-d19f016608a3/0.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cb/Beyblade.svg/revision/latest?cb=20220418143606&path-prefix=es"group-title="ANIME", BEYBLADE
+https://amg01796-amg01796c8-rakuten-es-5333.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01796-fastmediafast-beybladees-rakutenes/cb7e3e167b726f869bca356e81f04af1d852668b5239d33665ab019321cb495186b6a0c0bc4ecd5503c4479a254a72554366c907de6e1591da79a85835751169ccc9b478c498135fb3c5067b2db2671e53ad0a17d9765770d8ec4b3a8f57c111ee846368143413bfff60dc340590de4ed22178a985e7535a0c7ac14b906fcf9d3dfcbaa50555a931f4f3451bc40575fdb240cdec489aeb37d74d67fb07013d5d0506f0d411ff768b4dd80ae726005b2332b8927e96c749bfd49b261b897426490d6ac7aa81fb5d06f52d2e53f3f7dfab75b04780d877cf3045db7af845e665db8bcbae7510f7c6718ed9d81bd4640aa61bbcab18a4c35a/51/1920x1080_6046040/index.m3u8
 
 
 
@@ -1193,6 +1213,17 @@ https://183.giatvcdn.com/ssh101/ssh101/dbsuperlat/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo=""group-title="ANIME",
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="ANIME",
+
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="ANIME",
+
+
 
 
 
