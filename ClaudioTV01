@@ -1077,6 +1077,47 @@ http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/275036.ts
 https://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/138059.ts
 
 
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/959617861944782848/KipSUJBJ_400x400.jpg"group-title="KIDS",CANAL 5
+http://190.61.101.11:7050/play/a098/index.m3u8?hls
+
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="KIDS",
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="KIDS",
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="KIDS",
+
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="KIDS",
+
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="KIDS",
+
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="KIDS",
+
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="KIDS",
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="KIDS",
+
+
 
 
 
@@ -1097,7 +1138,8 @@ https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=W3bEnerG33k2026
 
 
 
-#EXTINF:-1 tvg-logo=""group-title="ANIME",BIT ME
+#EXTINF:-1 tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/the-simpsons-5-logo-png-transparent.png"group-title="ANIME",LOS SIMPSON 
+https://183.giatvcdn.com/ssh101/ssh101/simptestnews/chunks.m3u8
 
 
 
@@ -1114,7 +1156,9 @@ http://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES
 
 
 
-#EXTINF:-1 tvg-logo=""group-title="ANIME", 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/sd5XsB4r/tl-el-salvador-300x300.png"group-title="ANIME",TL+
+https://cdn.global.elektamedia.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
+
 
 
 #EXTINF:-1 tvg-logo=""group-title="ANIME",ANIME
@@ -1124,6 +1168,13 @@ http://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES
 
 
 #EXTINF:-1 tvg-logo=""group-title="ANIME",
+
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="ANIME",
+
+
 
 
 
