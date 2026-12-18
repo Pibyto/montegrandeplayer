@@ -901,7 +901,7 @@ http://181.119.177.253:8000/play/a0ds/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2020/04/Barcelona-Logo.png"group-title="PACK FUTBOL",TOP BARÇA
+
 
 
 
@@ -934,6 +934,10 @@ http://200.24.131.229:18080/play/a0bi/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1f/TyCSports2026.svg/revision/latest/scale-to-width-down/250?cb=20260601172151&path-prefix=es"group-title="PACK FUTBOL",TYC SPORTS 
 http://45.186.254.75:8000/play/a08n/index.m3u8
 
+
+
+#EXTINF:-1 tvg-logo="https://www.pitch.co.uk/wp-content/uploads/2023/12/TNT-Sports-Logo.png"group-title="PACK FUTBOL",TMT SPORTS
+http://192.141.98.91:8000/play/a1ya/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3TqdCtQnBEKEKi-3I_TKuRrMmVWsAo5dYX92sdpmyJg&s=10"group-title="PACK FUTBOL",TNT SPORTS PREMIUM CH
 http://205.235.6.29:8000/play/a104/index.m3u8
