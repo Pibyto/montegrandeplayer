@@ -308,6 +308,10 @@ https://183.giatvcdn.com/ssh101/ssh101/max16/playlist.m3u8
 https://a-cdn.klowdtv.com/live1/cine_720p/chunks.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/46/2/nitro-old-logo-png_seeklogo-465447.png"group-title="CINE PREMIER",NITRO HD
+http://205.235.6.29:8000/play/a0xw/index.m3u8?hls
+
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSepSnSQ9Vb7NqUYbYN9BdzBs8maX0aWukfsmUVXE0IMA&s=10"group-title="CINE PREMIER",STAR CHANNEL 
 http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
 
@@ -736,6 +740,14 @@ http://181.78.78.66:8000/play/a0g1
 https://stream-cdn-iad3.vaughnsoft.net/play/live_terror_mania.flv
 
 
+#EXTINF:-1 tvg-logo=""group-title="CINE TERROR",MOVIE TERROR
+https://live-evg13.tv360.bitel.com.pe/bitel/movieterror/chunks.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yBPCDhbt/Screenshot-20261215-210221.png"group-title="CINE TERROR",CINE DE HORROR
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-64e6e2f04a5e9b4cedc6d52b/variant.m3u8?x-plex-token=bzXsyCYJ-nkBVKHm7df_&x-plex-advertising-identifier=&x-plex-client-identifier=b4bnd4zswbvjcvm5zvwfks1l&x-plex-playback-id=p_cbcb60ab-6e81-4f0e-89c0-28a8092989f2&x-plex-playback-session-id=&x-plex-session-id=&x-plex-device=Windows&x-plex-device-name=Microsoft+Edge&x-plex-advertising-donottrack=0&x-plex-drm=&x-plex-model=hosted&x-plex-platform=Microsoft+Edge&x-plex-platform-version=158.0&x-plex-product=Plex+Web&x-plex-device-screen-resolution=&x-plex-device-vendor=&x-plex-version=4.163.0&x-plex-provider-streaming-start=1797590473&url=86529a154e351fd349817114cf02ce89-fe2c99b05eb560e1f4c35c69f21507611912ab34d926a5eb26c0c987563ee13e0023c59f37c895feead22d97231b67b9f3e010447ca858c2db31ab8abcc51dd18c586354aea7ef6d931ec19ca69b54076f0895d45d9f56acaff3c1b8be16734916021a71f1774f14547649973c35bbb36a2edc5d14310b28e22fe27c83d29cbf3e0600269c50dfa57be9d90f185dea4a5f005fceb3f0b2fb014b69573c4a78be8dbb2baba9ee302e64abfe63a92f8e1f8541650272a599a6c71420f930932d281c1c544ea07cfe3d622892ff52210767a56de2c0444d37593f6139a3a991c7cfdb3c743514967c5cec9da6d6a83292235b1bf2b3250636bfc5925331125e6102ebc6f641fea6871c7467b7370788120c0e15b7826d786547f9185145aa9b865425f2413090e424e238cbb9d8eecb936846afae3b02ca9708b85b1009f9029f6fad30b3d17a609c6d77737339b8d99827db4a554ae59dea3674a6108afb3269aea0dd9fdc7ad5d6cdeb56f74507409d9ff6d9c96974760f1730aba89e0cdfe3aafcae4c9d9842beb7c6fe4aba125b0794dc5c34c5624c642b0ba52210ad283d490511b609ed39b44a13b7fea72a93b4c45dfa6823f001670dd07b898421f23f6b6b8f8c50a9f4c4fdf4855a62c946d84e152fe3fcc3b800b38a93b43027e12d7897156bf6f045b6bbbf6c9dc6eb85aa8264852305b27a7185d35d45af05bfc594c275080f7187aef69cb6cf6e9d97dc77b3ca870591a902239900f0a83cc862604e761dd59ee51f16eb7fb9aed89c6fe38c641d8fc2380be9d056f91837f8f6bd84b6ec2062c6d82f696ca9d688e6512d4e80ec9a9bfddc5556961fbc982115a3f375d1d768c40e5352eb9f62c78eb37b0f3f1101025e7a93f502277659d52cf49a3fbd8d591a734b65cad0994fe92ad5ffd6e069d79db98c21e0efbc154ac390ebd133da4902668d04eef9fef25761b57da0aa75f82dc282ff203d21a97c3106dbfe13fb4880fe2791f8358da05f76c674f57add8c30f17615d22e94a6f837c0c7aba801cbb35fbc0f08ca6e47d629dc16de5b7d46dc778da570a75ef27fd62074312278bfa44eb49568aa92c9db27dd1a00764af39a9fb89f9f5340c2d8f37c22ed189420d2cc348a0268d310b0d2c7ee87fdb28b0362e87912751bbac8e51bcf51d90069bacadbeb96037b818d668b863e8e38ee77e02a34ec8573b8b16ebd91b1cab93d1e2c5ec232336777a1deaec00e9222f2840e0db33014521b0d3edc4efea283e343e1caa3d70afb36ac8c5edfb2e2d769aeda297b8684093dfb658234362e77be454dc63002cb994de63e5ce887400fc306cd65695d1dd5c444b2b2a81f31edd8fefb71fadb5e262e000f5cfa8cea4677212f253f6a646c8c7f6fd941ea8957353b00a8f10ddb5d65722c9ae48276565d24e9d418034d6a4f118c8d1f26f8b48dfc2a4781eb55a3014527600ef018d72bae38ab2060755de3c06c7262ed99b4eb24d7e3e25bd3214dd4f72cfb16b4fec3b3cfbe6942cbfa8dca24b4d2111fb68aa1c3a354e2a2a6850be0428fa0c3aede432811ed81e767ca33ec4bbcef574636a8bf392658050518391c34
+
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMUAJv7D3yISVhg_J6OAhG42_in3WJObo1VbPyB0saVQ&s=10"group-title="CINE TERROR",SONY HORROR 
 http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/476103.ts.m3u8
 
@@ -761,8 +773,9 @@ http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/480280.ts
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Wv22Wqz4/Screenshot-20261215-152238-1.png"group-title="CINE TERROR",HBO TERROR
-http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/275039.ts
+
+
+
 
 
 
@@ -796,8 +809,9 @@ http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/474673.ts
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/yBPCDhbt/Screenshot-20261215-210221.png"group-title="CINE TERROR",CINE DE HORROR 
-http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/474222.ts
+
+
+
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/chHvFyZP/Screenshot-20261215-205810.png"group-title="CINE TERROR", HORROR FUN
