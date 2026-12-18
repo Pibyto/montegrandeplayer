@@ -1002,6 +1002,51 @@ http://45.5.117.57:8999/play/a0f2/index.m3u8
 
 
 
+
+#EXTINF:-1 tvg-logo="https://logos-marcas.com/wp-content/uploads/2022/01/Disney-Junior-Logo.png"group-title="KIDS",DISNEY JR
+https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+
+
+#EXTINF:-1 tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/15081ebe-a86a-4d6b-9fc9-23d9d799b1a1/dftmwp8-8a21a25c-5d5b-4f2a-a12a-8b51584fed4e.png/v1/fill/w_1280,h_417/new_cartoonito_logo_by_jlmaestro_dftmwp8-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NDE3IiwicGF0aCI6Ii9mLzE1MDgxZWJlLWE4NmEtNGQ2Yi05ZmM5LTIzZDlkNzk5YjFhMS9kZnRtd3A4LThhMjFhMjVjLTVkNWItNGYyYS1hMTJhLThiNTE1ODRmZWQ0ZS5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.bMJ5vyBkqnTOq7Q6jny1UgdKKGosfLalqCOO1HeaO9U"group-title="KIDS",CARTOONITO
+http://190.61.101.11:7050/play/a08d/index.m3u8?hls
+
+
+#EXTINF:-1 tvg-logo="https://1000logos.net/wp-content/uploads/2026/12/Disney-Channel-Logo-upd.png"group-title="KIDS", DISNEY CHANNEL 
+http://205.235.6.29:8000/play/a0zp/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2020/12/DreamWorks-Symbol.png"group-title="KIDS",DREAMWORKS
+http://138.121.15.230:9002/DREAMWORKS/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://1000logos.net/wp-content/uploads/2016/10/Cartoon-Network-Logo-2004.png"group-title="KIDS",CARTOON NETWORK 
+http://181.78.79.131:8000/play/a0tj
+
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/rubbadubbers/images/a/a9/Discovery_Kids_Logo_2021-Presente.webp/revision/latest?cb=20250303143633"group-title="KIDS", DISCOVERY KIDS 
+http://186.148.184.22:8000/play/a0l3/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/nickelodeon4/images/3/3b/Tooncast_Logo.webp/revision/latest/scale-to-width-down/1200?cb=20220328155211"group-title="KIDS",TOONCAST
+http://181.224.255.210:8001/play/a0ou/index.m3u8?hls
+
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/959617861944782848/KipSUJBJ_400x400.jpg"group-title="KIDS",CANAL 5
+http://190.61.101.11:7050/play/a098/index.m3u8?hls
+
+
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/14/2/tve-clan-logo-png_seeklogo-143542.png"group-title="KIDS",CLAN
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logofanon2/images/7/78/Nick_Jr._Splat_2023.png/revision/latest/scale-to-width-down/250?cb=20260624102302"group-title="KIDS",NICK JR
+http://138.99.179.64:8000/play/a03y/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/nickelodeon-5-logo-png-transparent.png"group-title="KIDS", NICKELODEON 
+http://181.66.249.246:8000/play/a0fh/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/jP7jPqdp/IMG-20261215-WA0055.jpg"group-title="KIDS",CARTOON NETWORK 
 https://envivo.cncity.live/hls/envivo.m3u8?fbclid=IwdGRjcAWOW2VjbGNrBY5bXWV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfX_BgPGs1-0dgo6hZG2IVCPnlMeiao1lCZk7y-KkGd2-p7tyc4YYOcniCfow_aem_mGXCcbFF9J7GL_zvIQ4CzA
 
@@ -1028,31 +1073,6 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208538/tracks-v1a1/mono.ts.m3u8
 
 
 
-
-#EXTINF:-1 tvg-logo="https://logos-marcas.com/wp-content/uploads/2022/01/Disney-Junior-Logo.png"group-title="KIDS",DISNEY JR
-https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
-
-
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-07-21-20133a91-463f-4e22-9863-7537946ace03.png"group-title="KIDS",CLAN
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
-
-
-
-
-
-#EXTINF:-1 tvg-logo="https://cdn.phototourl.com/free/2026-04-19-0bd71ec0-9868-49ec-a553-56c8aa113a54.jpg"group-title="KIDS", CHINOLATV 
-https://tv.wracanal10.com:3300/live/chinolatvlive.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://tinyurl.com/3buy42kt"group-title="KIDS",MONI TV
-https://183.giatvcdn.com:443/akamaissh101/ssh101/monitvhd/chunks.m3u8
-
-
-
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/G34c3GqN/1200x630wa.png"group-title="KIDS",TUCINE
-https://183.giatvcdn.com/akamaissh101/ssh101/xiomoz/chunks.m3u8
-
 #EXTINF:-1 tvg-logo="https://www.40mediagroup.com/channels/ent-channel.webp"group-title="KIDS",ENT CHANNEL
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks-v1a1/mono.m3u8
 
@@ -1061,41 +1081,31 @@ https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks
 https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/6JmLnryp/images-57.png"group-title="KIDS",GOGOPLAY
 
 
 
-#EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/def4d6a960fc00da49db5898c4a41e48.webp"group-title="KIDS", DIBUJOS ANIMADOS 
-https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2020/12/DreamWorks-Symbol.png"group-title="KIDS",DREAMWORKS
-http://138.121.15.230:9002/DREAMWORKS/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4g40qbBh/IMG-20261215-WA0241.jpg"group-title="KIDS",DISNEY XD
-http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/275036.ts
+
 
 
 
 #EXTINF:-1 tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/e3fde515-2cc6-4b07-98ac-24bcbc3622b2/d879orh-ddae8f95-6795-4786-8334-3022ceafcb57.png"group-title="KIDS",TOON DISNEY 
-https://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/138059.ts
-
-
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/959617861944782848/KipSUJBJ_400x400.jpg"group-title="KIDS",CANAL 5
-http://190.61.101.11:7050/play/a098/index.m3u8?hls
 
 
 
 
-#EXTINF:-1 tvg-logo=""group-title="KIDS",
 
 
 
-#EXTINF:-1 tvg-logo=""group-title="KIDS",
 
 
 
-#EXTINF:-1 tvg-logo=""group-title="KIDS",
+
+
+
 
 
 
