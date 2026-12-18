@@ -67,26 +67,26 @@ http://go.iptvhn.net:25461/7151/71512023/3365
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kPNwRS2/Polish-20260713-152652011-4.png"group-title="CINE PREMIUM",MAXCINE FAMILY
+#EXTINF:-1 tvg-logo="https://i.ibb.co/R43wT0ZC/1797595959195.png"group-title="CINE PREMIUM",MAXCINE FAMILY
 https://183.giatvcdn.com/giatvplayout7/giatv-208817/tracks-v1a1/mono.ts.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/LDH9d0CB/Polish-20260713-152652011-6.png"group-title="CINE PREMIUM", MAXCINE KIDS
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkDBmrFk/1797595223550.png"group-title="CINE PREMIUM",MAXCINE KIDS
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/tracks-v1a1/mono.ts.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/t0dGDFR/Polish-20260713-152652011-7.png"group-title="CINE PREMIUM", MAX CINE
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZR4pZTb6/1797595611788.png"group-title="CINE PREMIUM", MAX CINE
 https://183.giatvcdn.com/giatvplayout7/giatv-208138/tracks-v1a1/mono.ts.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://tinyurl.com/Max2banner"group-title="CINE PREMIUM",MAX2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/k2F1YkVZ/1797595425048.png"group-title="CINE PREMIUM",MAX2
 https://183.giatvcdn.com/giatvplayout7/giatv-209163/tracks-v1a1/mono.ts.m3u8
 
 
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/qFWgHyTq/Polish-20260713-152652011-5.png"group-title="CINE PREMIUM", MAXCINE COMEDY
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SXgsXSgZ/1797595827582.png20260713-152652011-5.png"group-title="CINE PREMIUM", MAXCINE COMEDY
 https://183.giatvcdn.com/giatvplayout7/giatv-208730/tracks-v1a1/mono.ts.m3u8
 
 
@@ -308,7 +308,7 @@ https://183.giatvcdn.com/ssh101/ssh101/max16/playlist.m3u8
 https://a-cdn.klowdtv.com/live1/cine_720p/chunks.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/46/2/nitro-old-logo-png_seeklogo-465447.png"group-title="CINE PREMIER",NITRO HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZRWjkYv/1797594173382.png"group-title="CINE PREMIER",NITRO HD
 http://205.235.6.29:8000/play/a0xw/index.m3u8?hls
 
 
@@ -411,31 +411,12 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f9/DHE2019.png/revision/latest?cb=20210514013226&path-prefix=es"group-title="CINE PREMIER",DHE
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bjsSLK4t/Golden-logo.png"group-title="CINE PREMIER",GOLDEN
 http://181.224.255.210:8001/play/a0qg/index.m3u8?hls
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/fYT8HjK4/Warner-Bros-Discovery-symbol-svg.png"group-title="CINE PREMIER",WARNER 
 http://205.235.6.29:8000/play/a0ys/index.m3u8?hls
-
-
-
- 
-
 
 
 #EXTINF:-1 tvg-logo=""group-title="CINE PREMIER", AMC
@@ -740,7 +721,7 @@ http://181.78.78.66:8000/play/a0g1
 https://stream-cdn-iad3.vaughnsoft.net/play/live_terror_mania.flv
 
 
-#EXTINF:-1 tvg-logo=""group-title="CINE TERROR",MOVIE TERROR
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5W3zFc2h/1797591846147.png"group-title="CINE TERROR",MOVIE TERROR
 https://live-evg13.tv360.bitel.com.pe/bitel/movieterror/chunks.m3u8
 
 
@@ -838,7 +819,7 @@ http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/474213.ts
 
 
 
-##########( REPORTES )############
+##########( DEPORTES )############
 
 
 
@@ -950,7 +931,7 @@ http://45.186.254.75:8000/play/a08n/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://www.pitch.co.uk/wp-content/uploads/2023/12/TNT-Sports-Logo.png"group-title="PACK FUTBOL",TMT SPORTS
+#EXTINF:-1 tvg-logo="https://www.pitch.co.uk/wp-content/uploads/2023/12/TNT-Sports-Logo.png"group-title="PACK FUTBOL",TNT SPORTS
 http://192.141.98.91:8000/play/a1ya/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3TqdCtQnBEKEKi-3I_TKuRrMmVWsAo5dYX92sdpmyJg&s=10"group-title="PACK FUTBOL",TNT SPORTS PREMIUM CH
@@ -1072,7 +1053,7 @@ https://envivo.cncity.live/hls/envivo.m3u8?fbclid=IwdGRjcAWOW2VjbGNrBY5bXWV4dG4D
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/tracks-v1a1/mono.ts.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/LDH9d0CB/Polish-20260713-152652011-6.png"group-title="KIDS", MAXCINE KIDS
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkDBmrFk/1797595223550.png"group-title="KIDS", MAXCINE KIDS
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/tracks-v1a1/mono.ts.m3u8
 
 
@@ -1541,7 +1522,7 @@ https://master.tucableip.com/OBSRT/tracks-v1a1/mono.ts.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/bghm9VxG/file-0000000051c4720eb15913158192c9a4.png"group-title="ARGENTINA", MAXCINE KIDS
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkDBmrFk/1797595223550.png"group-title="ARGENTINA", MAXCINE KIDS
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/tracks-v1a1/mono.ts.m3u8
 
 
