@@ -1466,6 +1466,19 @@ http://dejatedemamadas.neospaxy.top:8080/5621769503504/95d25a121aa7/10077
 http://190.108.83.69:8000/play/a08l/index.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/46/2/todo-noticias-logo-png_seeklogo-462511.png"group-title="ARGENTINA",TN
+https://www.youtube.com/live/cb12KmMMDJA
+
+
+#EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2025/04/A24-Logo-New.png"group-title="ARGENTINA",A24
+https://www.youtube.com/live/ArKbAx1K-2U
+
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0e/LN_Mas.svg/revision/latest/scale-to-width-down/200?cb=20230122144212&path-prefix=es"group-title="ARGENTINA",LN+
+https://www.youtube.com/live/FEWZjXJ7M0c
+
+
+
 #EXTINF:-1 tvg-logo="https://television.com.ar/wp-content/uploads/2024/05/AmericaLogo2020.jpg"group-title="ARGENTINA", AMÉRICA TV
 http://dejatedemamadas.neospaxy.top:8080/5621769503504/95d25a121aa7/10072
 
