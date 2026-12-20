@@ -1570,6 +1570,10 @@ https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
 https://canaletaplus.com:3922/live/cosmoslive.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/nMysmnMH/1780577616416.png"group-title="ARGENTINA", IPERSONICA TV 
+https://ok.ru/live/6103892434656
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nMysmnMH/1780577616416.png"group-title="ARGENTINA", IPERSONICA TV OP. II
 https://183.giatvcdn.com/ssh101/ssh101/ipersonica/playlist.m3u8
 
 
