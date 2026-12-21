@@ -1507,21 +1507,31 @@ http://dejatedemamadas.neospaxy.top:8080/5621769503504/95d25a121aa7/10072
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/0/playlist.m3u8
 
 
-
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQgIGN4OxuiAO4gCZjY74UKmSERdszKADTi5VwyG1Zhw&s=10"group-title="ARGENTINA",C5N
+https://www.youtube.com/live/rZtTUCxpPuI
 
 #EXTINF:-1  tvg-logo="https://fmrockandpop.com/images/ryp/logo_185x98-1225.webp"group-title="ARGENTINA",ROCK & POP
 https://www.youtube.com/live/MS1OGfNQPnM
 
 
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/11/C5N_2018.svg/revision/latest?cb=20210526223002&path-prefix=es"group-title="ARGENTINA",C5N
-https://www.youtube.com/live/rZtTUCxpPuI
+#EXTINF:-1  tvg-logo="https://media.licdn.com/dms/image/v2/C4D0BAQGy6-RD3lS3UQ/company-logo_200_200/company-logo_200_200/0/1631304124570?e=2147483647&v=beta&t=dMIZnd0hXxv9TGcW7xW7vCeWrY7cJlBn332QmRZ5y1Q"group-title="ARGENTINA",LA100
+https://m.youtube.com/watch?v=-jhXuF0vvJE
 
 
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/11/C5N_2018.svg/revision/latest?cb=20210526223002&path-prefix=es"group-title="ARGENTINA",LA RED
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9SByZaA9uZzOrgCnbxwtUAps0xwj_XhvjyBuyfWSGWQ&s"group-title="ARGENTINA",POP
+https://m.youtube.com/watch?v=B3UccrSiWms
+
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMqYlcFk6CISxo5UEIP9kuVxdS40ytHaOkhT3mdE05tQ&s"group-title="ARGENTINA",LA RED
 https://m.youtube.com/watch?v=1oDRHCaKh4U
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU5wl6NVEc2Xjcaz-XuaKf246ANKzC7Sn_4ldDyeAeaQ&s=10"group-title="ARGENTINA",MITRE
 https://www.youtube.com/live/4kHIIA_Dp3Y
+
+#EXTINF:-1  tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cb/R10_2016.png/revision/latest?cb=20201006042602"group-title="ARGENTINA",R10
+https://m.youtube.com/watch?v=jOKmBKi9Flg
+
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/21/NETTV2018.png/revision/latest/scale-to-width-down/200?cb=20181231230522"group-title="ARGENTINA", NET TV
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
