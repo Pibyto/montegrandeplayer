@@ -801,11 +801,13 @@ https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-64e6e2f04a5e
 https://stream.ads.ottera.tv/cl/261219dcj59n9i30tc73ev5810/1920x1080_4787200_1_f.m3u8?i=475_16194
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMUAJv7D3yISVhg_J6OAhG42_in3WJObo1VbPyB0saVQ&s=10"group-title="CINE TERROR",SONY HORROR
-https://stream-cdn-iad3.vaughnsoft.net/play/live_lucifer_angel.flv
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/476103.ts.m3u8
+
+
 
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/doblaje/images/4/4a/Halloween_2007_logo.png/revision/latest?cb=20191031181553&path-prefix=es"group-title="CINE TERROR",HALLOWEEN CHANNEL
-https://stream-cdn-iad3.vaughnsoft.net/play/live_terrorasiatico24h.flv
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/275034.ts
 
 
 
@@ -832,19 +834,19 @@ https://stream-cdn-iad3.vaughnsoft.net/play/live_terrorasiatico24h.flv
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/XZyRjcqT/Screenshot-20261215-203617.png"group-title="CINE TERROR", SPOOKY TV 
-
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/475544.ts
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/jkLgBJ3S/maxresdefault-1-1.png"group-title="CINE TERROR", DISNEY HORROR 
-
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/215980.ts
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/RG0rX0CL/Screenshot-20261215-152851.png"group-title="CINE TERROR",WARNER DE TERROR
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/6RVRsgPK/Screenshot-20261215-213550.png"group-title="CINE TERROR", FAMILY HALLOWEEN
-
+#EXTINF:-1 tvg-logo="https://i.ibb.co/j92P5dCF/Screenshot-20261221-191524.png"group-title="CINE TERROR", HULUWEEN
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/474219.ts
 
 
 
