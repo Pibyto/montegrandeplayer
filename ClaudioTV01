@@ -537,6 +537,8 @@ https://55a8e146e2a14a0288735149357b44c0.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 tvg-logo="https://i.ibb.co/3Y7jPspK/Sony-Movies-Logo-svg.webp"group-title="CINE SONY",SONY MOVIES 
 http://186.33.0.57:8000/play/a023/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMUAJv7D3yISVhg_J6OAhG42_in3WJObo1VbPyB0saVQ&s=10"group-title="CINE SONY",SONY HORROR
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/476103.ts.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/fb/Sony_Cine_2021_Logo.png/revision/latest?cb=20210222022500&path-prefix=es"group-title="CINE SONY",CINESONY
@@ -784,6 +786,9 @@ http://181.78.21.171:8000/play/a09d/index.m3u8
 http://181.78.78.66:8000/play/a0g1
 
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Wv22Wqz4/Screenshot-20261215-152238-1.png"group-title="CINE TERROR",HBO TERROR
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/275039.ts
+
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/q3mwJXBV/Rage2-terrormania.png"group-title="CINE TERROR",TERRORMANIA
 https://stream-cdn-iad3.vaughnsoft.net/play/live_terror_mania.flv
@@ -798,7 +803,11 @@ https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-64e6e2f04a5e
 
 
 #EXTINF:-1 tvg-logo="https://velcom.com.ar/logos-canales/l25.png"group-title="CINE TERROR",FREETV TERROR
-https://stream.ads.ottera.tv/cl/261219dcj59n9i30tc73ev5810/1920x1080_4787200_1_f.m3u8?i=475_16194
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/474673.ts
+
+
+
+
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMUAJv7D3yISVhg_J6OAhG42_in3WJObo1VbPyB0saVQ&s=10"group-title="CINE TERROR",SONY HORROR
 http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/476103.ts.m3u8
@@ -812,23 +821,18 @@ http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/275034.ts
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bDHB5WX/Screenshot-20261215-153656.png"group-title="CINE TERROR",HORROR PRIME VIDEO
-
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/475116.ts
 
 
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/zTT6ZPXf/Screenshot-20261215-151331-1.png"group-title="CINE TERROR",LIONGATE HORROR
-
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/474225.ts
 
 
 
 #EXTINF:-1 tvg-logo="https://downloadr2.apkmirror.com/wp-content/uploads/2023/05/10/6470b819a0256-384x384.png"group-title="CINE TERROR",HORROR BITES
-
-
-
-
-
-
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/480280.ts
 
 
 
@@ -842,7 +846,7 @@ http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/215980.ts
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/RG0rX0CL/Screenshot-20261215-152851.png"group-title="CINE TERROR",WARNER DE TERROR
-
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/479097.ts
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/j92P5dCF/Screenshot-20261221-191524.png"group-title="CINE TERROR", HULUWEEN
@@ -851,11 +855,11 @@ http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/474219.ts
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/gLk08GQX/Screenshot-20261215-153233-1.png"group-title="CINE TERROR",CLUB DEL MIEDO
-
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/480058.ts
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/tptWwMnY/Screenshot-20261215-210647.png"group-title="CINE TERROR",VIX CINE TERROR 
-
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/349900.ts
 
 
 
@@ -879,7 +883,7 @@ http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/479577.ts
 http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/216068.ts
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ9AaYXyB6yLTUXLo0o4PiK0sYcSWaWaum7CPO7Q1HP3QDFusdpgXAbTY&s=10"group-title="CINE TERROR", HORRORRAMA
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ9AaYXyB6yLTUXLo0o4PiK0sYcSWaWaum7CPO7Q1HP3QDFusdpgXAbTY&s=10"group-title="CINE TERROR", HORRORAMA
 http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/474213.ts
 
 
