@@ -1465,6 +1465,8 @@ http://dejatedemamadas.neospaxy.top:8080/5621769503504/95d25a121aa7/10077
 #EXTINF:-1 tvg-logo="https://i.ibb.co/7dWzzZ99/Telefe-nuevo-logo.png"group-title="ARGENTINA",TELEFE
 http://190.108.83.69:8000/play/a08l/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7dWzzZ99/Telefe-nuevo-logo.png"group-title="ARGENTINA",TELEFE OP.ll
+https://www.youtube.com/live/bfxCwvFOd9c
 
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/30/2/elnueve-ls83-tv-canal-9-logo-png_seeklogo-305001.png"group-title="ARGENTINA",EL NUEVE
@@ -1472,12 +1474,12 @@ https://www.youtube.com/live/yGLVhAklLyM
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt4YIZWpJNU_M6wOsqNsOSd4IdM95GK5fRDbH_KxEllQ&s=10"group-title="ARGENTINA",TVPUBLICA
-https://www.youtube.com/live/GmGxpDJCRDI
+
 
 
 
 #EXTINF:-1  tvg-logo="https://www.totalmedios.com/img/noticias/2026/12/6b12a9ec86087.jpg"group-title="ARGENTINA",CANAL 26 4K
-https://www.youtube.com/live/hflmUMONLac
+https://www.youtube.com/live/l1URu_n4qb4
 
 
 #EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4DC0-vjxdknUnvyD_wtUZ3iAacVmZqmj7_O6aRYYGT30zyv7Up4KWSamHZ_eZ3H84uhvmrXs-XiVCG2KX_xVteVyguWXrPr1D_MNiBJT6ckBDA_-5Gx-FTnaXA0EXGl4o2i91qFqnI0Z5P9N45IKO5TX3bDdWMmqTXzua5KV5YRDJAJnkNPN0hx9h/s558/CRONICATV.png"group-title="ARGENTINA",CRONICA TV
@@ -1502,7 +1504,13 @@ https://www.youtube.com/live/FEWZjXJ7M0c
 http://dejatedemamadas.neospaxy.top:8080/5621769503504/95d25a121aa7/10072
 
 #EXTINF:-1  tvg-logo="https://www.totalmedios.com/img/noticias/2026/12/6b12a9ec86087.jpg"group-title="ARGENTINA",CANAL 26
-https://stream-gtlc.telecentro.net.ar/hls/canal26hls/0/playlist.m3u8?uid=d1ab8e18c3a4e4fdc5b8b00e287498d9
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/0/playlist.m3u8
+
+
+
+
+#EXTINF:-1  tvg-logo="https://fmrockandpop.com/images/ryp/logo_185x98-1225.webp"group-title="ARGENTINA",ROCK & POP
+https://www.youtube.com/live/MS1OGfNQPnM
 
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/11/C5N_2018.svg/revision/latest?cb=20210526223002&path-prefix=es"group-title="ARGENTINA",C5N
@@ -1512,8 +1520,8 @@ https://www.youtube.com/live/rZtTUCxpPuI
 
 
 
-#EXTINF:-1 tvg-logo=""group-title="ARGENTINA",
-
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU5wl6NVEc2Xjcaz-XuaKf246ANKzC7Sn_4ldDyeAeaQ&s=10"group-title="ARGENTINA",MITRE
+https://www.youtube.com/live/4kHIIA_Dp3Y
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/21/NETTV2018.png/revision/latest/scale-to-width-down/200?cb=20181231230522"group-title="ARGENTINA", NET TV
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
