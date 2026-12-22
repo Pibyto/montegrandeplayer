@@ -490,7 +490,7 @@ http://200.59.191.177:8000/play/a00m/index.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwk-2P95epc_Gt8xsBNIrbYYwJP_0J0V-ru05pd3Yjmg&s=10"group-title="CINE HBO", HBO FAMILY 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/67PvGCYw/HBO-Family-svg.png"group-title="CINE HBO", HBO FAMILY 
 http://168.194.103.219:2550/play/a04v/index.m3u8
 
 
@@ -507,10 +507,10 @@ http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/216067.ts
 http://181.224.255.210:8001/play/a0rfm/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBLzrWqKn6slkEIs7TvobAfYItho0sZBg7BlQgdDaLXA&s=10"group-title="CINE HBO",HBO SIGNATURE
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xtHWdLNp/images-2-1.png"group-title="CINE HBO",HBO SIGNATURE
 http://181.224.255.210:8001/play/a0re/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBLzrWqKn6slkEIs7TvobAfYItho0sZBg7BlQgdDaLXA&s=10"group-title="CINE HBO",HBO SIGNATURE II
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xtHWdLNp/images-2-1.png"group-title="CINE HBO",HBO SIGNATURE II
 http://38.65.175.87:8000/play/a0ji/index.m3u8?hls
 
 
