@@ -524,6 +524,46 @@ http://190.108.83.69:8000/play/a03k/index.m3u8
 
 
 
+############( STAR )##############
+
+
+
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/tvcable/images/e/ea/StarCinema_Logo2021.png/revision/latest/scale-to-width-down/1200?cb=20210207013803&path-prefix=es"group-title="CINE STAR",STAR CINEMA
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/138074.ts
+
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSepSnSQ9Vb7NqUYbYN9BdzBs8maX0aWukfsmUVXE0IMA&s=10"group-title="CINE STAR",STAR CHANNEL 
+http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SXS8WSZ1/Star-Hits-2020-svg.webp"group-title="CINE STAR",STAR HITS
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/349424.ts
+
+
+
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/52/2/star-comedy-logo-png_seeklogo-520560.png"group-title="CINE STAR",STAR COMEDY
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/216080.ts
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LjcgXMT/Star-Fun-2020-svg.png"group-title="CINE STAR",STAR FUN
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/275038.ts
+
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xxcsGHZ/dfpy4t7-a38785a2-4a8e-4607-9e9e-3566108792e2-1.png"group-title="CINE STAR",STAR CLASSICS 
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/275027.ts
+
+
+
+
+
+
+
+
+
+
+
 ############( SONY )##############
 
 
