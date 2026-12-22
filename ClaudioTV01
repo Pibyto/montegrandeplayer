@@ -15,8 +15,7 @@ http://go.iptvhn.net:25461/7151/71512023/1949
 
 
 
-#EXTINF:-1 tvg-logo="https://canaldhe.com/wp-content/uploads/2019/09/logo-7-11.png"group-title="FULLHD",DHE
-http://go.iptvhn.net:25461/7151/71512023/1965
+
 
 
 
@@ -27,17 +26,11 @@ http://go.iptvhn.net:25461/7151/71512023/1346
 
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2bqmjqp/Golden-logo-1.png"group-title="FULLHD",GOLDEN PREMIER
-http://go.iptvhn.net:25461/7151/71512023/3361
-
-
-
-
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/S7DVQNN2/Studio-Universal2016.png"group-title="FULLHD", STUDIO UNIVERSAL
 http://go.iptvhn.net:25461/7151/71512023/3376
 
-
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2bqmjqp/Golden-logo-1.png"group-title="FULLHD",GOLDEN PREMIER
+http://go.iptvhn.net:25461/7151/71512023/3361
 
 #EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2023/03/Space-Logo.png"group-title="FULLHD",SPACE
 http://go.iptvhn.net:25461/7151/71512023/3360
@@ -50,6 +43,10 @@ http://go.iptvhn.net:25461/7151/71512023/3429
 
 #EXTINF:-1 tvg-logo="https://www.pngfind.com/pngs/m/287-2871635_cinecanal-logo-hd-png-download.png"group-title="FULLHD",CINECANAL
 http://go.iptvhn.net:25461/7151/71512023/1950
+
+#EXTINF:-1 tvg-logo="https://canaldhe.com/wp-content/uploads/2019/09/logo-7-11.png"group-title="FULLHD",DHE
+http://go.iptvhn.net:25461/7151/71512023/1965
+
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/pDvKvWn/HBO-HD-logo.png"group-title="FULLHD",HBO
 http://go.iptvhn.net:25461/7151/71512023/3363
@@ -3724,7 +3721,12 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?cb=[CACHEBUSTER]&network_i
 
 
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hF635s0p/Canal-11-Guatemala-2022.png"group-title="GUATEMALA",CANAL 11
+http://cinemagold.org:8080/live/Juancarlos05/BeVq7YXRFZqg/135425.ts
 
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/svP8xdph/Canal-13-Guatemala-Logo-svg.png"group-title="GUATEMALA",CANAL 13
+http://cinemagold.org:8080/live/Juancarlos05/BeVq7YXRFZqg/223643.ts
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrsl46SBPeskcXcgCtW-YSq9VWZs2TxGorzI9OQpOu4ZnftCQBWmFqLVxKMABA7indPfU&usqp=CAU"group-title="GUATEMALA",BARBE TV
 https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8
