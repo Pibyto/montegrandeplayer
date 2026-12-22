@@ -19,12 +19,19 @@ http://go.iptvhn.net:25461/7151/71512023/1949
 http://go.iptvhn.net:25461/7151/71512023/1965
 
 
+
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/NdsTK8fK/TNT-Logo-2016-svg.png"group-title="FULLHD",TNT
 http://go.iptvhn.net:25461/7151/71512023/1346
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2bqmjqp/Golden-logo-1.png"group-title="FULLHD", GOLDEN PREMIER
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2bqmjqp/Golden-logo-1.png"group-title="FULLHD",GOLDEN PREMIER
 http://go.iptvhn.net:25461/7151/71512023/3361
+
+
+
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/S7DVQNN2/Studio-Universal2016.png"group-title="FULLHD", STUDIO UNIVERSAL
@@ -41,6 +48,8 @@ http://go.iptvhn.net:25461/7151/71512023/3360
 http://go.iptvhn.net:25461/7151/71512023/3429
 
 
+#EXTINF:-1 tvg-logo="https://www.pngfind.com/pngs/m/287-2871635_cinecanal-logo-hd-png-download.png"group-title="FULLHD",CINECANAL
+http://go.iptvhn.net:25461/7151/71512023/1950
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/pDvKvWn/HBO-HD-logo.png"group-title="FULLHD",HBO
 http://go.iptvhn.net:25461/7151/71512023/3363
