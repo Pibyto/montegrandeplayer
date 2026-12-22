@@ -376,6 +376,9 @@ http://200.59.191.177:8000/play/a0pk/index.m3u8?hls
 https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/sdF4fJkn/RCN-Novelas-logo-2019-1.png"group-title="CINE PREMIER",RCN NOVELAS 
+http://181.78.8.199:8000/play/a0a7/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/tTkfYXVh/cine-familiar-logo.png"group-title="CINE PREMIER",CINE FAMILIAR
 http://181.78.8.199:8000/play/a09p/index.m3u8
 
@@ -395,7 +398,7 @@ https://d3m8rnla2v9m5d.cloudfront.net/playlist.m3u8
 https://d2nq34q0i1r3la.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/b5c39601-9994-4bf7-8402-879dc682097f/3.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/spHLwC78/maxresdefault-4-3.png"group-title="CINE PREMIER", CINECANAL
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SXG5rHhD/1797964964200.png"group-title="CINE PREMIER",MAX COMEDY
 http://179.63.6.216:8000/play/a00p
 
 
@@ -439,8 +442,8 @@ http://181.224.255.210:8001/play/a0qg/index.m3u8?hls
 http://205.235.6.29:8000/play/a0ys/index.m3u8?hls
 
 
-#EXTINF:-1 tvg-logo=""group-title="CINE PREMIER", AMC
-
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XZJvks2g/da33125c5d56d40cc92cfb8b4518c349.png"group-title="CINE PREMIER",MULTIPREMIER
+http://45.228.234.62:8000/play/a06o/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4nsmsmDp/FX-Logo-2023-svg.webp"group-title="CINE PREMIER",FX
@@ -1005,11 +1008,16 @@ http://190.117.20.37:8000/play/a08d/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/5XT9PqT6/DSports2.png"group-title="PACK FUTBOL",DSPORTS 2
-http://201.240.104.137:8000/play/dtv2/index.m3u8
+http://38.252.208.34:40000/play/a0l5/index.m3u8
+
+
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DDXnD6nk/Direc-TV-Sports-Latin-America-2018.png"group-title="PACK FUTBOL",DSPORTS+
-http://201.240.104.137:8000/play/dtvmas/index.m3u8
+http://38.252.208.34:40000/play/a0l7/index.m3u8
+
+
+
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEtt742LkS04iuUdZtMJAwiVlyXDgod_x-D24EIc_w_Q&s=10"group-title="PACK FUTBOL",WIN SPORT
@@ -1139,8 +1147,10 @@ https://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?dev
 
 
 
-#EXTINF:-1 tvg-logo="https://1000logos.net/wp-content/uploads/2026/12/Disney-Channel-Logo-upd.png"group-title="KIDS", DISNEY CHANNEL 
-http://205.235.6.29:8000/play/a0zp/index.m3u8
+#EXTINF:-1 tvg-logo="https://1000logos.net/wp-content/uploads/2026/12/Disney-Channel-Logo-upd.png"group-title="KIDS", DISNEY CHANNEL
+http://190.60.39.220:8000/play/a08g/index.m3u8
+
+
 
 
 #EXTINF:-1 tvg-logo="https://logos-world.net/wp-content/uploads/2020/12/DreamWorks-Symbol.png"group-title="KIDS",DREAMWORKS
