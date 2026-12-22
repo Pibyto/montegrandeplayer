@@ -312,6 +312,10 @@ https://183.giatvcdn.com/ssh101/ssh101/max16/playlist.m3u8
 https://a-cdn.klowdtv.com/live1/cine_720p/chunks.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/990f75eb-172d-42a8-bd8f-899ab38ba394/dfvkb18-1dd7ee02-d923-46f5-8225-57010a74c6e7.png/v1/fill/w_1280,h_720/a_new_discovery_family_logo_concept_by_carxl2029_dfvkb18-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6Ii9mLzk5MGY3NWViLTE3MmQtNDJhOC1iZDhmLTg5OWFiMzhiYTM5NC9kZnZrYjE4LTFkZDdlZTAyLWQ5MjMtNDZmNS04MjI1LTU3MDEwYTc0YzZlNy5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.IGT19WfjrfiBdNv_zLpOqcj0qjo1urVypu4aELgEH-s"group-title="CINE PREMIER", DISCOVERY FAMILIA
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/331133.ts
+
+
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/c6/Sony_Channel_2023.png/revision/latest?cb=20230828233601&path-prefix=es"group-title="CINE PREMIER",SONY CHANNEL 
 http://181.224.255.210:8001/play/a0oc/index.m3u8?hls
 
@@ -533,8 +537,11 @@ http://190.108.83.69:8000/play/a03k/index.m3u8
 http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/138074.ts
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSepSnSQ9Vb7NqUYbYN9BdzBs8maX0aWukfsmUVXE0IMA&s=10"group-title="CINE STAR",STAR CHANNEL 
-http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSepSnSQ9Vb7NqUYbYN9BdzBs8maX0aWukfsmUVXE0IMA&s=10"group-title="CINE STAR",STAR CHANNEL
+http://go.iptvhn.net:25461/7151/71512023/1949
+
+
+
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/SXS8WSZ1/Star-Hits-2020-svg.webp"group-title="CINE STAR",STAR HITS
@@ -940,6 +947,10 @@ http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/474213.ts
 ##########( DEPORTES )############
 
 
+
+
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/HAd9Rb_txVXhtWbLt-y9SwPUkRrpTBHS-nrj-FRpyvbz1Be-w1Lgq9v0gqU1ya6YWhCEA8pxO5Ffwpn0Hvd5Ag=s0-br30"group-title="PACK FUTBOL",FOX DEPORTES 
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/298397.ts
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/23C6Y2Fz/ESPN-Premium-logo-svg.webp"group-title="PACK FUTBOL",ESPN PREMIUM
