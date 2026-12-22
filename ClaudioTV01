@@ -1007,6 +1007,10 @@ http://186.33.40.97:8789/play/56
 http://190.60.32.178:8178/play/a0hs/index.m3u8
 
 
+#EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/109/656/png-transparent-caribbean-series-bristol-liga-mx-espn-deportes-espn-television-text-sport-thumbnail.png"group-title="PACK FUTBOL",ESPN DEPORTES
+http://link123.lat:8080/live/chispita423/TEeA9MLd8fdw/395960.ts
+ 
+
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ee/BeIN_Sports_Xtra_en_Espanol.webp/revision/latest?cb=20240923145223"group-title="PACK FUTBOL",BEIN SPORT XTRA Ñ
 https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
 
