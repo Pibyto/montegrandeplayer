@@ -533,6 +533,11 @@ http://190.108.83.69:8000/play/a03k/index.m3u8
 
 
 
+
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/52/2/star-action-logo-png_seeklogo-520563.png"group-title="CINE STAR",STAR ACCIÓN 
+http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/138070.ts
+
+
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/tvcable/images/e/ea/StarCinema_Logo2021.png/revision/latest/scale-to-width-down/1200?cb=20210207013803&path-prefix=es"group-title="CINE STAR",STAR CINEMA
 http://1tvstreamlatam.site:2095/live/rwixpandmw/xjycwpwipu/138074.ts
 
