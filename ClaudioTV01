@@ -1538,6 +1538,11 @@ https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u
 
 
 
+#EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/Jq31YO6Hx3vNJ89CkZE7fMRiALriqSgXtM2H8cI6GE3bhUO4wm5RVn9uAk7UjIeJ91RW8BPCups=s160-c-k-c0x00ffffff-no-rj"group-title="STREAMERS", ARGENTINA 24-7
+https://m.youtube.com/watch?v=bCuoe0pi_ik
+
+
+
 
 #EXTINF:-1  tvg-logo="https://fmrockandpop.com/images/ryp/logo_185x98-1225.webp"group-title="STREAMERS",ROCK & POP
 https://m.youtube.com/watch?v=KFZ51g0Gf1E
@@ -1557,14 +1562,19 @@ https://m.youtube.com/watch?v=B3UccrSiWms
 
 
 
-#EXTINF:-1  tvg-logo=""group-title="STREAMERS",
+#EXTINF:-1  tvg-logo="https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8abfd80e5cd8923dc363691783"group-title="STREAMERS",LA NACION MÚSICA 
+https://m.youtube.com/watch?v=uhRG_TsR8wk
+
+#EXTINF:-1  tvg-logo="https://cdn-profiles.tunein.com/s135092/images/logog.png?t=153597"group-title="STREAMERS",VALE
+https://m.youtube.com/watch?v=5gwXlfuBNHg
 
 
-#EXTINF:-1  tvg-logo=""group-title="STREAMERS",
+
+#EXTINF:-1  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtP7gqRSmFzKvRODAYO5rd6bWXc9K9jfDlFVPnVD67A3rWJKLcBYzbaWi64SKolm55mfCnIw5CSVrXdhM3AduR9ehYXp_o0E1bLFp4xsbFjLYTcbokx7OZeOiugrfiHAcHWZZbNbDE0AHKt2lu_wkmAgyS32u43Dn_D2hHVkAZZeZD3NrYQWgt6U0oYN8/s4878/LOGO%20URBANA%20PLAY%20horizontal%20NEGRO.png"group-title="STREAMERS", URBANA PLAY 
+https://m.youtube.com/watch?v=HJzGcJZ-nFE&pp=0gcJCfMIAYcqIYzv
 
 
 
-#EXTINF:-1  tvg-logo=""group-title="STREAMERS",
 
 
 
