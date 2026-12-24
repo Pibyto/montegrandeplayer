@@ -1532,63 +1532,64 @@ https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u
 
 
 
-###########( STREAMERS )##########
+###########( STREAMS )##########
 
 
 
 
 
-#EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/Jq31YO6Hx3vNJ89CkZE7fMRiALriqSgXtM2H8cI6GE3bhUO4wm5RVn9uAk7UjIeJ91RW8BPCups=s160-c-k-c0x00ffffff-no-rj"group-title="STREAMERS", ARGENTINA 24-7
+#EXTINF:-1  tvg-logo="https://yt3.googleusercontent.com/Jq31YO6Hx3vNJ89CkZE7fMRiALriqSgXtM2H8cI6GE3bhUO4wm5RVn9uAk7UjIeJ91RW8BPCups=s160-c-k-c0x00ffffff-no-rj"group-title="STREAMS", ARGENTINA 24-7
 https://m.youtube.com/watch?v=bCuoe0pi_ik
 
 
 
 
-#EXTINF:-1  tvg-logo="https://fmrockandpop.com/images/ryp/logo_185x98-1225.webp"group-title="STREAMERS",ROCK & POP
+#EXTINF:-1  tvg-logo="https://fmrockandpop.com/images/ryp/logo_185x98-1225.webp"group-title="STREAMS",ROCK & POP
 https://m.youtube.com/watch?v=KFZ51g0Gf1E
 
 
 
 
-#EXTINF:-1  tvg-logo="https://media.licdn.com/dms/image/v2/C4D0BAQGy6-RD3lS3UQ/company-logo_200_200/company-logo_200_200/0/1631304124570?e=2147483647&v=beta&t=dMIZnd0hXxv9TGcW7xW7vCeWrY7cJlBn332QmRZ5y1Q"group-title="STREAMERS",LA100
+#EXTINF:-1  tvg-logo="https://media.licdn.com/dms/image/v2/C4D0BAQGy6-RD3lS3UQ/company-logo_200_200/company-logo_200_200/0/1631304124570?e=2147483647&v=beta&t=dMIZnd0hXxv9TGcW7xW7vCeWrY7cJlBn332QmRZ5y1Q"group-title="STREAMS",LA100
 https://m.youtube.com/watch?v=-jhXuF0vvJE
 
 
-#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9SByZaA9uZzOrgCnbxwtUAps0xwj_XhvjyBuyfWSGWQ&s"group-title="STREAMERS",POP
+#EXTINF:-1  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9SByZaA9uZzOrgCnbxwtUAps0xwj_XhvjyBuyfWSGWQ&s"group-title="STREAMS",POP
 https://m.youtube.com/watch?v=B3UccrSiWms
 
 
-#EXTINF:-1  tvg-logo=""group-title="STREAMERS",
+#EXTINF:-1  tvg-logo="https://cdn-profiles.tunein.com/s83455/images/logog.png?t=153597"group-title="STREAMS",ONE
+https://m.youtube.com/watch?v=WJQJBM7zhRw&pp=ygUYUmFkaW8gc3RyZWFtcyBjcmlzdGlhbmFz
 
 
 
-#EXTINF:-1  tvg-logo="https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8abfd80e5cd8923dc363691783"group-title="STREAMERS",LA NACION MÚSICA 
+#EXTINF:-1  tvg-logo="https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8abfd80e5cd8923dc363691783"group-title="STREAMS",LA NACION MÚSICA 
 https://m.youtube.com/watch?v=uhRG_TsR8wk
 
-#EXTINF:-1  tvg-logo="https://cdn-profiles.tunein.com/s135092/images/logog.png?t=153597"group-title="STREAMERS",VALE
+#EXTINF:-1  tvg-logo="https://cdn-profiles.tunein.com/s135092/images/logog.png?t=153597"group-title="STREAMS",VALE
 https://m.youtube.com/watch?v=5gwXlfuBNHg
 
 
 
-#EXTINF:-1  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtP7gqRSmFzKvRODAYO5rd6bWXc9K9jfDlFVPnVD67A3rWJKLcBYzbaWi64SKolm55mfCnIw5CSVrXdhM3AduR9ehYXp_o0E1bLFp4xsbFjLYTcbokx7OZeOiugrfiHAcHWZZbNbDE0AHKt2lu_wkmAgyS32u43Dn_D2hHVkAZZeZD3NrYQWgt6U0oYN8/s4878/LOGO%20URBANA%20PLAY%20horizontal%20NEGRO.png"group-title="STREAMERS", URBANA PLAY 
+#EXTINF:-1  tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtP7gqRSmFzKvRODAYO5rd6bWXc9K9jfDlFVPnVD67A3rWJKLcBYzbaWi64SKolm55mfCnIw5CSVrXdhM3AduR9ehYXp_o0E1bLFp4xsbFjLYTcbokx7OZeOiugrfiHAcHWZZbNbDE0AHKt2lu_wkmAgyS32u43Dn_D2hHVkAZZeZD3NrYQWgt6U0oYN8/s4878/LOGO%20URBANA%20PLAY%20horizontal%20NEGRO.png"group-title="STREAMS",URBANA PLAY 
 https://m.youtube.com/watch?v=HJzGcJZ-nFE&pp=0gcJCfMIAYcqIYzv
 
 
+#EXTINF:-1  tvg-logo=""group-title="STREAMS",
 
 
 
-
-#EXTINF:-1  tvg-logo=""group-title="STREAMERS",
-
+#EXTINF:-1  tvg-logo=""group-title="STREAMS",
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMqYlcFk6CISxo5UEIP9kuVxdS40ytHaOkhT3mdE05tQ&s"group-title="STREAMERS",LA RED
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMqYlcFk6CISxo5UEIP9kuVxdS40ytHaOkhT3mdE05tQ&s"group-title="STREAMS",LA RED
 https://m.youtube.com/watch?v=1oDRHCaKh4U
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU5wl6NVEc2Xjcaz-XuaKf246ANKzC7Sn_4ldDyeAeaQ&s=10"group-title="STREAMERS",MITRE
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU5wl6NVEc2Xjcaz-XuaKf246ANKzC7Sn_4ldDyeAeaQ&s=10"group-title="STREAMS",MITRE
 https://www.youtube.com/live/4kHIIA_Dp3Y
 
-#EXTINF:-1  tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cb/R10_2016.png/revision/latest?cb=20201006042602"group-title="STREAMERS",R10
+#EXTINF:-1  tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cb/R10_2016.png/revision/latest?cb=20201006042602"group-title="STREAMS",R10
 https://m.youtube.com/watch?v=jOKmBKi9Flg
 
 
@@ -1638,6 +1639,9 @@ https://www.youtube.com/live/yGLVhAklLyM
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt4YIZWpJNU_M6wOsqNsOSd4IdM95GK5fRDbH_KxEllQ&s=10"group-title="ARGENTINA",TVPUBLICA
 
 
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/71/El_Siete_MZ-1.png/revision/latest?cb=20230328013558"group-title="ARGENTINA",EL SIETE
+https://m.youtube.com/watch?v=Vh8xmLBJtR8
 
 
 #EXTINF:-1  tvg-logo="https://www.totalmedios.com/img/noticias/2026/12/6b12a9ec86087.jpg"group-title="ARGENTINA",CANAL 26 4K
