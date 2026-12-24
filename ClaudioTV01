@@ -1827,19 +1827,10 @@ https://183.giatvcdn.com/akamaissh101/ssh101/verycoolfgr/chunks.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/6yrATHydh3w/sddefault.jpg"group-title="ARGENTINA",EL TRECE
-https://stream-cdn-iad3.vaughnsoft.net/play/live_juan_13tv.flv
-
-
-
-
-
-
-
-
 
 
 #EXTINF:-1 tvg-logo="https://images.produ.com/wp-content/uploads/2026/01/14154237/bigwp-TelefeStudios-948x594.jpg"group-title="ARGENTINA",TELEFE ll
-https://cdn.sensa.com.ar/live/eds/Telefe/live_dash_cld/Telefe.mpd
+
 
 
 #EXTINF:-1 tvg-logo="https://cms.evangelicodigital.com/upload/imagenes/62f4cf1fcb7e5_canal-luz-G.jpg"group-title="ARGENTINA",CANAL LUZ
@@ -1854,8 +1845,10 @@ https://vidartv2.todostreaming.es/live/radiovida-altar724.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMQTOf8HyisbF9Ac7LM_2BmU4jQvG7yUHBv-P_ycEZursOH3djNKGv8Y&s=10"group-title="ARGENTINA",SOLIDARIA TV 
-https://canadaremar2.todostreaming.es/live/solidariatv-webhd.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMQTOf8HyisbF9Ac7LM_2BmU4jQvG7yUHBv-P_ycEZursOH3djNKGv8Y&s=10"group-title="ARGENTINA",SOLIDARIA TV
+https://stream.visual777.com/hls/out_3071/main_stream.m3u8?session=4272f754-d357-486f-a065-597b8514b447
+
+
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4Z18H1Jk/fondo-abstracto-oscuro-1048-1920.png"group-title="ARGENTINA",PANC TV
