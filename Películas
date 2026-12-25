@@ -18,19 +18,10 @@ https://ok.ru/video/15313497885364
 
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/31WQ52L1vWmMS7Mg9jlIemmnnZh.jpg"group-title="DESTACADOS", AVENGERS : DOOMSDAY (2026)
-https://savedly.net/api/stream/kkpzrvga?t=0.UnFGNBYVihYcYooSeXBtdLmixtLBamvQLBIYidRb2Bs
 
 
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/cGIL1ZUekenxxzSGjWKcrw9TXVq.jpg"group-title="DESTACADOS", AVENGERS : ENDGAME 4K
-https://ok.ru/video/16404793199342
 
 
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/icUSGFn22cP2BQ0tXCIsykWVCQ.jpg"group-title="DESTACADOS", AVENGERS : INFINITY WAR 4K
-https://ok.ru/video/16413742861038
-
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/4NSop41PJojGNPhHQUuGnx9JSMS.jpg"group-title="DESTACADOS", AVENGERS : ERA DE ULTRON 4K
-https://ok.ru/video/16413741615854
 
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/bySCyjQXNPgsnLTlgJpSMnRazPD.jpg"group-title="DESTACADOS",THE MONGOOSE (2026)
@@ -52,8 +43,7 @@ https://ok.ru/video/15883368860398
 https://videos.gia.tv/giatv/movies/pvod/209163/DU_N3_PAR_T3_TR35.mp4
 
 
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"group-title="DESTACADOS",MI POBRE ANGELITO 4K
-https://ok.ru/video/16407020309230
+
 
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/xzbfu5mBx14ZbQ7bnCGiGNEknpz.jpg"group-title="DESTACADOS",QUASIMODO EL ALMA DE PARIS (2026)
@@ -196,8 +186,64 @@ https://videos.gia.tv/giatv/movies/playlist/209163/fe19b94f176757bb0d09fd3a19827
 
 
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"group-title="PELÍCULAS 4K",MI POBRE ANGELITO 4K
+https://ok.ru/video/16407020309230
+
+
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/zM30s8q5z14UGhJaQw8Ka58uwTw.jpg"group-title="PELÍCULAS 4K",LOS FANTASMAS DE SCROOGE (2009)
 https://ok.ru/video/10781343550190
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/uPBydcife5rViPRhSZROAu3CTga.jpg"group-title="PELÍCULAS 4K",LA GUERRA DE LOS ÚLTIMOS (2026)
+https://ok.ru/video/16361266088659
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/9Fi0sCSyJOWVcAivfyeCsdyv7hc.jpg"group-title="PELÍCULAS 4K", PROYECTO FIN DEL MUNDO 
+https://ok.ru/video/13395616664275
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/l7BqVa8g2i3420wjV4ks88cIaD1.jpg"group-title="PELÍCULAS 4K",2012  (2009)
+https://ok.ru/video/15559859571411
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/gh90Mb4B7PDwNszECUdt4dNSNrK.jpg"group-title="PELÍCULAS 4K",EL DIA DESPUÉS DE MAÑANA (2004)
+https://ok.ru/video/14773042350803
+
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/lLKEeKANFiebjJeSMG3x84DwgED.jpg"group-title="PELÍCULAS 4K",LA ÚLTIMA NOCHE DE LA HUMANIDAD 
+https://ok.ru/video/15068963277523
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/zlhqhmDuSMXkFgvW8NWjhaCpZQK.jpg"group-title="PELÍCULAS 4K",ARMAGEDON (1995)
+https://ok.ru/video/13652670679763
+
+
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="PELÍCULAS 4K",
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="PELÍCULAS 4K",
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/13WygCFBF82QtmJsSTkrvNzvhfb.jpg"group-title="PELÍCULAS 4K", RESIDENT EVIL : NOCHE CERO
+https://ok.ru/video/16423399459539
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/cGIL1ZUekenxxzSGjWKcrw9TXVq.jpg"group-title="PELÍCULAS 4K", AVENGERS : ENDGAME 4K
+https://ok.ru/video/16404793199342
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/icUSGFn22cP2BQ0tXCIsykWVCQ.jpg"group-title="PELÍCULAS 4K", AVENGERS : INFINITY WAR 4K
+https://ok.ru/video/16413742861038
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/4NSop41PJojGNPhHQUuGnx9JSMS.jpg"group-title="PELÍCULAS 4K", AVENGERS : ERA DE ULTRON 4K
+https://ok.ru/video/16413741615854
 
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg"group-title="PELÍCULAS 4K",FLOW (2025)
