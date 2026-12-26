@@ -582,6 +582,37 @@ https://ok.ru/video/14697675361006
 
 
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg"group-title="PELÍCULAS-1080p-60FPS",TOPGUN MAVERICK (2022)
+https://ok.ru/video/15767109438132
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/hpgda6P9GutvdkDX5MUJ92QG9aj.jpg"group-title="PELÍCULAS-1080p-60FPS", RÁPIDOS Y FURIOSOS HOBBS Y SHAW (2019)
+https://ok.ru/video/16376189487796
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/nuO8o9ltxhI7AZQxePavEZ4TyHa.jpg"group-title="PELÍCULAS-1080p-60FPS",DIA DE ENTRENAMIENTO (2001)
+https://ok.ru/video/10370250902196
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/xACuC5FwpCdayrcCsJPxYzrl8BO.jpg"group-title="PELÍCULAS-1080p-60FPS",ROBOCOP (2014)
+https://ok.ru/video/11607866346164
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/bPsExF2epwQeyP7HK9JK52FSgsi.jpg"group-title="PELÍCULAS-1080p-60FPS", POMPEYA (2014)
+https://ok.ru/video/14908264745652
+
+
+#EXTINF:-1 tvg-logo=""group-title="PELÍCULAS-1080p-60FPS",
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/ndbZqNQ5DmJhqdXADX5bBYXRsNy.jpg"group-title="PELÍCULAS-1080p-60FPS",TRANSFORMERS LA VENGANZA DE LOS CAÍDOS (2009)
+https://ok.ru/video/15623074286260
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/wKb2en24Yv7pKL2dGHKbsypGsam.jpg"group-title="PELÍCULAS-1080p-60FPS", BAYWATCH (2017)
+https://ok.ru/video/15807954291380
+
+
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/rI93O7kcRPq4JE7AdBWU9VeVzKj.jpg"group-title="PELÍCULAS-1080p-60FPS",UNA TORMENTA PERFECTA (2000)
 https://ok.ru/video/15579238566580
@@ -620,8 +651,29 @@ https://ok.ru/video/13477738187444
 
 
 
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/2OlSPYQRvGKiYSIjzFCLhIgWhRM.jpg"group-title="PELÍCULAS-1080p-60FPS",ZONA DE IMPACTO (1993)
-https://ok.ru/video/14378536405684
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/9f513263dfd88ca6e2034b4133ee8bdecf732da12fe2f75de1384576810af74b.jpg"group-title="PELÍCULAS-1080p-60FPS", DINERO SANGRIENTO (2012)
+https://ok.ru/video/15913082161844
+
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/cc031deef2c9d00aaeef22481c4827ee90bdd3406f509020da3f79d0e633d607.png"group-title="PELÍCULAS-1080p-60FPS", DESASTRE EN EL ARTICO (2025)
+https://ok.ru/video/15745288440500
+
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/ezqMGAZNg1y2b3TPU9jWKUL8rKM.jpg"group-title="PELÍCULAS-1080p-60FPS", CORAZÓN DE TRUENO (1992)
+https://ok.ru/video/15749833951924
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/8Ot3JL99XVeiSTdfY5lvOBrFbn7.jpg"group-title="PELÍCULAS-1080p-60FPS",VENGANZA BAJO CERO (2019)
+https://ok.ru/video/15911541738164
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/qEZyR7rMmcP2XJCsWXxPgsnAXdP.jpg"group-title="PELÍCULAS-1080p-60FPS",1992 (2024)
+https://ok.ru/video/16268591172276
+
 
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/cLCbMACb2VE3gNhTAu60etHbkM2.jpg"group-title="PELÍCULAS-1080p-60FPS",RESCATANDO AL SOLDADO RYAN (1998)
