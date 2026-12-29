@@ -431,7 +431,6 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://television.com.ar/wp-content/uploads/2024/05/LOGOS-EE-azul-con-europa-sobre-blanco.png"group-title="CINE PREMIER", EUROPA EUROPA
 
 
 
@@ -451,6 +450,9 @@ http://205.235.6.29:8000/play/a0ys/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://i.ibb.co/XZJvks2g/da33125c5d56d40cc92cfb8b4518c349.png"group-title="CINE PREMIER",MULTIPREMIER
 http://45.228.234.62:8000/play/a06o/index.m3u8
 
+
+#EXTINF:-1 tvg-logo="https://mbanetworks.tv/wp-content/uploads/2022/08/mc-hd.png"group-title="CINE PREMIER", MULTICANAL 
+http://38.65.175.25:8000/play/a0lo/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4nsmsmDp/FX-Logo-2023-svg.webp"group-title="CINE PREMIER",FX
 http://181.224.255.210:8001/play/a0ge/index.m3u8?hls
