@@ -642,6 +642,9 @@ https://ok.ru/video/15623074286260
 https://ok.ru/video/15807954291380
 
 
+#EXTINF:-1 tvg-logo="https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/5c2b2d92-8c4d-40af-b030-721b61ff2419/compose?aspectRatio=1.78&format=webp&width=1200"group-title="PELÍCULAS-1080p-60FPS", ESPIANDO A LOS VECINOS 
+https://ok.ru/video/238317603438
+
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/rI93O7kcRPq4JE7AdBWU9VeVzKj.jpg"group-title="PELÍCULAS-1080p-60FPS",UNA TORMENTA PERFECTA
 https://ok.ru/video/15579238566580
@@ -2139,6 +2142,32 @@ http://ia801303.us.archive.org/24/items/sst_20200905/sst.mp4
 
 
 
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/6d4a0435fc8c961b0691935bfcd433fc57f5b069ec3ae5e0d28ffc4615f47b32.jpg"group-title="MARVEL", SPIDER-MAN UN NUEVO DÍA
+https://ok.ru/video/15883368860398
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="MARVEL",
+
+
+
+#EXTINF:-1 tvg-logo=""group-title="MARVEL",
+
+
+
+
+
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/e36c21a8edf6b571ef484729a5d68a5b95d9efaa6d03c6584d8c58f21a0e9bda.jpg"group-title="MARVEL",EL SORPRENDENTE HOMBRE ARAÑA 2
+https://ok.ru/video/8540687764078
+
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/3d9f13ea243cabac5a5182a4f8aa17a6acb45ebd2e4bd9405be7be2e37f8c4f6.jpg"group-title="MARVEL", SPIDERMAN UN NUEVO UNIVERSO 
+https://ok.ru/video/8540687501934
+
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/652138ee8d6504d9364a6d9dd563e81868554144b31d62f61b9d8d69d0f231db._SX1080_FMjpg_.jpg"group-title="MARVEL", SPIDERMAN ATRAVES DEL SPIDER-VERSO
+https://ok.ru/video/15605367114478
 
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/eW3AAxDx6q6PCymoLDki3YuYFui.jpg"group-title="MARVEL",LOS 4 FANTASTICOS - Primeros Pasos
@@ -2159,13 +2188,17 @@ https://pixeldrain.com/api/file/tmUeJATR
 http://ia801905.us.archive.org/10/items/mcu_f453_5/05%20Thunderbolts%2A%20%28%2ALos%20Nuevos%20Vengadores%29.mp4
 
 
-#EXTINF:-1 tvg-logo="https://media.themoviedb.org/t/p/w220_and_h330_face/ay29o6P7HWTSMoKVVI3xgRHiRkC.jpg"group-title="MARVEL", VENGADORES 
-http://ia902804.us.archive.org/32/items/00000_20200926/000002.mp4
+#EXTINF:-1 tvg-logo="https://media.themoviedb.org/t/p/w220_and_h330_face/ay29o6P7HWTSMoKVVI3xgRHiRkC.jpg"group-title="MARVEL",VENGADORES
+https://ok.ru/video/15427574827700
 
 
 
-#EXTINF:-1 tvg-logo="https://media.themoviedb.org/t/p/w220_and_h330_face/ggyEm4OkePLo8zEdDm5Pac2fOgz.jpg"group-title="MARVEL", VENGADORES LA ERA DE ULTRON
-http://ia902804.us.archive.org/6/items/00_20201006/00015.mp4
+
+
+#EXTINF:-1 tvg-logo="https://media.themoviedb.org/t/p/w220_and_h330_face/ggyEm4OkePLo8zEdDm5Pac2fOgz.jpg"group-title="MARVEL",VENGADORES LA ERA DE ULTRON
+https://ok.ru/video/16413741615854
+
+
 
 
 
@@ -2175,7 +2208,10 @@ http://ia802807.us.archive.org/18/items/awita/awita.mp4
 
 
 #EXTINF:-1 tvg-logo="https://media.themoviedb.org/t/p/w220_and_h330_face/br6krBFpaYmCSglLBWRuhui7tPc.jpg"group-title="MARVEL", VENGADORES ENDGAME
-http://ia801303.us.archive.org/24/items/00copia_20191122/eg.mp4
+https://ok.ru/video/16404793199342
+
+
+
 
 
 
