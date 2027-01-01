@@ -19,6 +19,10 @@ https://ok.ru/video/3378643012296
 https://ok.ru/video/15715235859124
 
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/dZI4Ek4qc2Fib2G1zFkGhKKuc6j.jpg"group-title="DESTACADOS",LA ODISEA
+https://ok.ru/video/16655075642036
+
+
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/29pJrsosphUdOMRDm4gCdhSkluI.jpg"group-title="DESTACADOS",LAS ESPADAS DE LOS GUARDIANES
 https://ok.ru/video/15313497885364
 
@@ -40,7 +44,6 @@ https://ok.ru/video/16685740919476
 https://ok.ru/video/16813286558388
 
 
-#EXTINF:-1 tvg-logo=""group-title="DESTACADOS",
 
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/sisW6kdHuYaeR6F7BmqAb2nwD6R.jpg"group-title="DESTACADOS", SPIDER-MAN UN NUEVO DÍA
