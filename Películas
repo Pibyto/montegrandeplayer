@@ -960,12 +960,35 @@ https://ok.ru/video/12093278522036
 https://ok.ru/video/12738459011764
 
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/q0TuQksiZT7vxRpvVOLZUEuQ3us.jpg"group-title="WESTERN-1080p-60FPS",LOS CHACALES DEL OESTE
+https://ok.ru/video/12739434842804
+
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/a264b8466ba0fa662ad60cee5e1bc13cd665258fc51fcba6b69528f96a292c7c.png"group-title="WESTERN-1080p-60FPS",REGRESO AL HONOR 
+https://ok.ru/video/12481493732020
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/a6RjOOvxRWziwUm2RGBnF0AVYmT.jpg"group-title="WESTERN-1080p-60FPS",LOS INVENCIBLES 
+https://ok.ru/video/12363752475316
+
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/069abfe7603061d3a27b28f5b8c7d0856e9e599d5f5ee371ce64e89506a249b4._UR1920,1080_SX624_FMjpg_.jpg"group-title="WESTERN-1080p-60FPS",LA FLECHA Y LA CRUZ 
+https://ok.ru/video/12638257220276
+
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/ef1c1ff274b2b0451937d5e52c9379394210d2b10760691c98f72ee42587c9e5.jpg"group-title="WESTERN-1080p-60FPS",EL TREN DEL INFIERNO 
+https://ok.ru/video/10253848939188
+
+
 #EXTINF:-1 tvg-logo=""group-title="WESTERN-1080p-60FPS",
 
 
 
 #EXTINF:-1 tvg-logo=""group-title="WESTERN-1080p-60FPS",
 
+
+#EXTINF:-1 tvg-logo=""group-title="WESTERN-1080p-60FPS",
 
 
 
