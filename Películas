@@ -4,7 +4,8 @@
 
 
 
-
+#EXTINF:-1 tvg-logo="https://mediaversoblog.wordpress.com/wp-content/uploads/2026/08/c263a-la-muerte-de-robin-hood-1.jpg"group-title="DESTACADOS",LA MUERTE DE ROBIN HOOD
+https://ok.ru/video/16136332446388
 
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/tFPoakU3pabwrI6Rqtrgw4mOC0v.jpg"group-title="DESTACADOS",EBENEZER
@@ -30,9 +31,19 @@ https://ok.ru/video/15313497885364
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/31WQ52L1vWmMS7Mg9jlIemmnnZh.jpg"group-title="DESTACADOS", AVENGERS : DOOMSDAY
 
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/xzbfu5mBx14ZbQ7bnCGiGNEknpz.jpg"group-title="DESTACADOS",QUASIMODO EL ALMA DE PARIS
+https://videos.gia.tv/giatv/movies/pvod/209163/KU_ASI_M0_D0.mp4
+
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/1NmePqMP9DUy3Q8gKt42aA6Ft1.jpg"group-title="DESTACADOS", OPERACIÓN TEHERÁN
 https://videos.gia.tv/giatv/movies/playlist/208138/0P3_R4C_10N_TH3_R4N.mp4
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/sisW6kdHuYaeR6F7BmqAb2nwD6R.jpg"group-title="DESTACADOS", SPIDER-MAN UN NUEVO DÍA
+https://ok.ru/video/15883368860398
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/vlNLQQJ4uYnJnzuSgNqKBleooCe.jpg"group-title="DESTACADOS",HUMINT
+https://videos.gia.tv/giatv/movies/playlist/208138/1nt3l163_nc14_hum4n4.mp4
 
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/bySCyjQXNPgsnLTlgJpSMnRazPD.jpg"group-title="DESTACADOS",THE MONGOOSE
@@ -46,8 +57,6 @@ https://ok.ru/video/16813286558388
 
 
 
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/sisW6kdHuYaeR6F7BmqAb2nwD6R.jpg"group-title="DESTACADOS", SPIDER-MAN UN NUEVO DÍA
-https://ok.ru/video/15883368860398
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"group-title="DESTACADOS",DUNA PARTE TRES
 https://videos.gia.tv/giatv/movies/pvod/209163/DU_N3_PAR_T3_TR35.mp4
@@ -56,12 +65,13 @@ https://videos.gia.tv/giatv/movies/pvod/209163/DU_N3_PAR_T3_TR35.mp4
 
 
 
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/xzbfu5mBx14ZbQ7bnCGiGNEknpz.jpg"group-title="DESTACADOS",QUASIMODO EL ALMA DE PARIS
-https://videos.gia.tv/giatv/movies/pvod/209163/KU_ASI_M0_D0.mp4
 
 
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/w4d1jESRZK12oTMMgmh0IWqlHw.jpg"group-title="DESTACADOS",REBEL MOON PARTE 1 
-https://ok.ru/video/10104858937976
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/w4d1jESRZK12oTMMgmh0IWqlHw.jpg"group-title="DESTACADOS",REBEL MOON PARTE 1
+https://ok.ru/video/7469034441326
+
+
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/pVmVH5ku4A12GnQEWWkD2IuaEYF.jpg"group-title="DESTACADOS",SECRETOS - SECRETS
 https://videos.gia.tv/giatv/movies/pvod/209163/S3_CR3_T0_.mp4
@@ -81,8 +91,7 @@ https://videos.gia.tv/giatv/movies/playlist/209181/T3_N6_Z1N6.mp4
 
 
 
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/vlNLQQJ4uYnJnzuSgNqKBleooCe.jpg"group-title="DESTACADOS",HUMINT
-https://videos.gia.tv/giatv/movies/playlist/208138/1nt3l163_nc14_hum4n4.mp4
+
 
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/4sx5FFENfVx1qfbI67pFcrj0HOr.jpg"group-title="DESTACADOS", AJUSTE DE CUENTA
@@ -592,16 +601,40 @@ https://ok.ru/video/14697675361006
 
 
 
+#EXTINF:-1 tvg-logo="https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/dbeddeee-2322-40f0-972a-4776a12d124f/ca76b6b23796c20e0ee8caf7f7962d82453210c5.jpg?host=wbd-images.prod-vod.h264.io&partner=beamcom"group-title="PELÍCULAS-1080p-60FPS",NINJA ASESINO 
+https://ok.ru/video/8321786055278
+
+
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg"group-title="PELÍCULAS-1080p-60FPS",TOP GUN : MAVERICK
 https://ok.ru/video/15767109438132
+
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/98881bf0f0f27feed19cbf4a1f96cc84264403ecedc7743c0a3e6ef8a836b27f.jpg"group-title="PELÍCULAS-1080p-60FPS",BAD BOYS HASTA LA MUERTE
+https://ok.ru/video/8312189487726
+
+
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/a627883a9c60bd569f04197017974c7828549be1eba074eb7b647436ed178f62.jpg"group-title="PELÍCULAS-1080p-60FPS",EL PLANETA DE LOS SIMIOS NUEVO REINO
+https://ok.ru/video/8127094327918
+
+
+#EXTINF:-1 tvg-logo="https://occ-0-2219-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABa4ZBXtw339H-MV3Ri_unx1abjoVh8oRNlCFV1omGCH0_33a8yYe15eu3INpLSRyREm3kGm15ox8DuFOPmXMsAJs1xRbFkSvWDxY.jpg?r=9cc"group-title="PELÍCULAS-1080p-60FPS",VAN HELLSING 
+https://ok.ru/video/7892872530542
 
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/hpgda6P9GutvdkDX5MUJ92QG9aj.jpg"group-title="PELÍCULAS-1080p-60FPS", RÁPIDOS Y FURIOSOS HOBBS Y SHAW 
 https://ok.ru/video/16376189487796
 
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/68hoRYpkcKqfl7qWRDHuM8WCwcA.jpg"group-title="PELÍCULAS-1080p-60FPS",BAD MEN MUST BLEED
-https://ok.ru/video/16084467976884
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/qekky2LbtT1wtbD5MDgQvjfZQ24.jpg"group-title="PELÍCULAS-1080p-60FPS",EL SALARIO DE MIEDO 
+https://ok.ru/video/7781690247790
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/sEjgPsV4JbmXtOJP2zJajDrfDC0.jpg"group-title="PELÍCULAS-1080p-60FPS",CON AIR
+https://ok.ru/video/7795719539310
+
+
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/7b35034851c107b7f6c5ce8cfc73418eae633d7f7e2914249f52f7d7b8f63993.jpg"group-title="PELÍCULAS-1080p-60FPS",COTRACARA
+https://ok.ru/video/7795719604846
 
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/5f198752009758bfe4a26485ef1cddba55d163a3d1d421d81a39d8f69cab311e.jpg"group-title="PELÍCULAS-1080p-60FPS",CON LA FRENTE EN ALTO 
@@ -896,6 +929,11 @@ https://m.youtube.com/watch?v=vbBVhmhQkBw
 ##########(WESTERN 60FPS)#########
 
 
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/68hoRYpkcKqfl7qWRDHuM8WCwcA.jpg"group-title="PELÍCULAS-1080p-60FPS",BAD MEN MUST BLEED
+https://ok.ru/video/16084467976884
 
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/zLlqYSyi7MWckliZzZfGtopF4Up.jpg"group-title="WESTERN-1080p-60FPS",GERONIMO 
@@ -2147,8 +2185,8 @@ https://ok.ru/video/15883368860398
 
 
 
-#EXTINF:-1 tvg-logo=""group-title="MARVEL",
-
+#EXTINF:-1 tvg-logo="https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019a7add-dea2-7e0e-9815-872aa3298992/compose?aspectRatio=1.78&format=webp&width=1200"group-title="MARVEL",MADAME WEB
+https://ok.ru/video/7781691951726
 
 
 #EXTINF:-1 tvg-logo=""group-title="MARVEL",
