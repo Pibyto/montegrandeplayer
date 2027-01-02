@@ -4,6 +4,16 @@
 
 
 
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/31WQ52L1vWmMS7Mg9jlIemmnnZh.jpg"group-title="DESTACADOS", AVENGERS : DOOMSDAY
+https://ok.ru/video/18293969521377
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/31WQ52L1vWmMS7Mg9jlIemmnnZh.jpg"group-title="DESTACADOS", AVENGERS : DOOMSDAY OPC.2
+https://ok.ru/video/17405433023224
+
+
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/5FJsyRUuLsyt2lZrDHbqFE4tJXN.jpg"group-title="DESTACADOS",LA MUERTE DE ROBIN HOOD
 https://ok.ru/video/16136332446388
 
@@ -28,7 +38,6 @@ https://ok.ru/video/16655075642036
 https://ok.ru/video/15313497885364
 
 
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/31WQ52L1vWmMS7Mg9jlIemmnnZh.jpg"group-title="DESTACADOS", AVENGERS : DOOMSDAY
 
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/xzbfu5mBx14ZbQ7bnCGiGNEknpz.jpg"group-title="DESTACADOS",QUASIMODO EL ALMA DE PARIS
@@ -2176,6 +2185,11 @@ http://ia801303.us.archive.org/24/items/sst_20200905/sst.mp4
 
 
 ############( MARVEL )############
+
+
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/31WQ52L1vWmMS7Mg9jlIemmnnZh.jpg"group-title="MARVEL", AVENGERS : DOOMSDAY
+https://ok.ru/video/18293969521377
 
 
 
